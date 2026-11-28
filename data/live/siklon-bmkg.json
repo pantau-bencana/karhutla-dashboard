@@ -20,12 +20,12 @@
       "luar_tcwc": true,
       "sumber": "halaman",
       "agensi": "BMKG",
-      "lintang": -10.8,
-      "bujur": 66.8,
+      "lintang": -11,
+      "bujur": 67.1,
       "tekanan_hpa": 1010,
       "angin_knot": 15,
       "kategori": "L",
-      "waktu_analisis": "2026-11-28T00:00:00.000Z"
+      "waktu_analisis": "2026-11-28T12:00:00.000Z"
     },
     {
       "nama": "90S",
@@ -44,12 +44,36 @@
       "luar_tcwc": false,
       "sumber": "halaman",
       "agensi": "BMKG",
-      "lintang": -4.6,
-      "bujur": 100.6,
+      "lintang": -4.8,
+      "bujur": 100.9,
       "tekanan_hpa": 1009,
       "angin_knot": 20,
       "kategori": "L",
-      "waktu_analisis": "2026-11-28T00:00:00.000Z"
+      "waktu_analisis": "2026-11-28T12:00:00.000Z"
+    },
+    {
+      "nama": "91W",
+      "tahap": "Bibit Siklon Tropis",
+      "jenis": "bibit",
+      "kalimat": "Bibit Siklon Tropis 91W terbentuk di Laut Cina Selatan utara Kepulauan Natuna pada 28 November 2026 pukul 13.00 WIB di dalam wilayah monitoring TCWC Jakarta.",
+      "lokasi": "dalam wilayah monitoring TCWC Jakarta",
+      "dampak": "Cuaca ekstrem: Kepulauan Riau; Kalimantan Barat. Gelombang tinggi: (D.01. Laut Natuna Utara).",
+      "cuaca_ekstrem": "Kepulauan Riau; Kalimantan Barat",
+      "gelombang_tinggi": "(D.01. Laut Natuna Utara)",
+      "angin_kencang": "",
+      "dampak_status": "",
+      "berlaku_hingga": "",
+      "url_infografis": "",
+      "di_dalam_tcwc": true,
+      "luar_tcwc": false,
+      "sumber": "halaman",
+      "agensi": "BMKG",
+      "lintang": 7.6,
+      "bujur": 105.8,
+      "tekanan_hpa": 1009,
+      "angin_knot": 15,
+      "kategori": "L",
+      "waktu_analisis": "2026-11-28T12:00:00.000Z"
     }
   ],
   "ikhtisar": {
@@ -86,10 +110,10 @@
       }
     ],
     "url": "https://www.bmkg.go.id/siaran-pers",
-    "fetched_at": "2026-11-28T08:10:36.435Z",
+    "fetched_at": "2026-11-28T17:01:57.578Z",
     "kept_previous": false
   },
-  "fetched_at": "2026-11-28T08:10:36.435Z",
+  "fetched_at": "2026-11-28T17:01:57.578Z",
   "pdf_diubah": "Sat, 28 Nov 2026 06:27:14 GMT",
   "url_halaman": "https://www.bmkg.go.id/cuaca/siklon-tropis",
   "url_tcwc": "https://tropicalcyclone.bmkg.go.id/",
@@ -101,7 +125,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-11-28T08:10:45.388Z",
+      "fetched_at": "2026-11-28T17:02:17.180Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -110,7 +134,7 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-11-28T08:10:46.082Z",
+      "fetched_at": "2026-11-28T17:02:17.703Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
