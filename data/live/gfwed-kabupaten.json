@@ -1219,7 +1219,7 @@
       "provinsi": "Jawa Tengah",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 3
+      "n_sel": 1
     },
     {
       "kode": "33.16",
@@ -1238,30 +1238,6 @@
       "n_sel": 2
     },
     {
-      "kode": "33.18",
-      "kabupaten": "Pati",
-      "provinsi": "Jawa Tengah",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 1
-    },
-    {
-      "kode": "33.19",
-      "kabupaten": "Kudus",
-      "provinsi": "Jawa Tengah",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 1
-    },
-    {
-      "kode": "33.21",
-      "kabupaten": "Demak",
-      "provinsi": "Jawa Tengah",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 1
-    },
-    {
       "kode": "33.22",
       "kabupaten": "Semarang",
       "provinsi": "Jawa Tengah",
@@ -1272,14 +1248,6 @@
     {
       "kode": "33.23",
       "kabupaten": "Temanggung",
-      "provinsi": "Jawa Tengah",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 1
-    },
-    {
-      "kode": "33.25",
-      "kabupaten": "Batang",
       "provinsi": "Jawa Tengah",
       "fwi_rata": 0,
       "fwi_maks": 0,
@@ -1312,14 +1280,6 @@
     {
       "kode": "33.29",
       "kabupaten": "Brebes",
-      "provinsi": "Jawa Tengah",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 1
-    },
-    {
-      "kode": "33.74",
-      "kabupaten": "Kota Semarang",
       "provinsi": "Jawa Tengah",
       "fwi_rata": 0,
       "fwi_maks": 0,
@@ -1777,9 +1737,9 @@
       "kode": "53.11",
       "kabupaten": "Sumba Timur",
       "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.05,
-      "fwi_maks": 0.37,
-      "n_sel": 7
+      "fwi_rata": 0,
+      "fwi_maks": 0.01,
+      "n_sel": 6
     },
     {
       "kode": "53.12",
