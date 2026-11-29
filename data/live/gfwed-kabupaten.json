@@ -1219,7 +1219,7 @@
       "provinsi": "Jawa Tengah",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 1
+      "n_sel": 3
     },
     {
       "kode": "33.16",
@@ -1238,6 +1238,30 @@
       "n_sel": 2
     },
     {
+      "kode": "33.18",
+      "kabupaten": "Pati",
+      "provinsi": "Jawa Tengah",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 1
+    },
+    {
+      "kode": "33.19",
+      "kabupaten": "Kudus",
+      "provinsi": "Jawa Tengah",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 1
+    },
+    {
+      "kode": "33.21",
+      "kabupaten": "Demak",
+      "provinsi": "Jawa Tengah",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 1
+    },
+    {
       "kode": "33.22",
       "kabupaten": "Semarang",
       "provinsi": "Jawa Tengah",
@@ -1248,6 +1272,14 @@
     {
       "kode": "33.23",
       "kabupaten": "Temanggung",
+      "provinsi": "Jawa Tengah",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 1
+    },
+    {
+      "kode": "33.25",
+      "kabupaten": "Batang",
       "provinsi": "Jawa Tengah",
       "fwi_rata": 0,
       "fwi_maks": 0,
@@ -1280,6 +1312,14 @@
     {
       "kode": "33.29",
       "kabupaten": "Brebes",
+      "provinsi": "Jawa Tengah",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 1
+    },
+    {
+      "kode": "33.74",
+      "kabupaten": "Kota Semarang",
       "provinsi": "Jawa Tengah",
       "fwi_rata": 0,
       "fwi_maks": 0,
@@ -1526,20 +1566,12 @@
       "n_sel": 1
     },
     {
-      "kode": "36.01",
-      "kabupaten": "Pandeglang",
-      "provinsi": "Banten",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 3
-    },
-    {
       "kode": "36.02",
       "kabupaten": "Lebak",
       "provinsi": "Banten",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 3
+      "n_sel": 2
     },
     {
       "kode": "36.03",
@@ -1737,9 +1769,9 @@
       "kode": "53.11",
       "kabupaten": "Sumba Timur",
       "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0,
-      "fwi_maks": 0.01,
-      "n_sel": 6
+      "fwi_rata": 0.37,
+      "fwi_maks": 0.37,
+      "n_sel": 1
     },
     {
       "kode": "53.12",
@@ -2374,35 +2406,11 @@
       "n_sel": 8
     },
     {
-      "kode": "73.02",
-      "kabupaten": "Bulukumba",
-      "provinsi": "Sulawesi Selatan",
-      "fwi_rata": 0.89,
-      "fwi_maks": 0.89,
-      "n_sel": 1
-    },
-    {
-      "kode": "73.03",
-      "kabupaten": "Bantaeng",
-      "provinsi": "Sulawesi Selatan",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 1
-    },
-    {
       "kode": "73.06",
       "kabupaten": "Gowa",
       "provinsi": "Sulawesi Selatan",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 2
-    },
-    {
-      "kode": "73.07",
-      "kabupaten": "Sinjai",
-      "provinsi": "Sulawesi Selatan",
-      "fwi_rata": 1.14,
-      "fwi_maks": 2.27,
       "n_sel": 2
     },
     {
