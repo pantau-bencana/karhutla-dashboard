@@ -1566,12 +1566,20 @@
       "n_sel": 1
     },
     {
+      "kode": "36.01",
+      "kabupaten": "Pandeglang",
+      "provinsi": "Banten",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 3
+    },
+    {
       "kode": "36.02",
       "kabupaten": "Lebak",
       "provinsi": "Banten",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 2
+      "n_sel": 3
     },
     {
       "kode": "36.03",
@@ -1769,9 +1777,9 @@
       "kode": "53.11",
       "kabupaten": "Sumba Timur",
       "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.37,
+      "fwi_rata": 0.05,
       "fwi_maks": 0.37,
-      "n_sel": 1
+      "n_sel": 7
     },
     {
       "kode": "53.12",
@@ -2406,11 +2414,35 @@
       "n_sel": 8
     },
     {
+      "kode": "73.02",
+      "kabupaten": "Bulukumba",
+      "provinsi": "Sulawesi Selatan",
+      "fwi_rata": 0.89,
+      "fwi_maks": 0.89,
+      "n_sel": 1
+    },
+    {
+      "kode": "73.03",
+      "kabupaten": "Bantaeng",
+      "provinsi": "Sulawesi Selatan",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 1
+    },
+    {
       "kode": "73.06",
       "kabupaten": "Gowa",
       "provinsi": "Sulawesi Selatan",
       "fwi_rata": 0,
       "fwi_maks": 0,
+      "n_sel": 2
+    },
+    {
+      "kode": "73.07",
+      "kabupaten": "Sinjai",
+      "provinsi": "Sulawesi Selatan",
+      "fwi_rata": 1.14,
+      "fwi_maks": 2.27,
       "n_sel": 2
     },
     {
