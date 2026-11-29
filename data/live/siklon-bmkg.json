@@ -33,9 +33,9 @@
       "jenis": "bibit",
       "kalimat": "Bibit Siklon Tropis 90S terbentuk di Samudra Hindia barat Bengkulu pada 28 November 2026 pukul 07.00 WIB di dalam wilayah tanggung jawab TCWC Jakarta.",
       "lokasi": "dalam wilayah tanggung jawab TCWC Jakarta",
-      "dampak": "Cuaca ekstrem: Bengkulu; Sumatera Barat. Gelombang tinggi: (B.12. Samudera Hindia barat Bengkulu); (B.10. Perairan barat Bengkulu); (B.11. Perairan timur P. Enggano); (C.01. Perairan barat Lampung); (C.05. Samudera Hindia barat Lampung).",
-      "cuaca_ekstrem": "Bengkulu; Sumatera Barat",
-      "gelombang_tinggi": "(B.12. Samudera Hindia barat Bengkulu); (B.10. Perairan barat Bengkulu); (B.11. Perairan timur P. Enggano); (C.01. Perairan barat Lampung); (C.05. Samudera Hindia barat Lampung)",
+      "dampak": "Cuaca ekstrem: Bengkulu; Sumatera Barat; Jambi; Sumatera Selatan; Lampung; Banten. Gelombang tinggi: (B.12. Samudera Hindia barat Bengkulu); (B.10. Perairan barat Bengkulu); (B.11. Perairan timur P. Enggano); (C.01. Perairan barat Lampung); (C.05. Samudera Hindia barat Lampung); (U.02. Selat Sunda bagian selatan).",
+      "cuaca_ekstrem": "Bengkulu; Sumatera Barat; Jambi; Sumatera Selatan; Lampung; Banten",
+      "gelombang_tinggi": "(B.12. Samudera Hindia barat Bengkulu); (B.10. Perairan barat Bengkulu); (B.11. Perairan timur P. Enggano); (C.01. Perairan barat Lampung); (C.05. Samudera Hindia barat Lampung); (U.02. Selat Sunda bagian selatan)",
       "angin_kencang": "",
       "dampak_status": "",
       "berlaku_hingga": "",
@@ -44,12 +44,12 @@
       "luar_tcwc": false,
       "sumber": "halaman",
       "agensi": "BMKG",
-      "lintang": -4.8,
-      "bujur": 100.9,
+      "lintang": -5.6,
+      "bujur": 101.8,
       "tekanan_hpa": 1009,
       "angin_knot": 20,
       "kategori": "L",
-      "waktu_analisis": "2026-11-28T12:00:00.000Z"
+      "waktu_analisis": "2026-11-29T00:00:00.000Z"
     },
     {
       "nama": "91W",
@@ -57,8 +57,8 @@
       "jenis": "bibit",
       "kalimat": "Bibit Siklon Tropis 91W terbentuk di Laut Cina Selatan utara Kepulauan Natuna pada 28 November 2026 pukul 13.00 WIB di dalam wilayah monitoring TCWC Jakarta.",
       "lokasi": "dalam wilayah monitoring TCWC Jakarta",
-      "dampak": "Cuaca ekstrem: Kepulauan Riau; Kalimantan Barat. Gelombang tinggi: (D.01. Laut Natuna Utara).",
-      "cuaca_ekstrem": "Kepulauan Riau; Kalimantan Barat",
+      "dampak": "Cuaca ekstrem: Kepulauan Riau; Kalimantan Barat; Aceh; Sumatera Utara. Gelombang tinggi: (D.01. Laut Natuna Utara).",
+      "cuaca_ekstrem": "Kepulauan Riau; Kalimantan Barat; Aceh; Sumatera Utara",
       "gelombang_tinggi": "(D.01. Laut Natuna Utara)",
       "angin_kencang": "",
       "dampak_status": "",
@@ -68,12 +68,12 @@
       "luar_tcwc": false,
       "sumber": "halaman",
       "agensi": "BMKG",
-      "lintang": 7.6,
-      "bujur": 105.8,
+      "lintang": 7.4,
+      "bujur": 103.5,
       "tekanan_hpa": 1009,
       "angin_knot": 15,
       "kategori": "L",
-      "waktu_analisis": "2026-11-28T12:00:00.000Z"
+      "waktu_analisis": "2026-11-29T00:00:00.000Z"
     }
   ],
   "ikhtisar": {
@@ -110,10 +110,10 @@
       }
     ],
     "url": "https://www.bmkg.go.id/siaran-pers",
-    "fetched_at": "2026-11-28T17:01:57.578Z",
+    "fetched_at": "2026-11-29T03:50:49.931Z",
     "kept_previous": false
   },
-  "fetched_at": "2026-11-28T17:01:57.578Z",
+  "fetched_at": "2026-11-29T03:50:49.931Z",
   "pdf_diubah": "Sat, 28 Nov 2026 06:27:14 GMT",
   "url_halaman": "https://www.bmkg.go.id/cuaca/siklon-tropis",
   "url_tcwc": "https://tropicalcyclone.bmkg.go.id/",
@@ -125,7 +125,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-11-28T17:02:17.180Z",
+      "fetched_at": "2026-11-29T03:51:04.893Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -134,7 +134,7 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-11-28T17:02:17.703Z",
+      "fetched_at": "2026-11-29T03:51:05.075Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
