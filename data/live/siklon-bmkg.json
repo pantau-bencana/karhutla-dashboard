@@ -20,12 +20,12 @@
       "luar_tcwc": true,
       "sumber": "halaman",
       "agensi": "BMKG",
-      "lintang": -11,
-      "bujur": 67.1,
-      "tekanan_hpa": 1010,
+      "lintang": -12.5,
+      "bujur": 66.1,
+      "tekanan_hpa": 1013,
       "angin_knot": 15,
       "kategori": "L",
-      "waktu_analisis": "2026-11-28T12:00:00.000Z"
+      "waktu_analisis": "2026-11-29T00:00:00.000Z"
     },
     {
       "nama": "90S",
@@ -79,7 +79,7 @@
   "ikhtisar": {
     "status": "ok",
     "galat": "",
-    "terbit": "2026-11-28",
+    "terbit": "2026-11-29",
     "url": "https://dataweb.bmkg.go.id/cuaca/dokumen/ikhtisar-cuaca-harian.pdf",
     "sistem": []
   },
@@ -110,11 +110,11 @@
       }
     ],
     "url": "https://www.bmkg.go.id/siaran-pers",
-    "fetched_at": "2026-11-29T03:50:49.931Z",
+    "fetched_at": "2026-11-29T13:38:07.845Z",
     "kept_previous": false
   },
-  "fetched_at": "2026-11-29T03:50:49.931Z",
-  "pdf_diubah": "Sat, 28 Nov 2026 06:27:14 GMT",
+  "fetched_at": "2026-11-29T13:38:07.845Z",
+  "pdf_diubah": "Sun, 29 Nov 2026 09:04:07 GMT",
   "url_halaman": "https://www.bmkg.go.id/cuaca/siklon-tropis",
   "url_tcwc": "https://tropicalcyclone.bmkg.go.id/",
   "dampak_otomatis": {
@@ -125,7 +125,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-11-29T03:51:04.893Z",
+      "fetched_at": "2026-11-29T13:38:27.485Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -134,7 +134,7 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-11-29T03:51:05.075Z",
+      "fetched_at": "2026-11-29T13:38:27.535Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
