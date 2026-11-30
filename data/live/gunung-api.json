@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T00:30:29.746Z",
+  "fetched_at": "2026-11-30T09:59:20.062Z",
   "sumber": "PVMBG",
   "url_tingkat": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
   "url_letusan": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
@@ -641,11 +641,65 @@
     {
       "jenis": "informasi-letusan",
       "gunung": "Ibu",
+      "waktu": "2026-11-30T16:00:00+09:00",
+      "waktu_teks": "16:00 WIT 2026-11-30",
+      "teks": "Terjadi erupsi G. Ibu pada hari Senin, 30 November 2026, pukul 16:00 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 43 detik.",
+      "tinggi_kolom_m": null,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/b8944374-ec8a-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Ibu",
+      "waktu": "2026-11-30T14:55:00+09:00",
+      "waktu_teks": "14:55 WIT 2026-11-30",
+      "teks": "Terjadi erupsi G. Ibu pada hari Senin, 30 November 2026, pukul 14:55 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 45 detik.",
+      "tinggi_kolom_m": null,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/c7b82b5c-ec81-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Semeru",
+      "waktu": "2026-11-30T13:01:00+07:00",
+      "waktu_teks": "13:01 WIB 2026-11-30",
+      "teks": "Terjadi erupsi G. Semeru pada hari Senin, 30 November 2026, pukul 13:01 WIB. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 22 mm dan durasi 321 detik.",
+      "tinggi_kolom_m": null,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/9e9d59af-ec83-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Ibu",
+      "waktu": "2026-11-30T11:42:00+09:00",
+      "waktu_teks": "11:42 WIT 2026-11-30",
+      "teks": "Terjadi erupsi G. Ibu pada hari Senin, 30 November 2026, pukul 11:42 WIT dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 1725 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah timur. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 58 detik.",
+      "tinggi_kolom_m": 400,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/0fb38ac4-ec67-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Ibu",
       "waktu": "2026-11-30T09:24:00+09:00",
       "waktu_teks": "09:24 WIT 2026-11-30",
       "teks": "Terjadi erupsi G. Ibu pada hari Senin, 30 November 2026, pukul 09:24 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1625 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah timur. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 59 detik.",
       "tinggi_kolom_m": 300,
       "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/a935cea5-ec53-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Semeru",
+      "waktu": "2026-11-30T09:04:00+07:00",
+      "waktu_teks": "09:04 WIB 2026-11-30",
+      "teks": "Terjadi erupsi G. Semeru pada hari Senin, 30 November 2026, pukul 09:04 WIB. Visual letusan tidak teramati. Saat laporan ini dibuat, erupsi masih berlangsung.",
+      "tinggi_kolom_m": null,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/528bb0bb-ec61-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Semeru",
+      "waktu": "2026-11-30T08:01:00+07:00",
+      "waktu_teks": "08:01 WIB 2026-11-30",
+      "teks": "Terjadi erupsi G. Semeru pada hari Senin, 30 November 2026, pukul 08:01 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 4276 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. Saat laporan ini dibuat, erupsi masih berlangsung.",
+      "tinggi_kolom_m": 600,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/9f7bd8f0-ec58-11f1-a61d-005056b54356/show"
     },
     {
       "jenis": "informasi-letusan",
@@ -718,63 +772,36 @@
       "teks": "Terjadi erupsi G. Ibu pada hari Minggu, 29 November 2026, pukul 21:48 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1625 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah selatan. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 64 detik.",
       "tinggi_kolom_m": 300,
       "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/db8d595c-ebf2-11f1-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2026-11-29T20:53:00+09:00",
-      "waktu_teks": "20:53 WIT 2026-11-29",
-      "teks": "Terjadi erupsi G. Ibu pada hari Minggu, 29 November 2026, pukul 20:53 WIT dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 1825 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah selatan. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 54 detik.",
-      "tinggi_kolom_m": 500,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/b99e34fc-ebea-11f1-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Semeru",
-      "waktu": "2026-11-29T20:17:00+07:00",
-      "waktu_teks": "20:17 WIB 2026-11-29",
-      "teks": "Terjadi erupsi G. Semeru pada hari Minggu, 29 November 2026, pukul 20:17 WIB. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 24 mm dan durasi 146 detik.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/97855f22-ebf6-11f1-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2026-11-29T19:19:00+09:00",
-      "waktu_teks": "19:19 WIT 2026-11-29",
-      "teks": "Terjadi erupsi G. Ibu pada hari Minggu, 29 November 2026, pukul 19:19 WIT dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 1925 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah timur. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 69 detik.",
-      "tinggi_kolom_m": 600,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/b9a02a50-ebdd-11f1-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Karangetang",
-      "waktu": "2026-11-29T18:19:00+08:00",
-      "waktu_teks": "18:19 WITA 2026-11-29",
-      "teks": "Terjadi erupsi G. Karangetang pada hari Minggu, 29 November 2026, pukul 18:19 WITA dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 2384 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. Saat laporan ini dibuat, erupsi masih berlangsung.",
-      "tinggi_kolom_m": 600,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/68bc2d88-ebde-11f1-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Marapi",
-      "waktu": "2026-11-29T13:35:00+07:00",
-      "waktu_teks": "13:35 WIB 2026-11-29",
-      "teks": "Terjadi erupsi G. Marapi pada hari Minggu, 29 November 2026, pukul 13:35 WIB. Visual letusan tidak teramati. Saat laporan ini dibuat, erupsi masih berlangsung.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/4c2217b0-ebc0-11f1-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2026-11-29T13:12:00+09:00",
-      "waktu_teks": "13:12 WIT 2026-11-29",
-      "teks": "Terjadi erupsi G. Ibu pada hari Minggu, 29 November 2026, pukul 13:12 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 64 detik.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/3079964b-ebaa-11f1-a61d-005056b54356/show"
     }
   ],
   "vona": [
+    {
+      "jenis": "vona",
+      "gunung": "Semeru",
+      "waktu": "2026-11-30T09:47:00Z",
+      "waktu_teks": "20261130/0947Z",
+      "teks": "Eruption at 0947 UTC (1647 local). Ash-cloud is not observed.",
+      "tinggi_kolom_m": null,
+      "url": "https://magma.esdm.go.id/vona/beecb171-f38f-43c8-b142-695d998332e9"
+    },
+    {
+      "jenis": "vona",
+      "gunung": "Semeru",
+      "waktu": "2026-11-30T02:05:00Z",
+      "waktu_teks": "20261130/0205Z",
+      "teks": "Eruption at 0205 UTC (0905 local). Ash-cloud is not observed.",
+      "tinggi_kolom_m": null,
+      "url": "https://magma.esdm.go.id/vona/e51c4097-a3f7-45a9-b706-b8900a7a5a21"
+    },
+    {
+      "jenis": "vona",
+      "gunung": "Semeru",
+      "waktu": "2026-11-30T01:02:00Z",
+      "waktu_teks": "20261130/0102Z",
+      "teks": "Eruption with volcanic ash cloud at 0102 UTC (0802 local). Best estimate of ash-cloud top is around 13683 FT (4276 M) above sea level or 1920 FT (600 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer.",
+      "tinggi_kolom_m": 4276,
+      "url": "https://magma.esdm.go.id/vona/47555115-1adc-4b23-8320-f7ca76cb94c2"
+    },
     {
       "jenis": "vona",
       "gunung": "Semeru",
@@ -882,33 +909,6 @@
       "teks": "Eruption at 2140 UTC (0440 local). Ash-cloud is not observed.",
       "tinggi_kolom_m": null,
       "url": "https://magma.esdm.go.id/vona/59f6f99f-2f8d-4dc5-948b-ba8568ee322a"
-    },
-    {
-      "jenis": "vona",
-      "gunung": "Semeru",
-      "waktu": "2026-11-27T18:47:00Z",
-      "waktu_teks": "20261127/1847Z",
-      "teks": "Eruption at 1847 UTC (0147 local). Ash-cloud is not observed.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/vona/45c9f155-003e-4744-8f8a-859bc055e820"
-    },
-    {
-      "jenis": "vona",
-      "gunung": "Semeru",
-      "waktu": "2026-11-27T13:05:00Z",
-      "waktu_teks": "20261127/1305Z",
-      "teks": "Eruption at 1305 UTC (2005 local). Ash-cloud is not observed.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/vona/110009e6-13b3-4197-aa71-97186d597bbb"
-    },
-    {
-      "jenis": "vona",
-      "gunung": "Semeru",
-      "waktu": "2026-11-27T06:50:00Z",
-      "waktu_teks": "20261127/0650Z",
-      "teks": "Eruption at 0650 UTC (1350 local). Ash-cloud is not observed.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/vona/46973013-cf8b-4e99-a7ec-5114aaadd9f1"
     }
   ]
 }
