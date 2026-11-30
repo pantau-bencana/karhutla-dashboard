@@ -1707,7 +1707,7 @@
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 6
+      "n_sel": 5
     },
     {
       "kode": "53.02",
@@ -1724,6 +1724,14 @@
       "fwi_rata": 0.13,
       "fwi_maks": 0.39,
       "n_sel": 3
+    },
+    {
+      "kode": "53.05",
+      "kabupaten": "Alor",
+      "provinsi": "Nusa Tenggara Timur",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 1
     },
     {
       "kode": "53.06",
@@ -1790,14 +1798,6 @@
       "n_sel": 1
     },
     {
-      "kode": "53.14",
-      "kabupaten": "Rote Ndao",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.09,
-      "fwi_maks": 0.09,
-      "n_sel": 1
-    },
-    {
       "kode": "53.15",
       "kabupaten": "Manggarai Barat",
       "provinsi": "Nusa Tenggara Timur",
@@ -1836,14 +1836,6 @@
       "fwi_rata": 0,
       "fwi_maks": 0,
       "n_sel": 2
-    },
-    {
-      "kode": "53.21",
-      "kabupaten": "Malaka",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.38,
-      "fwi_maks": 0.38,
-      "n_sel": 1
     },
     {
       "kode": "61.01",
