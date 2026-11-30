@@ -1666,8 +1666,8 @@
       "kabupaten": "Sumbawa",
       "provinsi": "Nusa Tenggara Barat",
       "fwi_rata": 0,
-      "fwi_maks": 0.02,
-      "n_sel": 9
+      "fwi_maks": 0,
+      "n_sel": 1
     },
     {
       "kode": "52.05",
@@ -1675,7 +1675,7 @@
       "provinsi": "Nusa Tenggara Barat",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 3
+      "n_sel": 2
     },
     {
       "kode": "52.06",
@@ -1707,7 +1707,7 @@
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 5
+      "n_sel": 6
     },
     {
       "kode": "53.02",
@@ -1777,9 +1777,9 @@
       "kode": "53.11",
       "kabupaten": "Sumba Timur",
       "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.05,
+      "fwi_rata": 0.37,
       "fwi_maks": 0.37,
-      "n_sel": 7
+      "n_sel": 1
     },
     {
       "kode": "53.12",
@@ -1795,6 +1795,14 @@
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
+      "n_sel": 1
+    },
+    {
+      "kode": "53.14",
+      "kabupaten": "Rote Ndao",
+      "provinsi": "Nusa Tenggara Timur",
+      "fwi_rata": 0.09,
+      "fwi_maks": 0.09,
       "n_sel": 1
     },
     {
@@ -1836,6 +1844,14 @@
       "fwi_rata": 0,
       "fwi_maks": 0,
       "n_sel": 2
+    },
+    {
+      "kode": "53.21",
+      "kabupaten": "Malaka",
+      "provinsi": "Nusa Tenggara Timur",
+      "fwi_rata": 0.38,
+      "fwi_maks": 0.38,
+      "n_sel": 1
     },
     {
       "kode": "61.01",
