@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T17:59:26.709Z",
+  "fetched_at": "2026-11-30T00:30:29.746Z",
   "sumber": "PVMBG",
   "url_tingkat": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
   "url_letusan": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
@@ -15,6 +15,15 @@
   "galat_vona": "",
   "kept_vona": false,
   "gunung": [
+    {
+      "nama": "Merapi",
+      "lokasi": "Daerah Istimewa Yogyakarta dan Jawa Tengah",
+      "tingkat": "Siaga",
+      "level": 3,
+      "lintang": null,
+      "bujur": null,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas"
+    },
     {
       "nama": "Semeru",
       "lokasi": "Jawa Timur",
@@ -502,15 +511,6 @@
       "url": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas"
     },
     {
-      "nama": "Merapi",
-      "lokasi": "Daerah Istimewa Yogyakarta dan Jawa Tengah",
-      "tingkat": "Normal",
-      "level": 1,
-      "lintang": null,
-      "bujur": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas"
-    },
-    {
       "nama": "Papandayan",
       "lokasi": "Jawa Barat",
       "tingkat": "Normal",
@@ -640,6 +640,24 @@
   "letusan": [
     {
       "jenis": "informasi-letusan",
+      "gunung": "Ibu",
+      "waktu": "2026-11-30T09:24:00+09:00",
+      "waktu_teks": "09:24 WIT 2026-11-30",
+      "teks": "Terjadi erupsi G. Ibu pada hari Senin, 30 November 2026, pukul 09:24 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1625 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah timur. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 59 detik.",
+      "tinggi_kolom_m": 300,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/a935cea5-ec53-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Karangetang",
+      "waktu": "2026-11-30T06:09:00+08:00",
+      "waktu_teks": "06:09 WITA 2026-11-30",
+      "teks": "Terjadi erupsi G. Karangetang pada hari Senin, 30 November 2026, pukul 06:09 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. Saat laporan ini dibuat, erupsi masih berlangsung.",
+      "tinggi_kolom_m": 700,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/0b33f529-ec42-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
       "gunung": "Karangetang",
       "waktu": "2026-11-30T01:19:00+08:00",
       "waktu_teks": "01:19 WITA 2026-11-30",
@@ -754,24 +772,6 @@
       "teks": "Terjadi erupsi G. Ibu pada hari Minggu, 29 November 2026, pukul 13:12 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 64 detik.",
       "tinggi_kolom_m": null,
       "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/3079964b-ebaa-11f1-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Semeru",
-      "waktu": "2026-11-29T13:06:00+07:00",
-      "waktu_teks": "13:06 WIB 2026-11-29",
-      "teks": "Terjadi erupsi G. Semeru pada hari Minggu, 29 November 2026, pukul 13:06 WIB. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 25 mm dan durasi 133 detik.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/191f7405-ebba-11f1-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2026-11-29T12:32:00+09:00",
-      "waktu_teks": "12:32 WIT 2026-11-29",
-      "teks": "Terjadi erupsi G. Ibu pada hari Minggu, 29 November 2026, pukul 12:32 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 63 detik.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/98a9ae6f-eba4-11f1-a61d-005056b54356/show"
     }
   ],
   "vona": [
