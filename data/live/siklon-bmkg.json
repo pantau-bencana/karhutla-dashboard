@@ -20,12 +20,12 @@
       "luar_tcwc": false,
       "sumber": "halaman",
       "agensi": "BMKG",
-      "lintang": -3.9,
-      "bujur": 98,
+      "lintang": -3.5,
+      "bujur": 97,
       "tekanan_hpa": 1010,
       "angin_knot": 20,
       "kategori": "L",
-      "waktu_analisis": "2026-11-30T12:00:00.000Z"
+      "waktu_analisis": "2026-12-01T00:00:00.000Z"
     },
     {
       "nama": "91W",
@@ -44,12 +44,12 @@
       "luar_tcwc": false,
       "sumber": "halaman",
       "agensi": "BMKG",
-      "lintang": 7.1,
-      "bujur": 95.5,
-      "tekanan_hpa": 1008,
-      "angin_knot": 20,
+      "lintang": 7,
+      "bujur": 91.8,
+      "tekanan_hpa": 1010,
+      "angin_knot": 15,
       "kategori": "L",
-      "waktu_analisis": "2026-11-30T12:00:00.000Z"
+      "waktu_analisis": "2026-12-01T00:00:00.000Z"
     }
   ],
   "ikhtisar": {
@@ -86,10 +86,10 @@
       }
     ],
     "url": "https://www.bmkg.go.id/siaran-pers",
-    "fetched_at": "2026-11-30T15:52:57.840Z",
+    "fetched_at": "2026-12-01T07:07:06.315Z",
     "kept_previous": false
   },
-  "fetched_at": "2026-11-30T15:52:57.840Z",
+  "fetched_at": "2026-12-01T07:07:06.315Z",
   "pdf_diubah": "Mon, 30 Nov 2026 08:57:36 GMT",
   "url_halaman": "https://www.bmkg.go.id/cuaca/siklon-tropis",
   "url_tcwc": "https://tropicalcyclone.bmkg.go.id/",
@@ -101,7 +101,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-11-30T15:53:10.744Z",
+      "fetched_at": "2026-12-01T07:07:24.487Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -110,11 +110,31 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-11-30T15:53:10.922Z",
+      "fetched_at": "2026-12-01T07:07:24.579Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
-      "sistem": []
+      "sistem": [
+        {
+          "nama": "90S",
+          "kalimat": "Advisory JTWC ABIO menyebut invest 90S.",
+          "lokasi": "",
+          "dampak": "-",
+          "agensi": "JTWC",
+          "di_dalam_tcwc": false,
+          "luar_tcwc": false,
+          "sumber": "jtwc",
+          "lintang": -3.5,
+          "bujur": 97.2,
+          "tekanan_hpa": null,
+          "angin_knot": null,
+          "kategori": "",
+          "waktu_analisis": "",
+          "kode": "90S",
+          "tahap": "Invest",
+          "jenis": "bibit"
+        }
+      ]
     }
   }
 }
