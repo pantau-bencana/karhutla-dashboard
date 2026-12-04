@@ -1,22 +1,48 @@
 tanggal,waktu_lokal,provinsi,kotkab,kecamatan,desa,adm4,suhu_c,kelembapan_pct,curah_hujan_tp,kec_angin_kmj,arah_angin,cuaca,kode_cuaca,analysis_utc
-2026-12-04,2026-12-04 02:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,24,98,0.3,7.9,W,Berawan,3,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 05:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,24,98,0.1,5.9,W,Berawan,3,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 08:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,93,0.1,8.8,SW,Berawan,3,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 11:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,29,73,0.1,3.2,W,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 14:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,31,71,0.2,2.8,W,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 17:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,27,92,1.4,2.6,NE,Hujan Ringan,61,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 20:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,97,0.2,0.6,SE,Berawan,3,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 23:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,99,0,3.3,W,Berawan,3,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 02:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,99,0,4.7,W,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 05:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,0,2.9,W,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 08:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,89,0.1,2.3,N,Cerah,1,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 11:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,29,78,0.5,3.5,N,Berawan,3,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 14:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,94,1.9,1.8,N,Hujan Ringan,61,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 17:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,27,88,1,1.8,W,Berawan,3,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 20:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,96,0.1,0.4,SE,Berawan,3,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 23:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,0,1.5,SE,Berawan,3,2026-12-03T12:00:00Z
-2026-12-06,2026-12-06 02:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,99,0,4.4,SE,Berawan,3,2026-12-03T12:00:00Z
-2026-12-06,2026-12-06 05:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,24,99,0,2.4,S,Berawan,3,2026-12-03T12:00:00Z
+2026-12-04,2026-12-04 08:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,27,82,0,6,W,Berawan,3,2026-12-04T00:00:00Z
+2026-12-04,2026-12-04 11:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,30,70,0.1,1.1,N,Cerah,1,2026-12-04T00:00:00Z
+2026-12-04,2026-12-04 14:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,31,69,0.1,2.5,SE,Cerah,1,2026-12-04T00:00:00Z
+2026-12-04,2026-12-04 17:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,27,92,0.4,5.9,NW,Cerah Berawan,2,2026-12-04T00:00:00Z
+2026-12-04,2026-12-04 20:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,97,0,2.9,NW,Berawan,3,2026-12-04T00:00:00Z
+2026-12-04,2026-12-04 23:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,98,0.1,2.7,W,Berawan,3,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 02:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,99,0,3.2,W,Cerah Berawan,2,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 05:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,0,3.5,NW,Cerah,1,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 08:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,28,83,0,2.2,N,Cerah,1,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 11:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,30,75,0.3,1.1,SW,Berawan,3,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 14:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,27,93,1.4,3.5,E,Hujan Ringan,61,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 17:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,27,92,0.4,1.7,NE,Berawan,3,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 20:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,97,0,1.8,S,Cerah Berawan,2,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 23:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,98,0,3.6,SE,Berawan,3,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 02:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,0.2,2.1,SE,Cerah Berawan,2,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 05:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,0,5.2,SE,Cerah Berawan,2,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 08:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,27,86,0.1,5.2,SE,Cerah Berawan,2,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 11:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,31,72,0.1,2.3,NE,Cerah,1,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 14:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,31,71,0.8,2.3,NE,Cerah,1,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 17:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,27,95,0.8,6.9,SW,Berawan,3,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 20:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,96,0.1,6.9,SW,Berawan,3,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 23:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,0.1,2.3,SW,Berawan,3,2026-12-04T00:00:00Z
+2026-12-04,2026-12-04 08:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,30,80,0,2.1,E,Cerah,1,2026-12-04T00:00:00Z
+2026-12-04,2026-12-04 11:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,36,70,2,5.8,S,Hujan Ringan,61,2026-12-04T00:00:00Z
+2026-12-04,2026-12-04 14:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,31,86,0.7,5.3,SW,Cerah Berawan,2,2026-12-04T00:00:00Z
+2026-12-04,2026-12-04 17:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,95,0.4,3.5,E,Berawan,3,2026-12-04T00:00:00Z
+2026-12-04,2026-12-04 20:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,98,0.4,1.7,N,Berawan,3,2026-12-04T00:00:00Z
+2026-12-04,2026-12-04 23:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,98,0.2,1.7,W,Berawan,3,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 02:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,99,0,2.8,E,Berawan,3,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 05:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,98,0.8,7.9,SE,Berawan,3,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 08:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,90,1.1,4.8,S,Hujan Ringan,61,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 11:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,31,78,0.1,7.2,S,Berawan,3,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 14:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,28,87,1,4.1,S,Hujan Ringan,61,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 17:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,93,0.1,1.7,NE,Berawan,3,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 20:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,98,0,3.1,NE,Berawan,3,2026-12-04T00:00:00Z
+2026-12-05,2026-12-05 23:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,99,0,3.2,E,Berawan,3,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 02:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,98,0,3.3,NE,Cerah Berawan,2,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 05:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,99,0,5.6,NE,Berawan,3,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 08:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,30,78,0.2,5.6,NE,Cerah,1,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 11:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,33,69,0.2,6.9,SW,Cerah Berawan,2,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 14:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,28,93,1,6.9,SW,Hujan Ringan,61,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 17:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,27,97,1,4.9,NE,Hujan Ringan,61,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 20:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,96,0.1,4.9,NE,Berawan,3,2026-12-04T00:00:00Z
+2026-12-06,2026-12-06 23:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,98,0.1,7,N,Berawan,3,2026-12-04T00:00:00Z
 2026-12-04,2026-12-04 01:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,98,0.9,8.1,W,Berawan,3,2026-12-03T12:00:00Z
 2026-12-04,2026-12-04 04:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,24,97,0.8,7,SW,Berawan,3,2026-12-03T12:00:00Z
 2026-12-04,2026-12-04 07:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,24,96,0.6,8,SW,Berawan,3,2026-12-03T12:00:00Z
@@ -53,24 +79,6 @@ tanggal,waktu_lokal,provinsi,kotkab,kecamatan,desa,adm4,suhu_c,kelembapan_pct,cu
 2026-12-05,2026-12-05 22:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,26,95,0.2,2.6,SW,Berawan,3,2026-12-03T12:00:00Z
 2026-12-06,2026-12-06 01:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,25,97,0.3,4.3,SW,Berawan,3,2026-12-03T12:00:00Z
 2026-12-06,2026-12-06 04:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,24,98,0.3,6.7,SW,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 01:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,98,0,9.1,NE,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 04:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,98,0,6.4,NE,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 07:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,92,0,6.5,NE,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 10:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,30,72,0,3.5,E,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 13:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,32,74,0.3,11.1,SW,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 16:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,31,87,1.9,8,SW,Hujan Ringan,61,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 19:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,96,0.4,2.7,NE,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-04,2026-12-04 22:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,99,0.4,5.1,NE,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 01:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,99,1.3,4.4,NE,Hujan Ringan,61,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 04:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,98,0.4,6.8,E,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 07:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,94,0.2,4.8,E,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 10:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,28,79,0.1,4.5,SE,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 13:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,33,83,0.7,9.8,S,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 16:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,29,91,6,3,S,Hujan Sedang,63,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 19:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,98,0.1,3.7,NE,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-05,2026-12-05 22:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,99,0,3.4,NE,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-06,2026-12-06 01:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,99,0,1,NW,Cerah Berawan,2,2026-12-03T12:00:00Z
-2026-12-06,2026-12-06 04:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,99,6,3.1,E,Hujan Petir,95,2026-12-03T12:00:00Z
 2026-12-04,2026-12-04 01:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,25,98,0,4.2,N,Cerah Berawan,2,2026-12-03T12:00:00Z
 2026-12-04,2026-12-04 04:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,25,98,0,5.7,NW,Cerah Berawan,2,2026-12-03T12:00:00Z
 2026-12-04,2026-12-04 07:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,26,90,0,3.9,N,Cerah Berawan,2,2026-12-03T12:00:00Z
