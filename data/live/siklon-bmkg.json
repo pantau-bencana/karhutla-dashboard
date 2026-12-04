@@ -94,10 +94,10 @@
       }
     ],
     "url": "https://www.bmkg.go.id/siaran-pers",
-    "fetched_at": "2026-12-04T15:10:00.581Z",
+    "fetched_at": "2026-12-04T22:39:53.548Z",
     "kept_previous": false
   },
-  "fetched_at": "2026-12-04T15:10:00.581Z",
+  "fetched_at": "2026-12-04T22:39:53.548Z",
   "pdf_diubah": "Fri, 04 Dec 2026 07:58:30 GMT",
   "url_halaman": "https://www.bmkg.go.id/cuaca/siklon-tropis",
   "url_tcwc": "https://tropicalcyclone.bmkg.go.id/",
@@ -109,7 +109,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-04T15:10:17.862Z",
+      "fetched_at": "2026-12-04T22:40:08.436Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -118,7 +118,7 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-04T15:10:18.269Z",
+      "fetched_at": "2026-12-04T22:40:08.526Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
@@ -143,20 +143,20 @@
           "jenis": "siklon"
         },
         {
-          "nama": "FIVE",
-          "kalimat": "Advisory JTWC ABIO menyebut FIVE.",
+          "nama": "BERTRAND",
+          "kalimat": "Advisory JTWC ABIO menyebut BERTRAND.",
           "lokasi": "",
           "dampak": "-",
           "agensi": "JTWC",
           "di_dalam_tcwc": false,
           "luar_tcwc": false,
           "sumber": "jtwc",
-          "lintang": -5.7,
-          "bujur": 90.9,
+          "lintang": -5.4,
+          "bujur": 87.8,
           "tekanan_hpa": null,
-          "angin_knot": 35,
+          "angin_knot": 85,
           "kategori": "",
-          "waktu_analisis": "2026-12-03T06:00:00.000Z",
+          "waktu_analisis": "2026-12-04T06:00:00.000Z",
           "kode": "05S",
           "tahap": "Siklon tropis",
           "jenis": "siklon"
