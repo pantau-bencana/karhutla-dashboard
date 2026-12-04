@@ -12,8 +12,8 @@ tanggal,provinsi,curah_hujan_mm,suhu_c,kelembapan_pct,kec_angin_kmj,hari_tanpa_h
 2026-11-30,Riau,53.2,31.3,88,12.6,0
 2026-12-01,Riau,9.6,31.6,87,7.2,0
 2026-12-02,Riau,16.9,31.7,92,10.6,0
-2026-12-03,Riau,9.3,32.2,89,15.3,0
-2026-12-04,Riau,7.8,30.3,92,7.2,0
+2026-12-03,Riau,7,32.2,87,11.1,0
+2026-12-04,Riau,6.9,30.6,89,13.2,0
 2026-11-20,Jambi,14.1,30.8,89,6.7,0
 2026-11-21,Jambi,14.4,31.2,93,9,0
 2026-11-22,Jambi,8.5,32.5,90,7.4,0
@@ -27,8 +27,8 @@ tanggal,provinsi,curah_hujan_mm,suhu_c,kelembapan_pct,kec_angin_kmj,hari_tanpa_h
 2026-11-30,Jambi,22.8,29.5,91,10.3,0
 2026-12-01,Jambi,31.1,29.4,95,9.9,0
 2026-12-02,Jambi,5.5,32.5,87,9.1,0
-2026-12-03,Jambi,6.7,32.8,84,9.6,0
-2026-12-04,Jambi,8.1,30,93,15.5,0
+2026-12-03,Jambi,6.7,32.8,84,10,0
+2026-12-04,Jambi,28.2,26.3,98,12.3,0
 2026-11-20,Sumatera Selatan,1,31.7,85,12.1,0
 2026-11-21,Sumatera Selatan,6.2,32.6,87,15.6,0
 2026-11-22,Sumatera Selatan,8.6,33.7,87,10.4,0
@@ -42,8 +42,8 @@ tanggal,provinsi,curah_hujan_mm,suhu_c,kelembapan_pct,kec_angin_kmj,hari_tanpa_h
 2026-11-30,Sumatera Selatan,23,30.9,94,8.8,0
 2026-12-01,Sumatera Selatan,24.6,30.2,95,16,0
 2026-12-02,Sumatera Selatan,2.9,32.4,88,7.5,0
-2026-12-03,Sumatera Selatan,11.9,31.3,87,7.7,0
-2026-12-04,Sumatera Selatan,11.2,31.2,91,11.1,0
+2026-12-03,Sumatera Selatan,11.7,31.3,88,8.7,0
+2026-12-04,Sumatera Selatan,27.7,29.5,94,12.1,0
 2026-11-20,Kalimantan Barat,18.3,28.7,93,10.7,0
 2026-11-21,Kalimantan Barat,4.9,31.8,87,7.4,0
 2026-11-22,Kalimantan Barat,6.1,31.6,90,8.9,0
@@ -57,8 +57,8 @@ tanggal,provinsi,curah_hujan_mm,suhu_c,kelembapan_pct,kec_angin_kmj,hari_tanpa_h
 2026-11-30,Kalimantan Barat,0.3,32.2,83,11.3,1
 2026-12-01,Kalimantan Barat,19,27.4,96,10.5,0
 2026-12-02,Kalimantan Barat,2.8,32.4,87,7.8,0
-2026-12-03,Kalimantan Barat,10.7,32.8,90,10.1,0
-2026-12-04,Kalimantan Barat,13.1,32,91,9.9,0
+2026-12-03,Kalimantan Barat,9.3,32.8,89,7.1,0
+2026-12-04,Kalimantan Barat,18.5,31.2,92,14.6,0
 2026-11-20,Kalimantan Tengah,24.8,31.1,92,7.8,0
 2026-11-21,Kalimantan Tengah,4.7,32,87,9.3,0
 2026-11-22,Kalimantan Tengah,11.2,33.8,86,15.5,0
@@ -72,8 +72,8 @@ tanggal,provinsi,curah_hujan_mm,suhu_c,kelembapan_pct,kec_angin_kmj,hari_tanpa_h
 2026-11-30,Kalimantan Tengah,4.6,33.5,82,10,0
 2026-12-01,Kalimantan Tengah,25.5,29.8,93,9.2,0
 2026-12-02,Kalimantan Tengah,2.7,33.6,84,10.2,0
-2026-12-03,Kalimantan Tengah,6.6,32.9,91,7.9,0
-2026-12-04,Kalimantan Tengah,10.2,32.9,90,6,0
+2026-12-03,Kalimantan Tengah,6.3,32.9,92,7.9,0
+2026-12-04,Kalimantan Tengah,4,32.1,91,10,0
 2026-11-20,Kalimantan Selatan,11.1,32.2,87,12.6,0
 2026-11-21,Kalimantan Selatan,14.6,32.1,90,10.2,0
 2026-11-22,Kalimantan Selatan,3.6,32.7,82,12,0
@@ -87,5 +87,5 @@ tanggal,provinsi,curah_hujan_mm,suhu_c,kelembapan_pct,kec_angin_kmj,hari_tanpa_h
 2026-11-30,Kalimantan Selatan,3.5,32.7,85,10.7,0
 2026-12-01,Kalimantan Selatan,14.6,33.6,87,10,0
 2026-12-02,Kalimantan Selatan,7,34,87,11.2,0
-2026-12-03,Kalimantan Selatan,17.1,32.2,91,16.5,0
-2026-12-04,Kalimantan Selatan,2.9,32.3,88,14.3,0
+2026-12-03,Kalimantan Selatan,17.1,32.2,90,16.5,0
+2026-12-04,Kalimantan Selatan,0.9,32.1,87,14.4,1
