@@ -1,6 +1,6 @@
 {
   "hariWib": "2026-12-06",
-  "generated_at": "2026-12-05T17:08:24.276Z",
+  "generated_at": "2026-12-05T18:10:23.527Z",
   "sumber": {
     "sipongi": {
       "nama": "SiPongi+",
@@ -20,17 +20,17 @@
     "fwi": {
       "nama": "FWI model ECMWF via Copernicus GWIS",
       "status": "Pembanding (data terbuka, bukan resmi)",
-      "diambil": "2026-12-05T13:46:19.466Z",
-      "observasi": "2026-12-13T16:59:00.000Z",
-      "label": "FWI ECMWF 2026-12-05–2026-12-13 (9 hari yang dikembalikan layanan) pada titik di dalam batas. Bukan 14 hari dan bukan FDRS BMKG.",
+      "diambil": "2026-12-05T18:08:39.169Z",
+      "observasi": "2026-12-14T16:59:00.000Z",
+      "label": "FWI ECMWF 2026-12-06–2026-12-14 (9 hari yang dikembalikan layanan) pada titik di dalam batas. Bukan 14 hari dan bukan FDRS BMKG.",
       "catatan": "Kelas mengikuti tabel FWI GWIS/EFFIS: Rendah < 11,2; Sedang 11,2–< 21,3; Tinggi 21,3–< 38; Sangat tinggi 38–< 50; Ekstrem 50–70; Sangat ekstrem > 70. Batas bawah inklusif. Diterapkan pada angka FWI model ECMWF (GetFeatureInfo GWIS). Bukan kelas FDRS BMKG. Angka di bawah 0, termasuk −9999, tidak dikelaskan."
     },
     "hujan": {
       "nama": "Curah hujan model ECMWF via Open-Meteo",
       "status": "Pembanding (data terbuka, bukan resmi)",
-      "diambil": "2026-12-05T13:46:19.466Z",
-      "observasi": "2026-12-18T16:59:00.000Z",
-      "label": "Prakiraan harian 2026-12-05–2026-12-18 (14 hari, zona Asia/Jakarta) pada titik di dalam batas kabupaten/kota",
+      "diambil": "2026-12-05T18:08:39.169Z",
+      "observasi": "2026-12-19T16:59:00.000Z",
+      "label": "Prakiraan harian 2026-12-06–2026-12-19 (14 hari, zona Asia/Jakarta) pada titik di dalam batas kabupaten/kota",
       "catatan": "Curah hujan harian model ECMWF via Open-Meteo, dalam milimeter (precipitation_sum). Bukan peluang dalam persen. Sel bertanda ya bila milimeter lebih dari 20."
     },
     "bmkg": {
