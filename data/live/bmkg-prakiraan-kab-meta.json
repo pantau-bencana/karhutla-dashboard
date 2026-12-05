@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-05T01:57:15.457Z",
-  "observed_at": "2026-12-05T00:00:00Z",
-  "observed_label": "Analisis BMKG 5 Des 2026, 07.00 WIB. Diambil 5 Des 2026, 08.57 WIB. Tanggal pada cuplikan: 2026-12-05, 2026-12-06, 2026-12-07.",
-  "analisis_lebih_lama": false,
+  "fetched_at": "2026-12-05T19:27:22.847Z",
+  "observed_at": "2026-12-05T12:00:00Z",
+  "observed_label": "Analisis BMKG 5 Des 2026, 19.00 WIB, lebih lama dari hari 6 Desember 2026. Bukan terbitan hari itu. Diambil 6 Des 2026, 02.27 WIB. Tanggal pada cuplikan: 2026-12-06, 2026-12-07, 2026-12-08.",
+  "analisis_lebih_lama": true,
   "tanggal": [
-    "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "kept_previous": false,
   "diminta": 510,
   "berhasil": 510,
   "gagal": 0,
-  "record_count": 10749,
+  "record_count": 9180,
   "titik": "satu adm4 per kab/kota",
   "error": null
 }
