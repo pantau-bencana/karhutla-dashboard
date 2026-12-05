@@ -9,9 +9,9 @@
       "jenis": "bibit",
       "kalimat": "Bibit Siklon Tropis 92W terbentuk pada tanggal 03 Desember 2026 pukul 19.00 WIB.",
       "lokasi": "",
-      "dampak": "Cuaca ekstrem: Kalimantan Utara.",
-      "cuaca_ekstrem": "Kalimantan Utara",
-      "gelombang_tinggi": "",
+      "dampak": "Cuaca ekstrem: Kalimantan Utara; Kalimantan Timur; Kalimantan Tengah; Kalimantan Barat. Gelombang tinggi: (D.01. Laut Natuna Utara).",
+      "cuaca_ekstrem": "Kalimantan Utara; Kalimantan Timur; Kalimantan Tengah; Kalimantan Barat",
+      "gelombang_tinggi": "(D.01. Laut Natuna Utara)",
       "angin_kencang": "",
       "dampak_status": "",
       "berlaku_hingga": "",
@@ -20,12 +20,12 @@
       "luar_tcwc": false,
       "sumber": "halaman",
       "agensi": "BMKG",
-      "lintang": 9.5,
-      "bujur": 118.7,
+      "lintang": 12.3,
+      "bujur": 112.3,
       "tekanan_hpa": 1009,
-      "angin_knot": 20,
+      "angin_knot": 25,
       "kategori": "L",
-      "waktu_analisis": "2026-12-04T12:00:00.000Z"
+      "waktu_analisis": "2026-12-05T12:00:00.000Z"
     },
     {
       "nama": "Bertrand",
@@ -33,9 +33,9 @@
       "jenis": "siklon",
       "kalimat": "Siklon Tropis Bertrand berkembang dari Bibit Siklon Tropis 90S yang terbentuk di Samudra Hindia barat Bengkulu pada 28 November 2026 pukul 07.00 WIB dan mencapai intensitas siklon tropis pada 04 Desember 2026 pukul 01.00 WIB di dalam wilayah monitoring TCWC Jakarta.",
       "lokasi": "dalam wilayah monitoring TCWC Jakarta",
-      "dampak": "Gelombang tinggi: (C.01. Perairan barat Lampung); (B.09. Samudera Hindia barat Kep. Mentawai); (C.05. Samudera Hindia barat Lampung); (B.12. Samudera Hindia barat Bengkulu).",
+      "dampak": "Gelombang tinggi: (C.05. Samudera Hindia barat Lampung); (B.12. Samudera Hindia barat Bengkulu); (B.09. Samudera Hindia barat Kep. Mentawai).",
       "cuaca_ekstrem": "",
-      "gelombang_tinggi": "(C.01. Perairan barat Lampung); (B.09. Samudera Hindia barat Kep. Mentawai); (C.05. Samudera Hindia barat Lampung); (B.12. Samudera Hindia barat Bengkulu)",
+      "gelombang_tinggi": "(C.05. Samudera Hindia barat Lampung); (B.12. Samudera Hindia barat Bengkulu); (B.09. Samudera Hindia barat Kep. Mentawai)",
       "angin_kencang": "",
       "dampak_status": "",
       "berlaku_hingga": "",
@@ -44,25 +44,25 @@
       "luar_tcwc": false,
       "sumber": "halaman",
       "agensi": "BMKG",
-      "lintang": -5.4,
-      "bujur": 87.3,
-      "tekanan_hpa": 969,
-      "angin_knot": 80,
+      "lintang": -5,
+      "bujur": 86,
+      "tekanan_hpa": 980,
+      "angin_knot": 65,
       "kategori": "3",
-      "waktu_analisis": "2026-12-04T12:00:00.000Z"
+      "waktu_analisis": "2026-12-05T12:00:00.000Z"
     }
   ],
   "ikhtisar": {
     "status": "ok",
     "galat": "",
-    "terbit": "2026-12-04",
+    "terbit": "2026-12-05",
     "url": "https://dataweb.bmkg.go.id/cuaca/dokumen/ikhtisar-cuaca-harian.pdf",
     "sistem": [
       {
         "nama": "Bertrand",
         "tahap": "Siklon Tropis kategori 3",
         "lokasi": "Samudra Hindia barat Bengkulu",
-        "dampak": "Menginduksi konvergensi dan konfluensi di sekitar Samudera Hindia barat Sumatera Barat- Lampung, Pesisir Barat Sumatera Utara hingga Lampung.",
+        "dampak": "Menginduksi konvergensi dan konfluensi di sekitar Samudera Hindia barat Bengkulu.",
         "sumber": "ikhtisar"
       }
     ]
@@ -94,11 +94,11 @@
       }
     ],
     "url": "https://www.bmkg.go.id/siaran-pers",
-    "fetched_at": "2026-12-05T04:33:25.217Z",
+    "fetched_at": "2026-12-05T14:34:48.230Z",
     "kept_previous": false
   },
-  "fetched_at": "2026-12-05T04:33:25.217Z",
-  "pdf_diubah": "Fri, 04 Dec 2026 07:58:30 GMT",
+  "fetched_at": "2026-12-05T14:34:48.230Z",
+  "pdf_diubah": "Sat, 05 Dec 2026 07:19:05 GMT",
   "url_halaman": "https://www.bmkg.go.id/cuaca/siklon-tropis",
   "url_tcwc": "https://tropicalcyclone.bmkg.go.id/",
   "dampak_otomatis": {
@@ -109,7 +109,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-05T04:33:40.505Z",
+      "fetched_at": "2026-12-05T14:35:01.498Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -118,7 +118,7 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-05T04:33:40.688Z",
+      "fetched_at": "2026-12-05T14:35:01.585Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
