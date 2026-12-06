@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T18:12:49.466Z",
+  "fetched_at": "2026-12-06T00:18:36.129Z",
   "sumber": "PVMBG",
   "url_tingkat": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
   "url_letusan": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
@@ -777,6 +777,15 @@
   "vona": [
     {
       "jenis": "vona",
+      "gunung": "Semeru",
+      "waktu": "2026-12-05T21:35:00Z",
+      "waktu_teks": "20261205/2135Z",
+      "teks": "Eruption with volcanic ash cloud at 2135 UTC (0435 local). Best estimate of ash-cloud top is around 13363 FT (4176 M) above sea level or 1600 FT (500 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer.",
+      "tinggi_kolom_m": 4176,
+      "url": "https://magma.esdm.go.id/vona/f1e9e279-3105-4327-bb02-244c4d1ef452"
+    },
+    {
+      "jenis": "vona",
       "gunung": "Ibu",
       "waktu": "2026-12-05T12:36:00Z",
       "waktu_teks": "20261205/1236Z",
@@ -900,15 +909,6 @@
       "teks": "Eruption with volcanic ash cloud at 1606 UTC (2306 local). Best estimate of ash-cloud top is around 15923 FT (4976 M) above sea level or 4160 FT (1300 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer.",
       "tinggi_kolom_m": 4976,
       "url": "https://magma.esdm.go.id/vona/f4795dcc-1fa7-48af-9a58-33335173d364"
-    },
-    {
-      "jenis": "vona",
-      "gunung": "Semeru",
-      "waktu": "2026-12-04T14:29:00Z",
-      "waktu_teks": "20261204/1429Z",
-      "teks": "Eruption with volcanic ash cloud at 1429 UTC (2129 local). Best estimate of ash-cloud top is around 14323 FT (4476 M) above sea level or 2560 FT (800 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer.",
-      "tinggi_kolom_m": 4476,
-      "url": "https://magma.esdm.go.id/vona/8c713fa3-4a51-4802-bbd1-4e9ad19fc97c"
     }
   ]
 }
