@@ -1665,21 +1665,13 @@
       "kode": "52.04",
       "kabupaten": "Sumbawa",
       "provinsi": "Nusa Tenggara Barat",
-      "fwi_rata": 0.02,
+      "fwi_rata": 0.03,
       "fwi_maks": 0.16,
-      "n_sel": 9
+      "n_sel": 8
     },
     {
       "kode": "52.05",
       "kabupaten": "Dompu",
-      "provinsi": "Nusa Tenggara Barat",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 3
-    },
-    {
-      "kode": "52.06",
-      "kabupaten": "Bima",
       "provinsi": "Nusa Tenggara Barat",
       "fwi_rata": 0,
       "fwi_maks": 0,
@@ -1692,14 +1684,6 @@
       "fwi_rata": 0.01,
       "fwi_maks": 0.02,
       "n_sel": 3
-    },
-    {
-      "kode": "52.72",
-      "kabupaten": "Kota Bima",
-      "provinsi": "Nusa Tenggara Barat",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 1
     },
     {
       "kode": "53.01",
@@ -1750,6 +1734,14 @@
       "n_sel": 1
     },
     {
+      "kode": "53.08",
+      "kabupaten": "Ende",
+      "provinsi": "Nusa Tenggara Timur",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 3
+    },
+    {
       "kode": "53.09",
       "kabupaten": "Ngada",
       "provinsi": "Nusa Tenggara Timur",
@@ -1769,9 +1761,9 @@
       "kode": "53.11",
       "kabupaten": "Sumba Timur",
       "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.01,
-      "fwi_maks": 0.07,
-      "n_sel": 6
+      "fwi_rata": 0.09,
+      "fwi_maks": 0.57,
+      "n_sel": 7
     },
     {
       "kode": "53.12",
@@ -1801,9 +1793,17 @@
       "kode": "53.15",
       "kabupaten": "Manggarai Barat",
       "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.02,
-      "fwi_maks": 0.06,
-      "n_sel": 4
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 3
+    },
+    {
+      "kode": "53.16",
+      "kabupaten": "Nagekeo",
+      "provinsi": "Nusa Tenggara Timur",
+      "fwi_rata": 0.01,
+      "fwi_maks": 0.03,
+      "n_sel": 2
     },
     {
       "kode": "53.17",
