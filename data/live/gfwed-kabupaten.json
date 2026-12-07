@@ -1726,6 +1726,14 @@
       "n_sel": 3
     },
     {
+      "kode": "53.05",
+      "kabupaten": "Alor",
+      "provinsi": "Nusa Tenggara Timur",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 1
+    },
+    {
       "kode": "53.06",
       "kabupaten": "Flores Timur",
       "provinsi": "Nusa Tenggara Timur",
@@ -1769,9 +1777,9 @@
       "kode": "53.11",
       "kabupaten": "Sumba Timur",
       "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.09,
+      "fwi_rata": 0.57,
       "fwi_maks": 0.57,
-      "n_sel": 7
+      "n_sel": 1
     },
     {
       "kode": "53.12",
@@ -1836,6 +1844,14 @@
       "fwi_rata": 0,
       "fwi_maks": 0,
       "n_sel": 2
+    },
+    {
+      "kode": "53.21",
+      "kabupaten": "Malaka",
+      "provinsi": "Nusa Tenggara Timur",
+      "fwi_rata": 1.7,
+      "fwi_maks": 1.7,
+      "n_sel": 1
     },
     {
       "kode": "61.01",
