@@ -46,28 +46,12 @@
       "n_sel": 2
     },
     {
-      "kode": "11.06",
-      "kabupaten": "Aceh Besar",
-      "provinsi": "Aceh",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 4
-    },
-    {
       "kode": "11.07",
       "kabupaten": "Pidie",
       "provinsi": "Aceh",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 3
-    },
-    {
-      "kode": "11.08",
-      "kabupaten": "Aceh Utara",
-      "provinsi": "Aceh",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 3
+      "n_sel": 1
     },
     {
       "kode": "11.10",
@@ -76,14 +60,6 @@
       "fwi_rata": 0,
       "fwi_maks": 0,
       "n_sel": 1
-    },
-    {
-      "kode": "11.11",
-      "kabupaten": "Bireuen",
-      "provinsi": "Aceh",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 2
     },
     {
       "kode": "11.12",
@@ -100,14 +76,6 @@
       "fwi_rata": 0,
       "fwi_maks": 0,
       "n_sel": 8
-    },
-    {
-      "kode": "11.14",
-      "kabupaten": "Aceh Jaya",
-      "provinsi": "Aceh",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 4
     },
     {
       "kode": "11.15",
@@ -128,14 +96,6 @@
     {
       "kode": "11.17",
       "kabupaten": "Bener Meriah",
-      "provinsi": "Aceh",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 2
-    },
-    {
-      "kode": "11.18",
-      "kabupaten": "Pidie Jaya",
       "provinsi": "Aceh",
       "fwi_rata": 0,
       "fwi_maks": 0,
@@ -1425,9 +1385,9 @@
       "kode": "35.10",
       "kabupaten": "Banyuwangi",
       "provinsi": "Jawa Timur",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 1
+      "fwi_rata": 0.02,
+      "fwi_maks": 0.06,
+      "n_sel": 4
     },
     {
       "kode": "35.11",
@@ -1596,6 +1556,14 @@
       "fwi_rata": 0.02,
       "fwi_maks": 0.03,
       "n_sel": 2
+    },
+    {
+      "kode": "51.01",
+      "kabupaten": "Jembrana",
+      "provinsi": "Bali",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 1
     },
     {
       "kode": "51.02",
@@ -1836,6 +1804,14 @@
       "fwi_rata": 0,
       "fwi_maks": 0,
       "n_sel": 2
+    },
+    {
+      "kode": "53.21",
+      "kabupaten": "Malaka",
+      "provinsi": "Nusa Tenggara Timur",
+      "fwi_rata": 0.16,
+      "fwi_maks": 0.16,
+      "n_sel": 1
     },
     {
       "kode": "61.01",
@@ -2227,7 +2203,7 @@
       "provinsi": "Kalimantan Utara",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 42
+      "n_sel": 41
     },
     {
       "kode": "65.03",
@@ -2235,7 +2211,7 @@
       "provinsi": "Kalimantan Utara",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 13
+      "n_sel": 3
     },
     {
       "kode": "65.04",
