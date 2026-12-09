@@ -46,12 +46,28 @@
       "n_sel": 2
     },
     {
+      "kode": "11.06",
+      "kabupaten": "Aceh Besar",
+      "provinsi": "Aceh",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 4
+    },
+    {
       "kode": "11.07",
       "kabupaten": "Pidie",
       "provinsi": "Aceh",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 1
+      "n_sel": 3
+    },
+    {
+      "kode": "11.08",
+      "kabupaten": "Aceh Utara",
+      "provinsi": "Aceh",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 3
     },
     {
       "kode": "11.10",
@@ -60,6 +76,14 @@
       "fwi_rata": 0,
       "fwi_maks": 0,
       "n_sel": 1
+    },
+    {
+      "kode": "11.11",
+      "kabupaten": "Bireuen",
+      "provinsi": "Aceh",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 2
     },
     {
       "kode": "11.12",
@@ -76,6 +100,14 @@
       "fwi_rata": 0,
       "fwi_maks": 0,
       "n_sel": 8
+    },
+    {
+      "kode": "11.14",
+      "kabupaten": "Aceh Jaya",
+      "provinsi": "Aceh",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 4
     },
     {
       "kode": "11.15",
@@ -96,6 +128,14 @@
     {
       "kode": "11.17",
       "kabupaten": "Bener Meriah",
+      "provinsi": "Aceh",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 2
+    },
+    {
+      "kode": "11.18",
+      "kabupaten": "Pidie Jaya",
       "provinsi": "Aceh",
       "fwi_rata": 0,
       "fwi_maks": 0,
@@ -1662,30 +1702,6 @@
       "n_sel": 1
     },
     {
-      "kode": "53.01",
-      "kabupaten": "Kupang",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.01,
-      "fwi_maks": 0.05,
-      "n_sel": 6
-    },
-    {
-      "kode": "53.02",
-      "kabupaten": "Timor Tengah Selatan",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.07,
-      "fwi_maks": 0.14,
-      "n_sel": 3
-    },
-    {
-      "kode": "53.03",
-      "kabupaten": "Timor Tengah Utara",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 3
-    },
-    {
       "kode": "53.05",
       "kabupaten": "Alor",
       "provinsi": "Nusa Tenggara Timur",
@@ -1734,35 +1750,11 @@
       "n_sel": 1
     },
     {
-      "kode": "53.11",
-      "kabupaten": "Sumba Timur",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0,
-      "fwi_maks": 0.01,
-      "n_sel": 7
-    },
-    {
-      "kode": "53.12",
-      "kabupaten": "Sumba Barat",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 1
-    },
-    {
       "kode": "53.13",
       "kabupaten": "Lembata",
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 1
-    },
-    {
-      "kode": "53.14",
-      "kabupaten": "Rote Ndao",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.87,
-      "fwi_maks": 0.87,
       "n_sel": 1
     },
     {
@@ -1782,36 +1774,12 @@
       "n_sel": 2
     },
     {
-      "kode": "53.17",
-      "kabupaten": "Sumba Tengah",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 2
-    },
-    {
-      "kode": "53.18",
-      "kabupaten": "Sumba Barat Daya",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 2
-    },
-    {
       "kode": "53.19",
       "kabupaten": "Manggarai Timur",
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
       "n_sel": 2
-    },
-    {
-      "kode": "53.21",
-      "kabupaten": "Malaka",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.16,
-      "fwi_maks": 0.16,
-      "n_sel": 1
     },
     {
       "kode": "61.01",
@@ -2203,7 +2171,7 @@
       "provinsi": "Kalimantan Utara",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 41
+      "n_sel": 42
     },
     {
       "kode": "65.03",
@@ -2211,7 +2179,7 @@
       "provinsi": "Kalimantan Utara",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 3
+      "n_sel": 13
     },
     {
       "kode": "65.04",
