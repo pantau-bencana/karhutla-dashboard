@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:55:36.992Z",
+  "generated_at": "2026-12-10T04:37:43.372Z",
   "schedule": {
     "cron": "17 */3 * * *",
     "cron_cadangan": "47 1-23/3 * * *",
@@ -7,7 +7,7 @@
     "timezone": "UTC",
     "display_timezone": "Asia/Jakarta"
   },
-  "next_run": "2026-12-10T03:17:00.000Z",
+  "next_run": "2026-12-10T04:47:00.000Z",
   "firms_key": "used",
   "datasets": {
     "bmkg_prakiraan": {
@@ -138,9 +138,9 @@
       "expected_max_age_hours": 12960,
       "schedule_interval_hours": 3,
       "fetched_at": "2026-10-21T08:53:13.316Z",
-      "observed_at": "2026-12-09T21:18:14.671Z",
+      "observed_at": "2026-12-10T04:37:44.425Z",
       "observed_label": "514 titik di dalam batas kabupaten/kota. Bukan ibu kota dan bukan koordinat BNPB.",
-      "source_updated_at": "2026-12-09T21:18:14.671Z",
+      "source_updated_at": "2026-12-10T04:37:44.425Z",
       "record_count": 514,
       "status": "ok",
       "error": null,
@@ -178,7 +178,7 @@
       "compares_to": "peluang_hujan",
       "official_url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca",
       "permintaan": 21,
-      "detik": 1.6
+      "detik": 0.5
     },
     "fwi_gwis_pembanding": {
       "id": "fwi_gwis_pembanding",
@@ -212,7 +212,7 @@
       "permintaan": 11,
       "dari_cache": 4626,
       "ditunda": 0,
-      "detik": 2.1
+      "detik": 2.9
     },
     "gfwed_kabupaten": {
       "id": "gfwed_kabupaten",
@@ -230,7 +230,7 @@
       "expected_max_age_hours": 144,
       "schedule_interval_hours": 3,
       "fetched_at": "2026-12-10T02:55:36.992Z",
-      "observed_at": "2026-12-10T02:56:34.338Z",
+      "observed_at": "2026-12-10T04:38:56.713Z",
       "observed_label": "Tanggal data 2026-12-07. 400 kabupaten/kota. Bukan kelas BMKG.",
       "source_updated_at": "2026-12-07T00:00:00.000Z",
       "record_count": 400,
@@ -264,11 +264,11 @@
       "observed_label": "Tidak ada titik pada 5 hari terakhir",
       "source_updated_at": "2026-12-09T21:18:13.619Z",
       "record_count": 0,
-      "status": "ok",
-      "error": null,
+      "status": "failed",
+      "error": "fetch failed",
       "file": "data/live/hotspot.csv",
       "content_hash": "4875f29d7d8eadb3637024a181b20590545b71843627a29ec9701574fafbc431",
-      "kept_previous": false,
+      "kept_previous": true,
       "records_before_boundary": 0,
       "records_after_boundary": 0,
       "dropped_outside_indonesia": 0,
@@ -281,7 +281,8 @@
       "boundary": "BIG – Batas Administrasi Desa/Kelurahan",
       "boundary_edition": "Mei 2021 untuk desa; layer kecamatan revisi 27 Desember 2022 menurut deskripsi layanan",
       "boundary_note": "Layer desa (MapServer/4) berjudul Peta Batas Administrasi Desa, edisi Mei 2021, 1.419 wilayah, dan layanan ini tidak mengirim geometrinya. Layer kecamatan (MapServer/3) pada layanan yang sama memuat nama kecamatan, kabupaten/kota, dan provinsi; deskripsi layanannya menyebut revisi 27 Desember 2022. Padanan adalah pencocokan koordinat pada batas peta, bukan verifikasi lapangan. Cakupan dan batas edisi Mei 2021 tidak lengkap untuk seluruh desa di Indonesia.",
-      "crs": "EPSG:4326. Geometri batas tidak disimpan di repositori."
+      "crs": "EPSG:4326. Geometri batas tidak disimpan di repositori.",
+      "checked_at": "2026-12-10T04:37:43.372Z"
     },
     "irbi": {
       "id": "irbi",
@@ -350,15 +351,15 @@
       "fungsi": "Konteks nowcast sekitar 0–6 jam. Bukan prospek karhutla dan bukan prakiraan 14 hari.",
       "expected_max_age_hours": 8,
       "schedule_interval_hours": 3,
-      "fetched_at": "2026-12-09T21:18:13.619Z",
-      "observed_at": "2026-12-09T21:00:00.000Z",
-      "observed_label": "5 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
-      "source_updated_at": "2026-12-09T21:00:00.000Z",
-      "record_count": 5,
+      "fetched_at": "2026-12-10T04:37:43.372Z",
+      "observed_at": "2026-12-10T04:00:00.000Z",
+      "observed_label": "10 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
+      "source_updated_at": "2026-12-10T04:00:00.000Z",
+      "record_count": 10,
       "status": "ok",
       "error": null,
       "file": "data/live/bmkg-cap.csv",
-      "content_hash": "532f65a52bf958b1a8e9ca30812ea2d2520b51a015963712ed984edf95b6f1be",
+      "content_hash": "6f556f207f9ffa772bfb5113436b4b49a24263ac0dc200b84e0d7d3903f7212f",
       "kept_previous": false
     },
     "dibi_karhutla": {
@@ -386,7 +387,7 @@
       "file": "data/live/dibi-karhutla.csv",
       "content_hash": "a85300f4f2071c0dcb4d43a5ebc4448eda4f2d294ab7c151c7f63610bb48b738",
       "kept_previous": true,
-      "checked_at": "2026-12-09T21:18:13.619Z"
+      "checked_at": "2026-12-10T04:37:43.372Z"
     },
     "dibi_banjir_2024": {
       "id": "dibi_banjir_2024",
@@ -409,11 +410,11 @@
       "source_updated_at": null,
       "record_count": 28,
       "status": "failed",
-      "error": "HTTP 522 {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-522/\",\"title\":\"Error 522: C",
+      "error": "The operation was aborted due to timeout",
       "file": "data/live/dibi-banjir-2024.csv",
       "content_hash": "7402bd116d308873d84b2e21d573409066990d6768bbb68ff01013dfb338bfcc",
       "kept_previous": true,
-      "checked_at": "2026-12-09T21:18:13.619Z"
+      "checked_at": "2026-12-10T04:37:43.372Z"
     },
     "prioritas_aplus": {
       "id": "prioritas_aplus",
@@ -770,15 +771,15 @@
       "limitation": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG. NASA GPM IMERG tidak dipakai. Unduhan Early/Late di PPS mengembalikan HTTP 401 tanpa akun, dan jalur yang terdokumentasi memakai registrasi Earthdata atau PPS. Tidak ada berkas observasi yang diunduh.",
       "fungsi": "Jumlah hujan harian pada titik adm4. Tidak masuk matriks Awas/Siaga/Waspada.",
       "expected_max_age_hours": 36,
-      "fetched_at": "2026-12-10T02:58:26.161Z",
+      "fetched_at": "2026-12-10T04:40:56.668Z",
       "observed_at": "2026-12-10T00:00:00+07:00",
       "observed_label": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG",
       "source_updated_at": "2026-12-10T00:00:00+07:00",
       "record_count": 1542,
       "status": "ok",
-      "error": "20 kab/kota gagal; cuplikan sebelumnya dipertahankan bila ada.",
+      "error": null,
       "file": "data/live/hujan-pembanding-kab.csv",
-      "kept_previous": true,
+      "kept_previous": false,
       "content_hash": null
     }
   }
