@@ -109,17 +109,17 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-10T07:01:30.265Z",
+      "fetched_at": "2026-12-11T00:27:05.468Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
       "sistem": []
     },
     "jtwc": {
-      "status": "ok",
-      "galat": "",
+      "status": "gagal",
+      "galat": "ABIO HTTP 403",
       "fetched_at": "2026-12-10T07:01:30.469Z",
-      "kept_previous": false,
+      "kept_previous": true,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
       "sistem": [

@@ -510,8 +510,8 @@
       "fungsi": "Posisi analisis siklon di Pasifik Utara bagian barat, termasuk Laut Filipina. Bukan peringatan resmi Indonesia.",
       "expected_max_age_hours": 3,
       "schedule_interval_hours": 1,
-      "fetched_at": "2026-12-10T07:01:30.265Z",
-      "observed_at": "2026-12-10T07:01:30.265Z",
+      "fetched_at": "2026-12-11T00:27:05.468Z",
+      "observed_at": "2026-12-11T00:27:05.468Z",
       "observed_label": "Siklon tropis RSMC Tokyo (JMA): tidak ada sistem pada produk ini.",
       "source_updated_at": null,
       "record_count": 0,
@@ -542,12 +542,12 @@
       "observed_label": "Siklon tropis JTWC: KAANI, BERTRAND. Bukan peringatan resmi Indonesia.",
       "source_updated_at": "2026-12-09T12:00:00.000Z",
       "record_count": 2,
-      "status": "ok",
-      "error": null,
+      "status": "failed",
+      "error": "ABIO HTTP 403",
       "file": "data/live/siklon-bmkg.json",
-      "content_hash": "7efdf5b9cf6489740e9ef6bb8c53803be257ffcc7a978b95fd19cdd823e89f3b",
-      "kept_previous": false,
-      "gagal_berturut": 0
+      "content_hash": "fe342a7393ba90797082906d619c514f1e45f2d053ac93297eb7d5abd96754df",
+      "kept_previous": true,
+      "gagal_berturut": 1
     },
     "pvmbg_gunung": {
       "id": "pvmbg_gunung",
