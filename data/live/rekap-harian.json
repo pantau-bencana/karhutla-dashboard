@@ -1,6 +1,6 @@
 {
   "hariWib": "2026-12-16",
-  "generated_at": "2026-12-16T12:56:14.116Z",
+  "generated_at": "2026-12-16T16:20:07.145Z",
   "sumber": {
     "sipongi": {
       "nama": "SiPongi+",
@@ -44,8 +44,8 @@
     "cap": {
       "nama": "Sumber: BMKG",
       "status": "Aktif",
-      "diambil": "2026-12-16T12:53:35.919Z",
-      "observasi": "2026-12-16T12:53:18.000Z",
+      "diambil": "2026-12-16T16:20:06.754Z",
+      "observasi": "2026-12-16T16:17:34.000Z",
       "label": "Nowcast BMKG, dasar waktu 0–3 jam.",
       "catatan": "Cakupan nasional. Tanpa peringatan bukan nol."
     },
@@ -4547,7 +4547,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "11.02": {
@@ -5542,7 +5542,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "11.05": {
@@ -6868,7 +6868,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "11.09": {
@@ -8194,7 +8194,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "11.13": {
@@ -9849,7 +9849,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "11.18": {
@@ -12493,7 +12493,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "12.03": {
@@ -13155,7 +13155,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "12.05": {
@@ -15133,7 +15133,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "12.11": {
@@ -16457,7 +16457,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "12.15": {
@@ -17448,7 +17448,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "12.18": {
@@ -18108,7 +18108,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "12.20": {
@@ -21071,7 +21071,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "12.74": {
@@ -22064,7 +22064,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "12.77": {
@@ -22395,7 +22395,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "12.78": {
@@ -25047,7 +25047,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "13.08": {
@@ -25376,7 +25376,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "13.09": {
@@ -25705,7 +25705,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "13.10": {
@@ -27691,7 +27691,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "13.74": {
@@ -28022,7 +28022,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "13.75": {
@@ -28353,7 +28353,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "13.76": {
@@ -28686,7 +28686,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "13.77": {
@@ -29017,7 +29017,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "14.01": {
@@ -29344,7 +29344,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "14.02": {
@@ -29673,7 +29673,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "14.03": {
@@ -30004,7 +30004,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "14.04": {
@@ -30335,7 +30335,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "14.05": {
@@ -30664,7 +30664,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "14.06": {
@@ -31322,7 +31322,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "14.08": {
@@ -31655,7 +31655,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "14.09": {
@@ -31984,7 +31984,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "14.10": {
@@ -32644,7 +32644,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "14.72": {
@@ -32975,7 +32975,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "15.01": {
@@ -35280,7 +35280,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "15.08": {
@@ -36273,7 +36273,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "15.72": {
@@ -36606,7 +36606,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "16.01": {
@@ -41222,7 +41222,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "16.72": {
@@ -45842,7 +45842,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "18.02": {
@@ -46500,7 +46500,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "18.04": {
@@ -46827,7 +46827,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "18.05": {
@@ -47491,7 +47491,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "18.07": {
@@ -48153,7 +48153,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "18.09": {
@@ -48484,7 +48484,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "18.10": {
@@ -48817,7 +48817,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "18.11": {
@@ -49808,7 +49808,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "18.71": {
@@ -50139,7 +50139,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "18.72": {
@@ -50468,7 +50468,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "19.01": {
@@ -51459,7 +51459,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "19.04": {
@@ -53112,7 +53112,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "21.02": {
@@ -53443,7 +53443,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "21.03": {
@@ -54434,7 +54434,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "21.71": {
@@ -55702,7 +55702,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "31.72": {
@@ -56035,7 +56035,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "31.73": {
@@ -56366,7 +56366,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "31.74": {
@@ -56639,7 +56639,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "31.75": {
@@ -56970,7 +56970,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "32.01": {
@@ -57301,7 +57301,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "32.02": {
@@ -57630,7 +57630,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "32.03": {
@@ -57963,7 +57963,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "32.04": {
@@ -58952,7 +58952,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "32.07": {
@@ -59281,7 +59281,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "32.08": {
@@ -62244,7 +62244,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "32.17": {
@@ -62904,7 +62904,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "32.71": {
@@ -63237,7 +63237,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "32.72": {
@@ -64565,7 +64565,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "32.76": {
@@ -64898,7 +64898,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "32.77": {
@@ -65895,7 +65895,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "33.01": {
@@ -66226,7 +66226,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "33.02": {
@@ -70828,7 +70828,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "33.16": {
@@ -71484,7 +71484,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "33.18": {
@@ -71811,7 +71811,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "33.19": {
@@ -72138,7 +72138,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "33.20": {
@@ -72465,7 +72465,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "33.21": {
@@ -75418,7 +75418,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "33.71": {
@@ -80044,7 +80044,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "35.04": {
@@ -80375,7 +80375,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "35.05": {
@@ -80702,7 +80702,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "35.06": {
@@ -81356,7 +81356,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "35.08": {
@@ -82010,7 +82010,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "35.10": {
@@ -82337,7 +82337,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "35.11": {
@@ -82664,7 +82664,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "35.12": {
@@ -83649,7 +83649,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "35.15": {
@@ -85617,7 +85617,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "35.21": {
@@ -87258,7 +87258,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "35.26": {
@@ -88907,7 +88907,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "35.72": {
@@ -89238,7 +89238,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "35.73": {
@@ -89569,7 +89569,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "35.74": {
@@ -90235,7 +90235,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "35.76": {
@@ -90566,7 +90566,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "35.77": {
@@ -90899,7 +90899,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "35.78": {
@@ -91563,7 +91563,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "36.01": {
@@ -92490,7 +92490,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "36.04": {
@@ -92821,7 +92821,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "36.71": {
@@ -93152,7 +93152,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "36.72": {
@@ -94083,7 +94083,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "51.01": {
@@ -94717,7 +94717,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "51.03": {
@@ -96603,7 +96603,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "51.71": {
@@ -97235,7 +97235,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "52.02": {
@@ -97548,7 +97548,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "52.03": {
@@ -98483,7 +98483,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "52.06": {
@@ -98798,7 +98798,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "52.07": {
@@ -99426,7 +99426,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "52.71": {
@@ -101617,7 +101617,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "53.06": {
@@ -108252,7 +108252,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "61.05": {
@@ -108585,7 +108585,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "61.06": {
@@ -108912,7 +108912,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "61.07": {
@@ -109899,7 +109899,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "61.10": {
@@ -110230,7 +110230,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "61.11": {
@@ -113199,7 +113199,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "62.06": {
@@ -113528,7 +113528,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "62.07": {
@@ -114517,7 +114517,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "62.10": {
@@ -115115,7 +115115,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "62.12": {
@@ -116104,7 +116104,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "63.01": {
@@ -116417,7 +116417,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "63.02": {
@@ -117041,7 +117041,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "63.04": {
@@ -119236,7 +119236,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "63.11": {
@@ -119868,7 +119868,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "63.72": {
@@ -120183,7 +120183,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "64.01": {
@@ -130245,7 +130245,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "72.03": {
@@ -130556,7 +130556,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "72.04": {
@@ -138421,7 +138421,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "73.16": {
@@ -139362,7 +139362,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "73.22": {
@@ -139673,7 +139673,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "73.24": {
@@ -139984,7 +139984,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "73.26": {
@@ -148800,7 +148800,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "76.02": {
@@ -149117,7 +149117,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "76.03": {
@@ -149434,7 +149434,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "76.04": {
@@ -149751,7 +149751,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "76.05": {
@@ -150068,7 +150068,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "76.06": {
@@ -150383,7 +150383,7 @@
         "2026-12-13": "Hujan Lebat dan Petir · Moderate",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "81.01": {
@@ -162694,7 +162694,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "94.01": {
@@ -162997,7 +162997,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "94.02": {
@@ -163300,7 +163300,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "94.03": {
@@ -163601,7 +163601,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "94.04": {
@@ -163902,7 +163902,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "94.05": {
@@ -164811,7 +164811,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "94.08": {
@@ -165114,7 +165114,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "95.01": {
@@ -166021,7 +166021,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "95.04": {
@@ -166627,7 +166627,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Tidak ada peringatan"
+        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
       }
     },
     "95.06": {
@@ -166930,7 +166930,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Hujan Lebat dan Petir · Moderate",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "95.07": {
@@ -167536,7 +167536,7 @@
         "2026-12-13": "Tidak ada peringatan",
         "2026-12-14": "Tidak ada peringatan",
         "2026-12-15": "Tidak ada peringatan",
-        "2026-12-16": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-16": "Tidak ada peringatan"
       }
     },
     "96.01": {
