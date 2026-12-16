@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-16T00:46:02.860Z",
-  "rss_published": "2026-12-16T00:45:18.000Z",
+  "fetched_at": "2026-12-16T05:14:27.433Z",
+  "rss_published": "2026-12-16T05:03:36.000Z",
   "sumber": "BMKG",
   "dasar": "Nowcast BMKG, dasar waktu 0–3 jam.",
   "cakupan": "nasional",
-  "jumlah_alert": 10,
-  "jumlah_prov": 10,
-  "baris": 69,
+  "jumlah_alert": 23,
+  "jumlah_prov": 25,
+  "baris": 184,
   "penempatan": "kueri-big",
   "error": null
 }
