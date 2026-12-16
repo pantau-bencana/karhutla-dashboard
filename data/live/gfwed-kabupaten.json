@@ -1203,7 +1203,7 @@
       "provinsi": "Jawa Tengah",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 1
+      "n_sel": 2
     },
     {
       "kode": "33.13",
@@ -1227,7 +1227,7 @@
       "provinsi": "Jawa Tengah",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 2
+      "n_sel": 3
     },
     {
       "kode": "33.17",
@@ -1355,6 +1355,14 @@
       "provinsi": "Jawa Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
+      "n_sel": 2
+    },
+    {
+      "kode": "35.02",
+      "kabupaten": "Ponorogo",
+      "provinsi": "Jawa Timur",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
       "n_sel": 1
     },
     {
@@ -1371,7 +1379,7 @@
       "provinsi": "Jawa Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 1
+      "n_sel": 2
     },
     {
       "kode": "35.05",
@@ -1419,7 +1427,7 @@
       "provinsi": "Jawa Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 4
+      "n_sel": 1
     },
     {
       "kode": "35.11",
@@ -1476,6 +1484,38 @@
       "fwi_rata": 0,
       "fwi_maks": 0,
       "n_sel": 1
+    },
+    {
+      "kode": "35.18",
+      "kabupaten": "Nganjuk",
+      "provinsi": "Jawa Timur",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 2
+    },
+    {
+      "kode": "35.19",
+      "kabupaten": "Madiun",
+      "provinsi": "Jawa Timur",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 1
+    },
+    {
+      "kode": "35.21",
+      "kabupaten": "Ngawi",
+      "provinsi": "Jawa Timur",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 2
+    },
+    {
+      "kode": "35.22",
+      "kabupaten": "Bojonegoro",
+      "provinsi": "Jawa Timur",
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 2
     },
     {
       "kode": "35.23",
@@ -1556,14 +1596,6 @@
       "fwi_rata": 0,
       "fwi_maks": 0,
       "n_sel": 2
-    },
-    {
-      "kode": "51.01",
-      "kabupaten": "Jembrana",
-      "provinsi": "Bali",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 1
     },
     {
       "kode": "51.02",
