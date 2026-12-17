@@ -987,7 +987,7 @@
       "provinsi": "Jawa Barat",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 3
+      "n_sel": 5
     },
     {
       "kode": "32.03",
@@ -1666,8 +1666,8 @@
       "kabupaten": "Sumbawa",
       "provinsi": "Nusa Tenggara Barat",
       "fwi_rata": 0,
-      "fwi_maks": 0.03,
-      "n_sel": 9
+      "fwi_maks": 0,
+      "n_sel": 1
     },
     {
       "kode": "52.05",
@@ -1675,7 +1675,7 @@
       "provinsi": "Nusa Tenggara Barat",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 3
+      "n_sel": 2
     },
     {
       "kode": "52.06",
@@ -1707,7 +1707,7 @@
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 6
+      "n_sel": 5
     },
     {
       "kode": "53.02",
@@ -1778,8 +1778,8 @@
       "kabupaten": "Sumba Timur",
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 6
+      "fwi_maks": 0.02,
+      "n_sel": 7
     },
     {
       "kode": "53.12",
@@ -1795,14 +1795,6 @@
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 1
-    },
-    {
-      "kode": "53.14",
-      "kabupaten": "Rote Ndao",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.2,
-      "fwi_maks": 0.2,
       "n_sel": 1
     },
     {
