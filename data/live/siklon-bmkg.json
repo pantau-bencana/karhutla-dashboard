@@ -109,7 +109,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-17T01:29:39.521Z",
+      "fetched_at": "2026-12-17T08:39:54.895Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -118,30 +118,11 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-17T01:29:39.611Z",
+      "fetched_at": "2026-12-17T08:39:55.196Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
       "sistem": [
-        {
-          "nama": "YANI",
-          "kalimat": "Advisory JTWC ABPW menyebut YANI.",
-          "lokasi": "",
-          "dampak": "-",
-          "agensi": "JTWC",
-          "di_dalam_tcwc": false,
-          "luar_tcwc": false,
-          "sumber": "jtwc",
-          "lintang": -10.5,
-          "bujur": -165.7,
-          "tekanan_hpa": null,
-          "angin_knot": 35,
-          "kategori": "",
-          "waktu_analisis": "2026-12-16T18:00:00.000Z",
-          "kode": "07P",
-          "tahap": "Siklon tropis",
-          "jenis": "siklon"
-        },
         {
           "nama": "BERTRAND",
           "kalimat": "Advisory JTWC ABIO menyebut BERTRAND.",
