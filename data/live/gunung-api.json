@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T23:42:05.095Z",
+  "fetched_at": "2026-12-18T05:39:03.369Z",
   "sumber": "PVMBG",
   "url_tingkat": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
   "url_letusan": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
@@ -641,6 +641,15 @@
     {
       "jenis": "informasi-letusan",
       "gunung": "Ibu",
+      "waktu": "2026-12-18T09:20:00+09:00",
+      "waktu_teks": "09:20 WIT 2026-12-18",
+      "teks": "Terjadi erupsi G. Ibu pada hari Jumat, 18 Desember 2026, pukul 09:20 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1625 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat daya. Erupsi ini terekam di seismograf dengan amplitudo maksimum 20 mm dan durasi 53 detik.",
+      "tinggi_kolom_m": 300,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/0f69e930-fa78-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Ibu",
       "waktu": "2026-12-18T07:41:00+09:00",
       "waktu_teks": "07:41 WIT 2026-12-18",
       "teks": "Terjadi erupsi G. Ibu pada hari Jumat, 18 Desember 2026, pukul 07:41 WIT dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 1825 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 46 detik.",
@@ -763,15 +772,6 @@
       "teks": "Terjadi erupsi G. Ibu pada hari Kamis, 17 Desember 2026, pukul 11:59 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 62 detik.",
       "tinggi_kolom_m": null,
       "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/3b49f90d-f9c6-11f1-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2026-12-17T10:22:00+09:00",
-      "waktu_teks": "10:22 WIT 2026-12-17",
-      "teks": "Terjadi erupsi G. Ibu pada hari Kamis, 17 Desember 2026, pukul 10:22 WIT dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 1825 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 51 detik.",
-      "tinggi_kolom_m": 500,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/cbc5f10c-f9b7-11f1-a61d-005056b54356/show"
     }
   ],
   "vona": [
