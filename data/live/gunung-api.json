@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T18:13:13.889Z",
+  "fetched_at": "2026-12-18T22:13:01.101Z",
   "sumber": "PVMBG",
   "url_tingkat": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
   "url_letusan": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
@@ -640,6 +640,15 @@
   "letusan": [
     {
       "jenis": "informasi-letusan",
+      "gunung": "Semeru",
+      "waktu": "2026-12-19T02:42:00+07:00",
+      "waktu_teks": "02:42 WIB 2026-12-19",
+      "teks": "Terjadi erupsi G. Semeru pada hari Sabtu, 19 Desember 2026, pukul 02:42 WIB dengan tinggi kolom abu teramati ± 100 m di atas puncak (± 3776 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah selatan. Erupsi ini terekam di seismograf dengan amplitudo maksimum 5 mm dan durasi 300 detik.",
+      "tinggi_kolom_m": 100,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/d0c2836b-fb22-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
       "gunung": "Ibu",
       "waktu": "2026-12-18T23:01:00+09:00",
       "waktu_teks": "23:01 WIT 2026-12-18",
@@ -763,15 +772,6 @@
       "teks": "Terjadi erupsi G. Semeru pada hari Kamis, 17 Desember 2026, pukul 18:30 WIB. Visual letusan tidak teramati. Saat laporan ini dibuat, erupsi masih berlangsung.",
       "tinggi_kolom_m": null,
       "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/2c92d009-fa0c-11f1-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2026-12-17T16:54:00+09:00",
-      "waktu_teks": "16:54 WIT 2026-12-17",
-      "teks": "Terjadi erupsi G. Ibu pada hari Kamis, 17 Desember 2026, pukul 16:54 WIT dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 1825 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 61 detik.",
-      "tinggi_kolom_m": 500,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/30b99f60-f9ee-11f1-a61d-005056b54356/show"
     }
   ],
   "vona": [
