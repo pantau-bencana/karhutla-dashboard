@@ -109,7 +109,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-17T20:40:12.240Z",
+      "fetched_at": "2026-12-18T06:51:07.051Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -118,31 +118,11 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-17T20:40:12.370Z",
+      "fetched_at": "2026-12-18T06:51:07.092Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
-      "sistem": [
-        {
-          "nama": "94P",
-          "kalimat": "Advisory JTWC ABPW menyebut invest 94P.",
-          "lokasi": "",
-          "dampak": "-",
-          "agensi": "JTWC",
-          "di_dalam_tcwc": false,
-          "luar_tcwc": false,
-          "sumber": "jtwc",
-          "lintang": -6.4,
-          "bujur": -152.8,
-          "tekanan_hpa": null,
-          "angin_knot": null,
-          "kategori": "",
-          "waktu_analisis": "",
-          "kode": "94P",
-          "tahap": "Invest",
-          "jenis": "bibit"
-        }
-      ]
+      "sistem": []
     }
   }
 }
