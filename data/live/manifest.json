@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:41:28.012Z",
+  "generated_at": "2026-12-19T06:08:25.350Z",
   "schedule": {
     "cron": "17 */3 * * *",
     "cron_cadangan": "47 1-23/3 * * *",
@@ -7,7 +7,7 @@
     "timezone": "UTC",
     "display_timezone": "Asia/Jakarta"
   },
-  "next_run": "2026-12-19T03:17:00.000Z",
+  "next_run": "2026-12-19T07:47:00.000Z",
   "firms_key": "used",
   "datasets": {
     "bmkg_prakiraan": {
@@ -77,7 +77,7 @@
       "fungsi": "Pembanding hujan, suhu, kelembapan, angin, dan hari tanpa hujan. Bukan FDRS dan bukan prakiraan BMKG.",
       "expected_max_age_hours": 36,
       "schedule_interval_hours": 3,
-      "fetched_at": "2026-12-18T19:49:49.148Z",
+      "fetched_at": "2026-12-19T06:08:25.350Z",
       "observed_at": "2026-12-19T16:59:00.000Z",
       "observed_label": "Harian 2026-12-05–2026-12-19 (zona WIB), termasuk hari berjalan",
       "source_updated_at": "2026-12-19T16:59:00.000Z",
@@ -85,7 +85,7 @@
       "status": "ok",
       "error": null,
       "file": "data/live/fdrs_pembanding.csv",
-      "content_hash": "792afe641d36554c55bbc8a97ad2756195f4ef8fb5772a5035183a9831f68197",
+      "content_hash": "c554a31ce8a0418fe7dcbf7463e08e3da2d1f366a3019b228633ae13ee3f4277",
       "kept_previous": false,
       "provider": "Open-Meteo",
       "method": "Nilai harian pada titik tengah kasar enam provinsi prioritas: hujan akumulasi, suhu maksimum, kelembapan rata-rata, angin maksimum, 14 hari ke belakang dan 1 hari berjalan. Hari tanpa hujan dihitung bila hujan harian di bawah 1 mm. Bukan titik kabupaten dan tidak dihitung menjadi FWI.",
@@ -163,7 +163,7 @@
       "fungsi": "Jumlah hujan, peluang hujan, dan angin maksimum 14 hari pada titik wakil kabupaten prioritas. Bukan prakiraan BMKG.",
       "expected_max_age_hours": 36,
       "schedule_interval_hours": 3,
-      "fetched_at": "2026-12-19T00:39:12.530Z",
+      "fetched_at": "2026-12-19T06:08:25.350Z",
       "observed_at": "2027-01-01T16:59:00.000Z",
       "observed_label": "Prakiraan harian 2026-12-19–2027-01-01 (14 hari, zona Asia/Jakarta) pada titik di dalam batas kabupaten/kota",
       "source_updated_at": "2027-01-01T16:59:00.000Z",
@@ -171,14 +171,14 @@
       "status": "ok",
       "error": null,
       "file": "data/live/hujan_14_pembanding.csv",
-      "content_hash": "25f34e5d2c57a338709d92f25e7d1aee532e24e6956c4f569337d2169de45bb4",
+      "content_hash": "25c0c1f3464bb352768e5fa97e07ca6e5f5bc8d84f97bdb837f074974cadedbe",
       "kept_previous": false,
       "provider": "Open-Meteo",
       "method": "forecast_days 14 pada API prakiraan, zona Asia/Jakarta untuk semua titik termasuk Kalimantan Selatan. curah hujan adalah precipitation_sum (mm). Peluang adalah precipitation_probability_max: peluang ensemble hujan di atas 0,1 mm, nilai maksimum pada hari itu, dalam persen. Angin adalah wind_speed_10m_max (km/jam). Titik adalah lintang/bujur pada baris kabupaten Satu Data BNPB, bukan batas administrasi dan bukan kotak perkiraan. Jumlah kejadian bencana pada tabel itu tidak dibaca.",
       "compares_to": "peluang_hujan",
       "official_url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca",
       "permintaan": 21,
-      "detik": 0.6
+      "detik": 1.6
     },
     "fwi_gwis_pembanding": {
       "id": "fwi_gwis_pembanding",
@@ -351,15 +351,15 @@
       "fungsi": "Konteks nowcast sekitar 0–6 jam. Bukan prospek karhutla dan bukan prakiraan 14 hari.",
       "expected_max_age_hours": 8,
       "schedule_interval_hours": 3,
-      "fetched_at": "2026-12-19T01:41:28.012Z",
-      "observed_at": "2026-12-19T01:10:00.000Z",
-      "observed_label": "9 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
-      "source_updated_at": "2026-12-19T01:10:00.000Z",
-      "record_count": 9,
+      "fetched_at": "2026-12-19T06:08:25.350Z",
+      "observed_at": "2026-12-19T05:10:00.000Z",
+      "observed_label": "23 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
+      "source_updated_at": "2026-12-19T05:10:00.000Z",
+      "record_count": 23,
       "status": "ok",
       "error": null,
       "file": "data/live/bmkg-cap.csv",
-      "content_hash": "30b1c399fda5516e3b7d805b2f956e7c043b44b2eb53c785848f32d2e0b08ffb",
+      "content_hash": "5e6cdcecac3780f86b1a12cdb41f42929da56733a6bfe46458e50a6536e069dc",
       "kept_previous": false
     },
     "dibi_karhutla": {
@@ -769,7 +769,7 @@
       "limitation": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG. NASA GPM IMERG tidak dipakai. Unduhan Early/Late di PPS mengembalikan HTTP 401 tanpa akun, dan jalur yang terdokumentasi memakai registrasi Earthdata atau PPS. Tidak ada berkas observasi yang diunduh.",
       "fungsi": "Jumlah hujan harian pada titik adm4. Tidak masuk matriks Awas/Siaga/Waspada.",
       "expected_max_age_hours": 36,
-      "fetched_at": "2026-12-19T01:49:31.956Z",
+      "fetched_at": "2026-12-19T06:48:49.815Z",
       "observed_at": "2026-12-19T00:00:00+07:00",
       "observed_label": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG",
       "source_updated_at": "2026-12-19T00:00:00+07:00",
