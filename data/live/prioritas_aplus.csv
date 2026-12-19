@@ -1,82 +1,82 @@
 kode,kab,prov,n_titik,src,skor,lolos,data_ok,G_kering,G_cuaca,I1,fwi_titik_maks,ffmc78_hari,dc_maks,gwis_hari,I2,I3,irbi_kelas,I4,hs_hari,rI1,rI2,rI3,rI4,peringkat_semua,peringkat_daftar,satu_titik
-14.01,Kampar,Riau,1,titik_wakil,0.532,False,True,False,False,0.056,0.142,0,6.782,9,0.157,20.630,Tinggi,,,0.538,0.558,0.500,,34,,True
-14.02,Indragiri Hulu,Riau,1,titik_wakil,0.769,False,True,False,False,0.050,0.120,0,6.833,9,0.373,25.200,Tinggi,,,0.487,0.968,0.853,,5,,True
-14.03,Bengkalis,Riau,1,titik_wakil,0.496,False,True,False,False,0.014,0.047,0,6.865,9,0.157,25.200,Tinggi,,,0.077,0.558,0.853,,42,,True
-14.04,Indragiri Hilir,Riau,1,titik_wakil,0.622,False,True,False,False,0.015,0.049,0,6.871,9,0.314,25.200,Tinggi,,,0.103,0.910,0.853,,18,,True
-14.05,Pelalawan,Riau,1,titik_wakil,0.722,False,True,False,False,0.042,0.119,0,9.595,9,0.333,25.200,Tinggi,,,0.385,0.929,0.853,,7,,True
-14.06,Rokan Hulu,Riau,1,titik_wakil,0.583,False,True,False,False,0.048,0.123,0,6.829,9,0.176,22.560,Tinggi,,,0.462,0.673,0.615,,22,,True
-14.07,Rokan Hilir,Riau,1,titik_wakil,0.479,False,True,False,False,0.004,0.009,0,6.727,9,0.157,25.200,Tinggi,,,0.026,0.558,0.853,,45,,True
-14.08,Siak,Riau,1,titik_wakil,0.532,False,True,False,False,0.024,0.052,0,6.717,9,0.392,18.220,Tinggi,,,0.179,0.987,0.429,,35,,True
-14.09,Kuantan Singingi,Riau,1,titik_wakil,0.803,False,True,False,False,0.110,0.221,0,9.786,9,0.176,25.200,Tinggi,,,0.885,0.673,0.853,,3,,True
-14.10,Kepulauan Meranti,Riau,1,titik_wakil,0.547,False,True,False,False,0.015,0.106,0,12.891,9,0.176,25.200,Tinggi,,,0.115,0.673,0.853,,31,,True
-14.71,Kota Pekanbaru,Riau,1,titik_wakil,0.635,False,True,False,False,0.039,0.089,0,6.876,9,0.275,24.480,Tinggi,,,0.346,0.878,0.679,,17,,True
-14.72,Kota Dumai,Riau,1,titik_wakil,0.241,False,True,False,False,0.014,0.045,0,6.616,9,0.118,16.050,Tinggi,,,0.090,0.391,0.244,,75,,True
-15.01,Kerinci,Jambi,1,titik_wakil,0.429,False,True,False,False,0.018,0.113,0,6.135,9,0.098,25.200,Tinggi,,,0.128,0.308,0.853,,53,,True
-15.02,Merangin,Jambi,1,titik_wakil,0.686,False,True,False,False,0.157,0.257,0,7.386,9,0.078,25.200,Tinggi,,,0.987,0.218,0.853,,10,,True
-15.03,Sarolangun,Jambi,1,titik_wakil,0.801,False,True,False,False,0.092,0.165,0,6.784,9,0.196,25.200,Tinggi,,,0.795,0.756,0.853,,4,,True
-15.04,Batanghari,Jambi,1,titik_wakil,0.656,False,True,False,False,0.040,0.115,0,7.501,9,0.196,25.200,Tinggi,,,0.359,0.756,0.853,,13,,True
-15.05,Muaro Jambi,Jambi,1,titik_wakil,0.737,False,True,False,False,0.043,0.068,0,11.640,9,0.353,25.200,Tinggi,,,0.410,0.949,0.853,,6,,True
-15.06,Tanjung Jabung Barat,Jambi,1,titik_wakil,0.502,False,True,False,False,0.035,0.113,0,10.838,9,0.275,16.740,Tinggi,,,0.295,0.878,0.333,,39,,True
-15.07,Tanjung Jabung Timur,Jambi,1,titik_wakil,0.581,False,True,False,False,0.033,0.091,0,16.982,9,0.235,24.580,Tinggi,,,0.244,0.808,0.692,,23,,True
-15.08,Bungo,Jambi,1,titik_wakil,0.541,False,True,False,False,0.059,0.126,0,6.891,9,0.118,23.280,Tinggi,,,0.603,0.391,0.628,,33,,True
-15.09,Tebo,Jambi,1,titik_wakil,0.688,False,True,False,False,0.074,0.160,0,10.464,9,0.157,25.200,Tinggi,,,0.654,0.558,0.853,,9,,True
-15.71,Kota Jambi,Jambi,1,titik_wakil,0.639,False,True,False,False,0.035,0.085,0,6.757,9,0.373,24.180,Tinggi,,,0.282,0.968,0.667,,16,,True
-15.72,Kota Sungai Penuh,Jambi,1,titik_wakil,,False,False,False,False,0.001,0.005,0,5.528,9,0.373,,,,,,,,,,,True
-16.01,Ogan Komering Ulu,Sumatera Selatan,1,titik_wakil,0.647,False,True,False,False,0.179,0.316,0,12.237,9,0.118,21.840,Tinggi,,,1,0.391,0.551,,15,,True
-16.02,Ogan Komering Ilir,Sumatera Selatan,1,titik_wakil,0.673,False,True,False,False,0.148,0.293,0,13.571,9,0.137,22.010,Tinggi,,,0.974,0.468,0.577,,12,,True
-16.03,Muara Enim,Sumatera Selatan,1,titik_wakil,0.470,False,True,False,False,0.118,0.254,0,7.024,9,0.039,17.170,Tinggi,,,0.936,0.090,0.385,,46,,True
-16.04,Lahat,Sumatera Selatan,1,titik_wakil,0.404,False,True,False,False,0.008,0.038,0,6.097,9,0.098,25.200,Tinggi,,,0.051,0.308,0.853,,59,,True
-16.05,Musi Rawas,Sumatera Selatan,1,titik_wakil,0.575,False,True,False,False,0.092,0.187,0,7.718,9,0.020,25.200,Tinggi,,,0.821,0.051,0.853,,25,,True
-16.06,Musi Banyuasin,Sumatera Selatan,1,titik_wakil,0.468,False,True,False,False,0.042,0.109,0,10.085,9,0.157,18.320,Tinggi,,,0.397,0.558,0.449,,47,,True
-16.07,Banyuasin,Sumatera Selatan,1,titik_wakil,0.564,False,True,False,False,0.050,0.120,0,6.912,9,0.255,17.090,Tinggi,,,0.500,0.846,0.346,,29,,True
-16.08,Ogan Komering Ulu Timur,Sumatera Selatan,1,titik_wakil,0.385,False,True,False,False,0.089,0.254,0,8.166,9,0.059,16.120,Tinggi,,,0.744,0.141,0.269,,61,,True
-16.09,Ogan Komering Ulu Selatan,Sumatera Selatan,1,titik_wakil,0.425,False,True,False,False,0.091,0.198,0,6.676,9,0.118,13.410,Tinggi,,,0.769,0.391,0.115,,55,,True
-16.10,Ogan Ilir,Sumatera Selatan,1,titik_wakil,0.423,False,True,False,False,0.092,0.205,0,11.174,9,0.098,13.890,Tinggi,,,0.808,0.308,0.154,,57,,True
-16.11,Empat Lawang,Sumatera Selatan,1,titik_wakil,0.466,False,True,False,False,0.002,0.011,0,6.025,9,0.255,21.560,Tinggi,,,0.013,0.846,0.538,,49,,True
-16.12,Penukal Abab Lematang Ilir,Sumatera Selatan,1,titik_wakil,0.368,False,True,False,False,0.046,0.101,0,6.922,9,0.039,21.860,Tinggi,,,0.449,0.090,0.564,,63,,True
-16.13,Musi Rawas Utara,Sumatera Selatan,1,titik_wakil,0.376,False,True,False,False,0.110,0.348,0,17.472,9,0.020,15.170,Tinggi,,,0.872,0.051,0.205,,62,,True
-16.71,Kota Palembang,Sumatera Selatan,1,titik_wakil,0.611,False,True,False,False,0.052,0.124,0,8.361,9,0.137,25.200,Tinggi,,,0.513,0.468,0.853,,20,,True
-16.72,Kota Pagar Alam,Sumatera Selatan,1,titik_wakil,,False,False,False,False,0.007,0.024,0,10.505,9,0.098,,,,,,,,,,,True
-16.73,Kota Lubuk Linggau,Sumatera Selatan,1,titik_wakil,0.571,False,True,False,False,0.057,0.173,0,8.059,9,0.098,25.200,Tinggi,,,0.551,0.308,0.853,,26,,True
-16.74,Kota Prabumulih,Sumatera Selatan,1,titik_wakil,0.562,False,True,False,False,0.065,0.145,0,6.943,9,0.078,25.200,Tinggi,,,0.615,0.218,0.853,,30,,True
-61.01,Sambas,Kalimantan Barat,1,titik_wakil,0.323,False,True,False,False,0.025,0.111,0,18.713,9,0.157,15.650,Tinggi,,,0.192,0.558,0.218,,69,,True
-61.02,Mempawah,Kalimantan Barat,1,titik_wakil,0.115,False,True,False,False,0.023,0.081,0,9.710,9,0.059,11.100,Sedang,,,0.167,0.141,0.038,,78,,True
-61.03,Sanggau,Kalimantan Barat,1,titik_wakil,0.329,False,True,False,False,0.070,0.235,0,13.151,9,0.078,13.690,Tinggi,,,0.628,0.218,0.141,,68,,True
-61.04,Ketapang,Kalimantan Barat,1,titik_wakil,0.248,False,True,False,False,0.034,0.083,0,6.882,9,0.078,16.080,Tinggi,,,0.269,0.218,0.256,,74,,True
-61.05,Sintang,Kalimantan Barat,1,titik_wakil,0.209,False,True,False,False,0.033,0.083,0,6.741,9,0.020,16.500,Tinggi,,,0.256,0.051,0.321,,76,,True
-61.06,Kapuas Hulu,Kalimantan Barat,1,titik_wakil,0.532,False,True,False,False,0.054,0.094,0,6.919,9,0.078,25.200,Tinggi,,,0.526,0.218,0.853,,36,,True
-61.07,Bengkayang,Kalimantan Barat,1,titik_wakil,0.408,False,True,False,False,0.021,0.067,0,6.852,9,0.176,17.350,Tinggi,,,0.154,0.673,0.397,,58,,True
-61.08,Landak,Kalimantan Barat,1,titik_wakil,0.620,False,True,False,False,0.038,0.118,0,8.626,9,0.176,25.200,Tinggi,,,0.333,0.673,0.853,,19,,True
-61.09,Sekadau,Kalimantan Barat,1,titik_wakil,0.524,False,True,False,False,0.120,0.254,0,17.967,9,0.118,15.660,Tinggi,,,0.949,0.391,0.231,,37,,True
-61.10,Melawi,Kalimantan Barat,1,titik_wakil,0.453,False,True,False,False,0.005,0.026,0,6.427,9,0.137,25.200,Tinggi,,,0.038,0.468,0.853,,51,,True
-61.11,Kayong Utara,Kalimantan Barat,1,titik_wakil,0.425,False,True,False,False,0.032,0.087,0,12.917,9,0.157,19.360,Tinggi,,,0.231,0.558,0.487,,56,,True
-61.12,Kubu Raya,Kalimantan Barat,1,titik_wakil,0.429,False,True,False,False,0.028,0.079,0,6.768,9,0.137,22.240,Tinggi,,,0.218,0.468,0.603,,54,,True
-61.71,Kota Pontianak,Kalimantan Barat,1,titik_wakil,0.276,False,True,False,False,0.046,0.116,0,12.888,9,0.118,5.900,Sedang,,,0.436,0.391,0,,71,,True
-61.72,Kota Singkawang,Kalimantan Barat,1,titik_wakil,0.462,False,True,False,False,0.014,0.041,0,8.949,9,0.137,25.200,Tinggi,,,0.064,0.468,0.853,,50,,True
-62.01,Kotawaringin Barat,Kalimantan Tengah,1,titik_wakil,0.468,False,True,False,False,0.081,0.284,0,13.544,9,0.157,13.660,Tinggi,,,0.718,0.558,0.128,,48,,True
-62.02,Kotawaringin Timur,Kalimantan Tengah,1,titik_wakil,0.162,False,True,False,False,0.044,0.203,0,6.801,9,0,11.700,Sedang,,,0.423,0.013,0.051,,77,,True
-62.03,Kapuas,Kalimantan Tengah,1,titik_wakil,0.440,False,True,False,False,0.075,0.243,0,9.370,9,0.059,20.860,Tinggi,,,0.667,0.141,0.513,,52,,True
-62.04,Barito Selatan,Kalimantan Tengah,1,titik_wakil,0.840,False,True,False,False,0.115,0.417,0,11.462,9,0.196,25.200,Tinggi,,,0.910,0.756,0.853,,2,,True
-62.05,Barito Utara,Kalimantan Tengah,1,titik_wakil,0.581,False,True,False,False,0.090,0.294,0,11.694,9,0.235,14.750,Tinggi,,,0.756,0.808,0.179,,24,,True
-62.06,Katingan,Kalimantan Tengah,1,titik_wakil,0.346,False,True,False,False,0.040,0.210,0,9.781,9,0.059,21.050,Tinggi,,,0.372,0.141,0.526,,66,,True
-62.07,Seruyan,Kalimantan Tengah,1,titik_wakil,0.299,False,True,False,False,0.058,0.231,0,9.505,9,0.078,13.290,Tinggi,,,0.577,0.218,0.103,,70,,True
-62.08,Sukamara,Kalimantan Tengah,1,titik_wakil,0.500,False,True,False,False,0.098,0.351,0,10.454,9,0.098,17.110,Tinggi,,,0.833,0.308,0.359,,40,,True
-62.09,Lamandau,Kalimantan Tengah,1,titik_wakil,0.395,False,True,False,False,0.019,0.057,0,6.616,9,0.176,17.150,Tinggi,,,0.141,0.673,0.372,,60,,True
-62.10,Gunung Mas,Kalimantan Tengah,1,titik_wakil,0.368,False,True,False,False,0.036,0.110,0,6.693,9,0.059,23.800,Tinggi,,,0.308,0.141,0.654,,64,,True
-62.11,Pulang Pisau,Kalimantan Tengah,1,titik_wakil,0.107,False,True,False,False,-9999,-9999,0,-9999,9,0,16.470,Tinggi,,,0,0.013,0.308,,79,,True
-62.12,Murung Raya,Kalimantan Tengah,1,titik_wakil,0.882,False,True,False,False,0.111,0.283,0,10.598,9,0.294,25.200,Tinggi,,,0.897,0.897,0.853,,1,,True
-62.13,Barito Timur,Kalimantan Tengah,1,titik_wakil,0.609,False,True,False,False,0.057,0.335,0,16.560,9,0.176,22.120,Tinggi,,,0.564,0.673,0.590,,21,,True
-62.71,Kota Palangkaraya,Kalimantan Tengah,1,titik_wakil,0.265,False,True,False,False,0.059,0.165,0,6.841,9,0,14.850,Tinggi,,,0.590,0.013,0.192,,72,,True
-63.01,Tanah Laut,Kalimantan Selatan,1,titik_wakil,0.256,False,True,False,False,0.027,0.192,0,10.326,9,0.039,18.670,Tinggi,,,0.205,0.090,0.474,,73,,True
-63.02,Kotabaru,Kalimantan Selatan,1,titik_wakil,0.675,False,True,False,False,0.087,0.242,0,35.651,9,0.412,16.420,Tinggi,,,0.731,1,0.295,,11,,True
-63.03,Banjar,Kalimantan Selatan,1,titik_wakil,0.485,False,True,False,False,0.080,0.219,0,9.409,9,0.176,12.450,Tinggi,,,0.705,0.673,0.077,,44,,True
-63.04,Barito Kuala,Kalimantan Selatan,1,titik_wakil,0.491,False,True,False,False,0.100,0.203,0,10.153,9,0.078,17.430,Tinggi,,,0.846,0.218,0.410,,43,,True
-63.05,Tapin,Kalimantan Selatan,1,titik_wakil,0.566,False,True,False,False,0.107,0.235,0,8.630,9,0.176,13.980,Tinggi,,,0.859,0.673,0.167,,28,,True
-63.06,Hulu Sungai Selatan,Kalimantan Selatan,1,titik_wakil,0.545,False,True,False,False,0.078,0.148,0,8.479,9,0.176,16.330,Tinggi,,,0.679,0.673,0.282,,32,,True
-63.07,Hulu Sungai Tengah,Kalimantan Selatan,1,titik_wakil,0.654,False,True,False,False,0.049,0.163,0,7.007,9,0.255,23.680,Tinggi,,,0.474,0.846,0.641,,14,,True
-63.08,Hulu Sungai Utara,Kalimantan Selatan,1,titik_wakil,0.498,False,True,False,False,0.122,0.226,0,11.129,9,0.137,12.330,Tinggi,,,0.962,0.468,0.064,,41,,True
-63.09,Tabalong,Kalimantan Selatan,1,titik_wakil,0.571,False,True,False,False,0.038,0.263,0,9.063,9,0.333,18.650,Tinggi,,,0.321,0.929,0.462,,27,,True
-63.10,Tanah Bumbu,Kalimantan Selatan,1,titik_wakil,0.342,False,True,False,False,0.078,0.190,0,58.417,9,0.098,10.600,Sedang,,,0.692,0.308,0.026,,67,,True
-63.11,Balangan,Kalimantan Selatan,1,titik_wakil,0.513,False,True,False,False,0.072,0.225,0,8.016,9,0.235,12.630,Tinggi,,,0.641,0.808,0.090,,38,,True
-63.71,Kota Banjarmasin,Kalimantan Selatan,1,titik_wakil,0.368,False,True,False,False,0.091,0.280,0,8.895,9,0.098,6.350,Sedang,,,0.782,0.308,0.013,,65,,True
-63.72,Kota Banjarbaru,Kalimantan Selatan,1,titik_wakil,0.712,False,True,False,False,0.117,0.295,0,9.820,9,0.216,18.220,Tinggi,,,0.923,0.782,0.429,,8,,True
+14.01,Kampar,Riau,1,titik_wakil,0.335,False,True,False,False,0.078,0.200,0,6.769,9,0,20.630,Tinggi,,,0.462,0.045,0.500,,72,,True
+14.02,Indragiri Hulu,Riau,1,titik_wakil,0.690,False,True,False,False,0.128,0.262,0,7.733,9,0.078,25.200,Tinggi,,,0.782,0.436,0.853,,13,,True
+14.03,Bengkalis,Riau,1,titik_wakil,0.415,False,True,False,False,0.049,0.215,0,6.756,9,0.020,25.200,Tinggi,,,0.244,0.147,0.853,,54,,True
+14.04,Indragiri Hilir,Riau,1,titik_wakil,0.699,False,True,False,False,0.121,0.279,0,7.702,9,0.098,25.200,Tinggi,,,0.692,0.551,0.853,,11,,True
+14.05,Pelalawan,Riau,1,titik_wakil,0.600,False,True,False,False,0.069,0.193,0,6.751,9,0.098,25.200,Tinggi,,,0.397,0.551,0.853,,23,,True
+14.06,Rokan Hulu,Riau,1,titik_wakil,0.404,False,True,False,False,0.051,0.203,0,6.817,9,0.059,22.560,Tinggi,,,0.256,0.340,0.615,,56,,True
+14.07,Rokan Hilir,Riau,1,titik_wakil,0.329,False,True,False,False,0.017,0.140,0,12.808,9,0,25.200,Tinggi,,,0.090,0.045,0.853,,74,,True
+14.08,Siak,Riau,1,titik_wakil,0.269,False,True,False,False,0.032,0.167,0,6.695,9,0.039,18.220,Tinggi,,,0.128,0.250,0.429,,75,,True
+14.09,Kuantan Singingi,Riau,1,titik_wakil,0.771,False,True,False,False,0.162,0.345,0,9.706,9,0.098,25.200,Tinggi,,,0.910,0.551,0.853,,2,,True
+14.10,Kepulauan Meranti,Riau,1,titik_wakil,0.355,False,True,False,False,0.043,0.164,0,6.561,9,0,25.200,Tinggi,,,0.167,0.045,0.853,,68,,True
+14.71,Kota Pekanbaru,Riau,1,titik_wakil,0.434,False,True,False,False,0.065,0.204,0,7.407,9,0.039,24.480,Tinggi,,,0.372,0.250,0.679,,47,,True
+14.72,Kota Dumai,Riau,1,titik_wakil,0.105,False,True,False,False,0.010,0.045,0,6.583,9,0,16.050,Tinggi,,,0.026,0.045,0.244,,79,,True
+15.01,Kerinci,Jambi,1,titik_wakil,0.350,False,True,False,False,0.016,0.119,0,8.787,9,0.020,25.200,Tinggi,,,0.051,0.147,0.853,,70,,True
+15.02,Merangin,Jambi,1,titik_wakil,0.479,False,True,False,False,0.095,0.241,0,6.742,9,0,25.200,Tinggi,,,0.538,0.045,0.853,,41,,True
+15.03,Sarolangun,Jambi,1,titik_wakil,0.603,False,True,False,False,0.105,0.260,0,10.045,9,0.059,25.200,Tinggi,,,0.615,0.340,0.853,,22,,True
+15.04,Batanghari,Jambi,1,titik_wakil,0.729,False,True,False,False,0.122,0.299,0,14.990,9,0.118,25.200,Tinggi,,,0.705,0.628,0.853,,7,,True
+15.05,Muaro Jambi,Jambi,1,titik_wakil,0.716,False,True,False,False,0.123,0.271,0,9.643,9,0.098,25.200,Tinggi,,,0.744,0.551,0.853,,9,,True
+15.06,Tanjung Jabung Barat,Jambi,1,titik_wakil,0.551,False,True,False,False,0.159,0.366,0,14.568,9,0.078,16.740,Tinggi,,,0.885,0.436,0.333,,29,,True
+15.07,Tanjung Jabung Timur,Jambi,1,titik_wakil,0.395,False,True,False,False,0.063,0.161,0,8.441,9,0.020,24.580,Tinggi,,,0.346,0.147,0.692,,57,,True
+15.08,Bungo,Jambi,1,titik_wakil,0.506,False,True,False,False,0.143,0.332,0,13.134,9,0,23.280,Tinggi,,,0.846,0.045,0.628,,35,,True
+15.09,Tebo,Jambi,1,titik_wakil,0.641,False,True,False,False,0.134,0.266,0,8.865,9,0.039,25.200,Tinggi,,,0.821,0.250,0.853,,21,,True
+15.71,Kota Jambi,Jambi,1,titik_wakil,0.769,False,True,False,False,0.133,0.261,0,9.390,9,0.176,24.180,Tinggi,,,0.808,0.833,0.667,,3,,True
+15.72,Kota Sungai Penuh,Jambi,1,titik_wakil,,False,False,False,False,0.000,0.000,0,5.306,9,0.157,,,,,,,,,,,True
+16.01,Ogan Komering Ulu,Sumatera Selatan,1,titik_wakil,0.487,False,True,False,False,0.083,0.255,0,6.829,9,0.078,21.840,Tinggi,,,0.474,0.436,0.551,,37,,True
+16.02,Ogan Komering Ilir,Sumatera Selatan,1,titik_wakil,0.735,False,True,False,False,0.235,0.373,0,7.023,9,0.118,22.010,Tinggi,,,1,0.628,0.577,,5,,True
+16.03,Muara Enim,Sumatera Selatan,1,titik_wakil,0.541,False,True,False,False,0.202,0.374,0,6.905,9,0.039,17.170,Tinggi,,,0.987,0.250,0.385,,30,,True
+16.04,Lahat,Sumatera Selatan,1,titik_wakil,0.355,False,True,False,False,0.016,0.135,0,8.713,9,0.020,25.200,Tinggi,,,0.064,0.147,0.853,,69,,True
+16.05,Musi Rawas,Sumatera Selatan,1,titik_wakil,0.517,False,True,False,False,0.074,0.187,0,6.829,9,0.039,25.200,Tinggi,,,0.449,0.250,0.853,,34,,True
+16.06,Musi Banyuasin,Sumatera Selatan,1,titik_wakil,0.451,False,True,False,False,0.098,0.167,0,6.723,9,0.059,18.320,Tinggi,,,0.564,0.340,0.449,,43,,True
+16.07,Banyuasin,Sumatera Selatan,1,titik_wakil,0.647,False,True,False,False,0.164,0.292,0,6.829,9,0.137,17.090,Tinggi,,,0.923,0.673,0.346,,18,,True
+16.08,Ogan Komering Ulu Timur,Sumatera Selatan,1,titik_wakil,0.451,False,True,False,False,0.176,0.289,0,6.868,9,0.020,16.120,Tinggi,,,0.936,0.147,0.269,,44,,True
+16.09,Ogan Komering Ulu Selatan,Sumatera Selatan,1,titik_wakil,0.126,False,True,False,False,0.008,0.059,0,8.490,9,0.039,13.410,Tinggi,,,0.013,0.250,0.115,,78,,True
+16.10,Ogan Ilir,Sumatera Selatan,1,titik_wakil,0.391,False,True,False,False,0.185,0.455,0,8.859,9,0,13.890,Tinggi,,,0.974,0.045,0.154,,60,,True
+16.11,Empat Lawang,Sumatera Selatan,1,titik_wakil,0.374,False,True,False,False,0.074,0.399,0,8.848,9,0.020,21.560,Tinggi,,,0.436,0.147,0.538,,63,,True
+16.12,Penukal Abab Lematang Ilir,Sumatera Selatan,1,titik_wakil,0.442,False,True,False,False,0.122,0.387,0,10.281,9,0,21.860,Tinggi,,,0.718,0.045,0.564,,46,,True
+16.13,Musi Rawas Utara,Sumatera Selatan,1,titik_wakil,0.220,False,True,False,False,0.057,0.258,0,6.906,9,0.020,15.170,Tinggi,,,0.308,0.147,0.205,,76,,True
+16.71,Kota Palembang,Sumatera Selatan,1,titik_wakil,0.746,False,True,False,False,0.143,0.294,0,6.790,9,0.098,25.200,Tinggi,,,0.833,0.551,0.853,,4,,True
+16.72,Kota Pagar Alam,Sumatera Selatan,1,titik_wakil,,False,False,False,False,0.002,0.012,0,5.854,9,0.020,,,,,,,,,,,True
+16.73,Kota Lubuk Linggau,Sumatera Selatan,1,titik_wakil,0.346,False,True,False,False,0.011,0.048,0,6.591,9,0.020,25.200,Tinggi,,,0.038,0.147,0.853,,71,,True
+16.74,Kota Prabumulih,Sumatera Selatan,1,titik_wakil,0.684,False,True,False,False,0.179,0.540,0,13.488,9,0.039,25.200,Tinggi,,,0.949,0.250,0.853,,15,,True
+61.01,Sambas,Kalimantan Barat,1,titik_wakil,0.667,False,True,False,False,0.161,0.657,1,17.418,9,0.196,15.650,Tinggi,,,0.897,0.885,0.218,,16,,True
+61.02,Mempawah,Kalimantan Barat,1,titik_wakil,0.331,False,True,False,False,0.053,0.206,0,11.456,9,0.137,11.100,Sedang,,,0.282,0.673,0.038,,73,,True
+61.03,Sanggau,Kalimantan Barat,1,titik_wakil,0.585,False,True,False,False,0.122,0.440,0,16.191,9,0.196,13.690,Tinggi,,,0.731,0.885,0.141,,24,,True
+61.04,Ketapang,Kalimantan Barat,1,titik_wakil,0.361,False,True,False,False,0.016,0.059,0,6.599,9,0.157,16.080,Tinggi,,,0.077,0.750,0.256,,66,,True
+61.05,Sintang,Kalimantan Barat,1,titik_wakil,0.541,False,True,False,False,0.108,0.323,0,17.050,9,0.137,16.500,Tinggi,,,0.628,0.673,0.321,,31,,True
+61.06,Kapuas Hulu,Kalimantan Barat,1,titik_wakil,0.694,False,True,False,False,0.128,0.307,0,20.469,9,0.078,25.200,Tinggi,,,0.795,0.436,0.853,,12,,True
+61.07,Bengkayang,Kalimantan Barat,1,titik_wakil,0.568,False,True,False,False,0.074,0.268,0,13.298,9,0.196,17.350,Tinggi,,,0.423,0.885,0.397,,28,,True
+61.08,Landak,Kalimantan Barat,1,titik_wakil,0.660,False,True,False,False,0.054,0.284,0,13.474,9,0.176,25.200,Tinggi,,,0.295,0.833,0.853,,17,,True
+61.09,Sekadau,Kalimantan Barat,1,titik_wakil,0.585,False,True,False,False,0.090,0.268,0,13.661,9,0.333,15.660,Tinggi,,,0.526,1,0.231,,25,,True
+61.10,Melawi,Kalimantan Barat,1,titik_wakil,0.821,False,True,False,False,0.110,0.328,0,19.427,9,0.235,25.200,Tinggi,,,0.641,0.968,0.853,,1,,True
+61.11,Kayong Utara,Kalimantan Barat,1,titik_wakil,0.464,False,True,False,False,0.049,0.281,0,6.861,9,0.137,19.360,Tinggi,,,0.231,0.673,0.487,,42,,True
+61.12,Kubu Raya,Kalimantan Barat,1,titik_wakil,0.541,False,True,False,False,0.053,0.174,0,6.901,9,0.157,22.240,Tinggi,,,0.269,0.750,0.603,,32,,True
+61.71,Kota Pontianak,Kalimantan Barat,1,titik_wakil,0.429,False,True,False,False,0.064,0.260,0,10.980,9,0.216,5.900,Sedang,,,0.359,0.929,0,,49,,True
+61.72,Kota Singkawang,Kalimantan Barat,1,titik_wakil,0.724,False,True,False,False,0.084,0.316,0,10.403,9,0.176,25.200,Tinggi,,,0.487,0.833,0.853,,8,,True
+62.01,Kotawaringin Barat,Kalimantan Tengah,1,titik_wakil,0.538,False,True,False,False,0.089,0.250,0,9.091,9,0.255,13.660,Tinggi,,,0.500,0.987,0.128,,33,,True
+62.02,Kotawaringin Timur,Kalimantan Tengah,1,titik_wakil,0.579,False,True,False,False,0.125,0.269,0,11.179,9,0.216,11.700,Sedang,,,0.756,0.929,0.051,,26,,True
+62.03,Kapuas,Kalimantan Tengah,1,titik_wakil,0.391,False,True,False,False,0.059,0.160,0,8.717,9,0.059,20.860,Tinggi,,,0.321,0.340,0.513,,59,,True
+62.04,Barito Selatan,Kalimantan Tengah,1,titik_wakil,0.686,False,True,False,False,0.125,0.302,0,10.642,9,0.078,25.200,Tinggi,,,0.769,0.436,0.853,,14,,True
+62.05,Barito Utara,Kalimantan Tengah,1,titik_wakil,0.207,False,True,False,False,0.019,0.070,0,6.805,9,0.059,14.750,Tinggi,,,0.103,0.340,0.179,,77,,True
+62.06,Katingan,Kalimantan Tengah,1,titik_wakil,0.432,False,True,False,False,0.047,0.105,0,12.892,9,0.098,21.050,Tinggi,,,0.218,0.551,0.526,,48,,True
+62.07,Seruyan,Kalimantan Tengah,1,titik_wakil,0.421,False,True,False,False,0.070,0.249,0,13.042,9,0.157,13.290,Tinggi,,,0.410,0.750,0.103,,51,,True
+62.08,Sukamara,Kalimantan Tengah,1,titik_wakil,0.481,False,True,False,False,0.036,0.173,0,6.865,9,0.216,17.110,Tinggi,,,0.154,0.929,0.359,,40,,True
+62.09,Lamandau,Kalimantan Tengah,1,titik_wakil,0.647,False,True,False,False,0.100,0.320,0,13.079,9,0.235,17.150,Tinggi,,,0.603,0.968,0.372,,19,,True
+62.10,Gunung Mas,Kalimantan Tengah,1,titik_wakil,0.449,False,True,False,False,0.035,0.087,0,6.776,9,0.098,23.800,Tinggi,,,0.141,0.551,0.654,,45,,True
+62.11,Pulang Pisau,Kalimantan Tengah,1,titik_wakil,0.380,False,True,False,False,-9999,-9999,0,-9999,9,0.176,16.470,Tinggi,,,0,0.833,0.308,,61,,True
+62.12,Murung Raya,Kalimantan Tengah,1,titik_wakil,0.705,False,True,False,False,0.090,0.195,0,9.720,9,0.157,25.200,Tinggi,,,0.513,0.750,0.853,,10,,True
+62.13,Barito Timur,Kalimantan Tengah,1,titik_wakil,0.643,False,True,False,False,0.099,0.261,0,13.485,9,0.157,22.120,Tinggi,,,0.590,0.750,0.590,,20,,True
+62.71,Kota Palangkaraya,Kalimantan Tengah,1,titik_wakil,0.498,False,True,False,False,0.095,0.248,0,11.269,9,0.157,14.850,Tinggi,,,0.551,0.750,0.192,,36,,True
+63.01,Tanah Laut,Kalimantan Selatan,1,titik_wakil,0.363,False,True,False,False,0.043,0.127,0,6.663,9,0.078,18.670,Tinggi,,,0.179,0.436,0.474,,65,,True
+63.02,Kotabaru,Kalimantan Selatan,1,titik_wakil,0.417,False,True,False,False,0.044,0.135,0,7.449,9,0.157,16.420,Tinggi,,,0.205,0.750,0.295,,53,,True
+63.03,Banjar,Kalimantan Selatan,1,titik_wakil,0.393,False,True,False,False,0.119,0.277,0,7.317,9,0.078,12.450,Tinggi,,,0.667,0.436,0.077,,58,,True
+63.04,Barito Kuala,Kalimantan Selatan,1,titik_wakil,0.735,False,True,False,False,0.185,0.307,0,7.059,9,0.176,17.430,Tinggi,,,0.962,0.833,0.410,,6,,True
+63.05,Tapin,Kalimantan Selatan,1,titik_wakil,0.487,False,True,False,False,0.144,0.288,0,12.966,9,0.078,13.980,Tinggi,,,0.859,0.436,0.167,,39,,True
+63.06,Hulu Sungai Selatan,Kalimantan Selatan,1,titik_wakil,0.368,False,True,False,False,0.065,0.191,0,6.893,9,0.078,16.330,Tinggi,,,0.385,0.436,0.282,,64,,True
+63.07,Hulu Sungai Tengah,Kalimantan Selatan,1,titik_wakil,0.487,False,True,False,False,0.044,0.123,0,12.459,9,0.118,23.680,Tinggi,,,0.192,0.628,0.641,,38,,True
+63.08,Hulu Sungai Utara,Kalimantan Selatan,1,titik_wakil,0.361,False,True,False,False,0.121,0.248,0,8.512,9,0.059,12.330,Tinggi,,,0.679,0.340,0.064,,67,,True
+63.09,Tabalong,Kalimantan Selatan,1,titik_wakil,0.376,False,True,False,False,0.027,0.093,0,7.232,9,0.098,18.650,Tinggi,,,0.115,0.551,0.462,,62,,True
+63.10,Tanah Bumbu,Kalimantan Selatan,1,titik_wakil,0.429,False,True,False,False,0.061,0.164,0,8.110,9,0.216,10.600,Sedang,,,0.333,0.929,0.026,,50,,True
+63.11,Balangan,Kalimantan Selatan,1,titik_wakil,0.571,False,True,False,False,0.159,0.280,0,12.955,9,0.157,12.630,Tinggi,,,0.872,0.750,0.090,,27,,True
+63.71,Kota Banjarmasin,Kalimantan Selatan,1,titik_wakil,0.406,False,True,False,False,0.110,0.263,0,6.984,9,0.098,6.350,Sedang,,,0.654,0.551,0.013,,55,,True
+63.72,Kota Banjarbaru,Kalimantan Selatan,1,titik_wakil,0.419,False,True,False,False,0.099,0.222,0,6.886,9,0.039,18.220,Tinggi,,,0.577,0.250,0.429,,52,,True
