@@ -1,6 +1,6 @@
 {
   "hariWib": "2026-12-19",
-  "generated_at": "2026-12-19T00:30:17.036Z",
+  "generated_at": "2026-12-19T00:41:48.367Z",
   "sumber": {
     "sipongi": {
       "nama": "SiPongi+",
@@ -11,16 +11,16 @@
     },
     "hotspot": {
       "nama": "NASA FIRMS VIIRS NRT",
-      "status": "Gagal/stale",
+      "status": "Snapshot/arsip",
       "diambil": "2026-11-07T00:58:25.440Z",
       "observasi": "",
       "label": "Tidak ada titik pada 5 hari terakhir",
-      "catatan": "Kolom hotspot menghitung deteksi NASA FIRMS VIIRS S-NPP NRT pada bingkai Indonesia, kepercayaan nominal dan tinggi saja (huruf n atau h, atau angka ≥ 30). Rendah dan tidak diketahui tidak masuk. Kabupaten tanpa deteksi pada tanggal cuplikan ditulis 0. Titik tanpa kode kabupaten tidak dibagikan. Bukan counter SiPongi (High, Medium, dan Low dari banyak satelit) dan bukan kebakaran terkonfirmasi. Pengambilan terakhir: fetch failed."
+      "catatan": "Kolom hotspot menghitung deteksi NASA FIRMS VIIRS S-NPP NRT pada bingkai Indonesia, kepercayaan nominal dan tinggi saja (huruf n atau h, atau angka ≥ 30). Rendah dan tidak diketahui tidak masuk. Kabupaten tanpa deteksi pada tanggal cuplikan ditulis 0. Titik tanpa kode kabupaten tidak dibagikan. Bukan counter SiPongi (High, Medium, dan Low dari banyak satelit) dan bukan kebakaran terkonfirmasi. "
     },
     "fwi": {
       "nama": "FWI model ECMWF via Copernicus GWIS",
       "status": "Pembanding (data terbuka, bukan resmi)",
-      "diambil": "2026-12-18T19:49:49.148Z",
+      "diambil": "2026-12-19T00:39:12.530Z",
       "observasi": "2026-12-27T16:59:00.000Z",
       "label": "FWI ECMWF 2026-12-19–2026-12-27 (9 hari yang dikembalikan layanan) pada titik di dalam batas. Bukan 14 hari dan bukan FDRS BMKG.",
       "catatan": "Kelas mengikuti tabel FWI GWIS/EFFIS: Rendah < 11,2; Sedang 11,2–< 21,3; Tinggi 21,3–< 38; Sangat tinggi 38–< 50; Ekstrem 50–70; Sangat ekstrem > 70. Batas bawah inklusif. Diterapkan pada angka FWI model ECMWF (GetFeatureInfo GWIS). Bukan kelas FDRS BMKG. Angka di bawah 0, termasuk −9999, tidak dikelaskan."
@@ -28,7 +28,7 @@
     "hujan": {
       "nama": "Curah hujan model ECMWF via Open-Meteo",
       "status": "Pembanding (data terbuka, bukan resmi)",
-      "diambil": "2026-12-18T19:49:49.148Z",
+      "diambil": "2026-12-19T00:39:12.530Z",
       "observasi": "2027-01-01T16:59:00.000Z",
       "label": "Prakiraan harian 2026-12-19–2027-01-01 (14 hari, zona Asia/Jakarta) pada titik di dalam batas kabupaten/kota",
       "catatan": "Curah hujan harian model ECMWF via Open-Meteo, dalam milimeter (precipitation_sum). Bukan peluang dalam persen. Sel bertanda ya bila milimeter lebih dari 20."
@@ -44,8 +44,8 @@
     "cap": {
       "nama": "Sumber: BMKG",
       "status": "Aktif",
-      "diambil": "2026-12-19T00:30:16.771Z",
-      "observasi": "2026-12-19T00:20:39.000Z",
+      "diambil": "2026-12-19T00:39:12.530Z",
+      "observasi": "2026-12-19T00:32:34.000Z",
       "label": "Nowcast BMKG, dasar waktu 0–3 jam.",
       "catatan": "Cakupan nasional. Tanpa peringatan bukan nol."
     },
@@ -125778,7 +125778,7 @@
         "2026-12-16": "Tidak ada peringatan",
         "2026-12-17": "Tidak ada peringatan",
         "2026-12-18": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-19": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-19": "Tidak ada peringatan"
       }
     },
     "64.07": {
@@ -128400,7 +128400,7 @@
         "2026-12-16": "Tidak ada peringatan",
         "2026-12-17": "Hujan Lebat dan Petir · Moderate",
         "2026-12-18": "Hujan Lebat dan Petir · Moderate",
-        "2026-12-19": "Hujan Lebat dan Petir · Moderate"
+        "2026-12-19": "Tidak ada peringatan"
       }
     },
     "65.02": {
