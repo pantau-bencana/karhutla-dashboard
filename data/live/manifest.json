@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:11:10.816Z",
+  "generated_at": "2026-12-19T17:55:26.881Z",
   "schedule": {
     "cron": "17 */3 * * *",
     "cron_cadangan": "47 1-23/3 * * *",
@@ -351,15 +351,15 @@
       "fungsi": "Konteks nowcast sekitar 0–6 jam. Bukan prospek karhutla dan bukan prakiraan 14 hari.",
       "expected_max_age_hours": 8,
       "schedule_interval_hours": 3,
-      "fetched_at": "2026-12-19T17:11:10.816Z",
+      "fetched_at": "2026-12-19T17:55:26.881Z",
       "observed_at": "2026-12-19T17:10:00.000Z",
-      "observed_label": "18 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
+      "observed_label": "20 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
       "source_updated_at": "2026-12-19T17:10:00.000Z",
-      "record_count": 18,
+      "record_count": 20,
       "status": "ok",
       "error": null,
       "file": "data/live/bmkg-cap.csv",
-      "content_hash": "f822b15135b97ab522f0661796bb838997cbe1d16daac671bd18c6b7ddfe82bc",
+      "content_hash": "c416a106103545e2451b15f6081ae53b5d139677e9d033a32f371bf55b9f62ba",
       "kept_previous": false
     },
     "dibi_karhutla": {
@@ -769,7 +769,7 @@
       "limitation": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG. NASA GPM IMERG tidak dipakai. Unduhan Early/Late di PPS mengembalikan HTTP 401 tanpa akun, dan jalur yang terdokumentasi memakai registrasi Earthdata atau PPS. Tidak ada berkas observasi yang diunduh.",
       "fungsi": "Jumlah hujan harian pada titik adm4. Tidak masuk matriks Awas/Siaga/Waspada.",
       "expected_max_age_hours": 36,
-      "fetched_at": "2026-12-19T17:32:59.952Z",
+      "fetched_at": "2026-12-19T18:17:09.668Z",
       "observed_at": "2026-12-20T00:00:00+07:00",
       "observed_label": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG",
       "source_updated_at": "2026-12-20T00:00:00+07:00",
