@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-19T07:23:49.258Z",
-  "rss_published": "2026-12-19T06:55:32.000Z",
+  "fetched_at": "2026-12-19T09:23:53.424Z",
+  "rss_published": "2026-12-19T09:18:55.000Z",
   "sumber": "BMKG",
   "dasar": "Nowcast BMKG, dasar waktu 0–3 jam.",
   "cakupan": "nasional",
-  "jumlah_alert": 35,
+  "jumlah_alert": 29,
   "jumlah_prov": 30,
-  "baris": 329,
+  "baris": 337,
   "penempatan": "batas-tersimpan",
   "catatan": "Kueri BIG gagal. Kabupaten/kota dipadankan pada batas tersimpan, bukan kotak koordinat.",
   "error": null
