@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:39:12.530Z",
+  "generated_at": "2026-12-19T01:41:28.012Z",
   "schedule": {
     "cron": "17 */3 * * *",
     "cron_cadangan": "47 1-23/3 * * *",
@@ -7,7 +7,7 @@
     "timezone": "UTC",
     "display_timezone": "Asia/Jakarta"
   },
-  "next_run": "2026-12-19T01:47:00.000Z",
+  "next_run": "2026-12-19T03:17:00.000Z",
   "firms_key": "used",
   "datasets": {
     "bmkg_prakiraan": {
@@ -138,9 +138,9 @@
       "expected_max_age_hours": 12960,
       "schedule_interval_hours": 3,
       "fetched_at": "2026-10-21T08:53:13.316Z",
-      "observed_at": "2026-12-19T00:39:13.662Z",
+      "observed_at": "2026-12-19T01:41:28.734Z",
       "observed_label": "514 titik di dalam batas kabupaten/kota. Bukan ibu kota dan bukan koordinat BNPB.",
-      "source_updated_at": "2026-12-19T00:39:13.662Z",
+      "source_updated_at": "2026-12-19T01:41:28.734Z",
       "record_count": 514,
       "status": "ok",
       "error": null,
@@ -178,7 +178,7 @@
       "compares_to": "peluang_hujan",
       "official_url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca",
       "permintaan": 21,
-      "detik": 1.1
+      "detik": 0.6
     },
     "fwi_gwis_pembanding": {
       "id": "fwi_gwis_pembanding",
@@ -209,10 +209,10 @@
       "method": "Angka titik wakil: GetFeatureInfo WMS lapisan ecmwf.query, format HTML, pada piksel tengah kotak 0,04 derajat. Overlay peta: GetMap lapisan ecmwf.fwi, parameter TIME, hanya di peramban; raster tidak disimpan. GetCapabilities menulis rentang 2018-01-01/2099-12-31 dengan default 2019-01-01 dan nearestValue 0, tetapi tanggal tanpa berkas mengembalikan PNG kosong. Pemeriksaan 18 Oktober 2026: piksel ada sampai 27 Oktober 2026 dan kosong mulai 28 Oktober 2026. Lapisan mf010.query hanya mencakup Eropa. Dataset musiman CEMS membutuhkan akun, jadi secret CDS tidak dipasang.",
       "compares_to": "fdrs",
       "official_url": "https://spartan.bmkg.go.id/",
-      "permintaan": 1039,
-      "dari_cache": 3598,
+      "permintaan": 11,
+      "dari_cache": 4626,
       "ditunda": 0,
-      "detik": 23
+      "detik": 1.7
     },
     "gfwed_kabupaten": {
       "id": "gfwed_kabupaten",
@@ -234,15 +234,16 @@
       "observed_label": "Tanggal data 2026-12-17. 400 kabupaten/kota. Bukan kelas BMKG.",
       "source_updated_at": "2026-12-17T00:00:00.000Z",
       "record_count": 400,
-      "status": "ok",
-      "error": null,
+      "status": "failed",
+      "error": "GFWED hanya tertaut ke 0 kabupaten/kota. Kueri BIG gagal untuk 0 sel.",
       "file": "data/live/gfwed-kabupaten.csv",
       "content_hash": "dbe489c88f58f04e803d3b7d849180dc511fa51b3cce85d27f64995da30d766c",
-      "kept_previous": false,
+      "kept_previous": true,
       "provider": "NASA GFWED",
       "compares_to": "fdrs",
       "official_url": "https://portal.nccs.nasa.gov/datashare/GlobalFWI/",
-      "method": "Rata-rata dan maksimum sel GEOS-5_FWI yang pusatnya jatuh di dalam kabupaten/kota. Geometri BIG tidak disimpan."
+      "method": "Rata-rata dan maksimum sel GEOS-5_FWI yang pusatnya jatuh di dalam kabupaten/kota. Geometri BIG tidak disimpan.",
+      "checked_at": "2026-12-19T01:41:28.012Z"
     },
     "hotspot": {
       "id": "hotspot",
@@ -262,7 +263,7 @@
       "fetched_at": "2026-11-07T00:58:25.440Z",
       "observed_at": null,
       "observed_label": "Tidak ada titik pada 5 hari terakhir",
-      "source_updated_at": "2026-12-19T00:39:12.530Z",
+      "source_updated_at": "2026-12-19T01:41:28.012Z",
       "record_count": 0,
       "status": "ok",
       "error": null,
@@ -350,15 +351,15 @@
       "fungsi": "Konteks nowcast sekitar 0–6 jam. Bukan prospek karhutla dan bukan prakiraan 14 hari.",
       "expected_max_age_hours": 8,
       "schedule_interval_hours": 3,
-      "fetched_at": "2026-12-19T00:39:12.530Z",
-      "observed_at": "2026-12-18T23:52:00.000Z",
-      "observed_label": "7 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
-      "source_updated_at": "2026-12-18T23:52:00.000Z",
-      "record_count": 7,
+      "fetched_at": "2026-12-19T01:41:28.012Z",
+      "observed_at": "2026-12-19T01:10:00.000Z",
+      "observed_label": "9 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
+      "source_updated_at": "2026-12-19T01:10:00.000Z",
+      "record_count": 9,
       "status": "ok",
       "error": null,
       "file": "data/live/bmkg-cap.csv",
-      "content_hash": "92a3f0298f7192234fb278b7674ecb5533f52131e5a7d4ec67c7823979896fda",
+      "content_hash": "30b1c399fda5516e3b7d805b2f956e7c043b44b2eb53c785848f32d2e0b08ffb",
       "kept_previous": false
     },
     "dibi_karhutla": {
@@ -768,7 +769,7 @@
       "limitation": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG. NASA GPM IMERG tidak dipakai. Unduhan Early/Late di PPS mengembalikan HTTP 401 tanpa akun, dan jalur yang terdokumentasi memakai registrasi Earthdata atau PPS. Tidak ada berkas observasi yang diunduh.",
       "fungsi": "Jumlah hujan harian pada titik adm4. Tidak masuk matriks Awas/Siaga/Waspada.",
       "expected_max_age_hours": 36,
-      "fetched_at": "2026-12-19T00:42:27.950Z",
+      "fetched_at": "2026-12-19T01:49:31.956Z",
       "observed_at": "2026-12-19T00:00:00+07:00",
       "observed_label": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG",
       "source_updated_at": "2026-12-19T00:00:00+07:00",
