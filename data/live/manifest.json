@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:08:25.350Z",
+  "generated_at": "2026-12-19T06:58:38.971Z",
   "schedule": {
     "cron": "17 */3 * * *",
     "cron_cadangan": "47 1-23/3 * * *",
@@ -351,15 +351,15 @@
       "fungsi": "Konteks nowcast sekitar 0–6 jam. Bukan prospek karhutla dan bukan prakiraan 14 hari.",
       "expected_max_age_hours": 8,
       "schedule_interval_hours": 3,
-      "fetched_at": "2026-12-19T06:08:25.350Z",
-      "observed_at": "2026-12-19T05:10:00.000Z",
-      "observed_label": "23 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
-      "source_updated_at": "2026-12-19T05:10:00.000Z",
-      "record_count": 23,
+      "fetched_at": "2026-12-19T06:58:38.971Z",
+      "observed_at": "2026-12-19T06:56:00.000Z",
+      "observed_label": "29 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
+      "source_updated_at": "2026-12-19T06:56:00.000Z",
+      "record_count": 29,
       "status": "ok",
       "error": null,
       "file": "data/live/bmkg-cap.csv",
-      "content_hash": "5e6cdcecac3780f86b1a12cdb41f42929da56733a6bfe46458e50a6536e069dc",
+      "content_hash": "d5c2cfce3365a46e4e188b19816401ab2f900e066eb95fbf60bd0f1ffc271fbd",
       "kept_previous": false
     },
     "dibi_karhutla": {
@@ -769,7 +769,7 @@
       "limitation": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG. NASA GPM IMERG tidak dipakai. Unduhan Early/Late di PPS mengembalikan HTTP 401 tanpa akun, dan jalur yang terdokumentasi memakai registrasi Earthdata atau PPS. Tidak ada berkas observasi yang diunduh.",
       "fungsi": "Jumlah hujan harian pada titik adm4. Tidak masuk matriks Awas/Siaga/Waspada.",
       "expected_max_age_hours": 36,
-      "fetched_at": "2026-12-19T06:48:49.815Z",
+      "fetched_at": "2026-12-19T07:38:35.221Z",
       "observed_at": "2026-12-19T00:00:00+07:00",
       "observed_label": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG",
       "source_updated_at": "2026-12-19T00:00:00+07:00",
