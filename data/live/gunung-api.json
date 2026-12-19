@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T13:24:45.034Z",
+  "fetched_at": "2026-12-19T17:43:56.497Z",
   "sumber": "PVMBG",
   "url_tingkat": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
   "url_letusan": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
@@ -641,6 +641,24 @@
     {
       "jenis": "informasi-letusan",
       "gunung": "Ibu",
+      "waktu": "2026-12-20T00:21:00+09:00",
+      "waktu_teks": "00:21 WIT 2026-12-20",
+      "teks": "Terjadi erupsi G. Ibu pada hari Minggu, 20 Desember 2026, pukul 00:21 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 82 detik.",
+      "tinggi_kolom_m": null,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/22c7ec61-fbc1-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Ibu",
+      "waktu": "2026-12-19T23:59:00+09:00",
+      "waktu_teks": "23:59 WIT 2026-12-19",
+      "teks": "Terjadi erupsi G. Ibu pada hari Sabtu, 19 Desember 2026, pukul 23:59 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 67 detik.",
+      "tinggi_kolom_m": null,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/d258d0cc-fb57-11f1-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Ibu",
       "waktu": "2026-12-19T21:54:00+09:00",
       "waktu_teks": "21:54 WIT 2026-12-19",
       "teks": "Terjadi erupsi G. Ibu pada hari Sabtu, 19 Desember 2026, pukul 21:54 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 78 detik.",
@@ -754,15 +772,6 @@
       "teks": "Terjadi erupsi G. Ibu pada hari Jumat, 18 Desember 2026, pukul 22:45 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 75 detik.",
       "tinggi_kolom_m": null,
       "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/86b76156-fae8-11f1-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2026-12-18T17:05:00+09:00",
-      "waktu_teks": "17:05 WIT 2026-12-18",
-      "teks": "Terjadi erupsi G. Ibu pada hari Jumat, 18 Desember 2026, pukul 17:05 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 52 detik.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/d2778483-fab8-11f1-a61d-005056b54356/show"
     }
   ],
   "vona": [
