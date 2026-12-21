@@ -1707,15 +1707,23 @@
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
       "fwi_maks": 0.01,
+      "n_sel": 6
+    },
+    {
+      "kode": "53.02",
+      "kabupaten": "Timor Tengah Selatan",
+      "provinsi": "Nusa Tenggara Timur",
+      "fwi_rata": 0.01,
+      "fwi_maks": 0.03,
       "n_sel": 3
     },
     {
-      "kode": "53.05",
-      "kabupaten": "Alor",
+      "kode": "53.03",
+      "kabupaten": "Timor Tengah Utara",
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 1
+      "n_sel": 3
     },
     {
       "kode": "53.06",
@@ -1761,9 +1769,9 @@
       "kode": "53.11",
       "kabupaten": "Sumba Timur",
       "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.01,
-      "fwi_maks": 0.06,
-      "n_sel": 7
+      "fwi_rata": 0,
+      "fwi_maks": 0.02,
+      "n_sel": 6
     },
     {
       "kode": "53.12",
