@@ -1,6 +1,6 @@
 {
   "hariWib": "2026-12-22",
-  "generated_at": "2026-12-22T01:22:29.782Z",
+  "generated_at": "2026-12-22T01:24:15.862Z",
   "sumber": {
     "sipongi": {
       "nama": "SiPongi+",
@@ -28,7 +28,7 @@
     "hujan": {
       "nama": "Curah hujan model ECMWF via Open-Meteo",
       "status": "Pembanding (data terbuka, bukan resmi)",
-      "diambil": "2026-12-21T21:09:20.360Z",
+      "diambil": "2026-12-22T01:21:21.772Z",
       "observasi": "2027-01-04T16:59:00.000Z",
       "label": "Prakiraan harian 2026-12-22–2027-01-04 (14 hari, zona Asia/Jakarta) pada titik di dalam batas kabupaten/kota",
       "catatan": "Curah hujan harian model ECMWF via Open-Meteo, dalam milimeter (precipitation_sum). Bukan peluang dalam persen. Sel bertanda ya bila milimeter lebih dari 20."
