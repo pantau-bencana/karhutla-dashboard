@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:30:36.285Z",
+  "generated_at": "2026-12-22T08:46:58.389Z",
   "schedule": {
     "cron": "17 */3 * * *",
     "cron_cadangan": "47 1-23/3 * * *",
@@ -7,7 +7,7 @@
     "timezone": "UTC",
     "display_timezone": "Asia/Jakarta"
   },
-  "next_run": "2026-12-22T04:47:00.000Z",
+  "next_run": "2026-12-22T09:17:00.000Z",
   "firms_key": "used",
   "datasets": {
     "bmkg_prakiraan": {
@@ -229,15 +229,15 @@
       "fungsi": "Rata-rata dan maksimum FWI sel yang pusatnya jatuh di dalam kabupaten/kota.",
       "expected_max_age_hours": 144,
       "schedule_interval_hours": 3,
-      "fetched_at": "2026-12-22T03:30:36.285Z",
-      "observed_at": "2026-12-22T03:32:07.335Z",
-      "observed_label": "Tanggal data 2026-12-20. 400 kabupaten/kota. Bukan kelas BMKG.",
+      "fetched_at": "2026-12-22T08:46:58.389Z",
+      "observed_at": "2026-12-22T08:48:23.417Z",
+      "observed_label": "Tanggal data 2026-12-20. 399 kabupaten/kota. Bukan kelas BMKG.",
       "source_updated_at": "2026-12-20T00:00:00.000Z",
-      "record_count": 400,
+      "record_count": 399,
       "status": "ok",
       "error": null,
       "file": "data/live/gfwed-kabupaten.csv",
-      "content_hash": "bccbd8aa7fdad913bc36edf4d69eeeb5551f165a863bb40925cf2a485865b4bd",
+      "content_hash": "f493f8ed8b950f0ea97e4a1614dc6c0a852b765062fdf513a03af841c0be40a9",
       "kept_previous": false,
       "provider": "NASA GFWED",
       "compares_to": "fdrs",
@@ -350,15 +350,15 @@
       "fungsi": "Konteks nowcast sekitar 0–6 jam. Bukan prospek karhutla dan bukan prakiraan 14 hari.",
       "expected_max_age_hours": 8,
       "schedule_interval_hours": 3,
-      "fetched_at": "2026-12-22T03:30:36.285Z",
-      "observed_at": "2026-12-22T03:00:00.000Z",
-      "observed_label": "9 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
-      "source_updated_at": "2026-12-22T03:00:00.000Z",
-      "record_count": 9,
+      "fetched_at": "2026-12-22T08:46:58.389Z",
+      "observed_at": "2026-12-22T08:15:00.000Z",
+      "observed_label": "28 peringatan pada RSS nowcast. Bukan peringatan karhutla.",
+      "source_updated_at": "2026-12-22T08:15:00.000Z",
+      "record_count": 28,
       "status": "ok",
       "error": null,
       "file": "data/live/bmkg-cap.csv",
-      "content_hash": "60a7d412dafde3a1b857a3eab831174f851b5ee12fb4abb7f2e2153787e03018",
+      "content_hash": "f03282eb3c2914c8f77f92aac86ead0b45256dde01a1561ab9281495c9a17d5e",
       "kept_previous": false
     },
     "dibi_karhutla": {
@@ -768,15 +768,15 @@
       "limitation": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG. NASA GPM IMERG tidak dipakai. Unduhan Early/Late di PPS mengembalikan HTTP 401 tanpa akun, dan jalur yang terdokumentasi memakai registrasi Earthdata atau PPS. Tidak ada berkas observasi yang diunduh.",
       "fungsi": "Jumlah hujan harian pada titik adm4. Tidak masuk matriks Awas/Siaga/Waspada.",
       "expected_max_age_hours": 36,
-      "fetched_at": "2026-12-22T03:33:12.640Z",
+      "fetched_at": "2026-12-22T08:50:58.389Z",
       "observed_at": "2026-12-22T00:00:00+07:00",
       "observed_label": "prakiraan model ECMWF (via Open-Meteo), bukan BMKG",
       "source_updated_at": "2026-12-22T00:00:00+07:00",
       "record_count": 1542,
       "status": "ok",
-      "error": "20 kab/kota gagal; cuplikan sebelumnya dipertahankan bila ada.",
+      "error": null,
       "file": "data/live/hujan-pembanding-kab.csv",
-      "kept_previous": true,
+      "kept_previous": false,
       "content_hash": null
     }
   }
