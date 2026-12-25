@@ -109,7 +109,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-25T10:53:32.338Z",
+      "fetched_at": "2026-12-25T23:06:09.819Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -118,31 +118,11 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-25T10:53:32.520Z",
+      "fetched_at": "2026-12-25T23:06:10.302Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
-      "sistem": [
-        {
-          "nama": "ZITA",
-          "kalimat": "Advisory JTWC ABPW menyebut ZITA.",
-          "lokasi": "",
-          "dampak": "-",
-          "agensi": "JTWC",
-          "di_dalam_tcwc": false,
-          "luar_tcwc": false,
-          "sumber": "jtwc",
-          "lintang": -15.3,
-          "bujur": -148.9,
-          "tekanan_hpa": null,
-          "angin_knot": 35,
-          "kategori": "",
-          "waktu_analisis": "2026-12-25T06:00:00.000Z",
-          "kode": "08P",
-          "tahap": "Siklon tropis",
-          "jenis": "siklon"
-        }
-      ]
+      "sistem": []
     }
   }
 }
