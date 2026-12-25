@@ -109,7 +109,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-24T23:08:04.395Z",
+      "fetched_at": "2026-12-25T10:53:32.338Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -118,7 +118,7 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2026-12-24T23:08:04.458Z",
+      "fetched_at": "2026-12-25T10:53:32.520Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
@@ -132,34 +132,15 @@
           "di_dalam_tcwc": false,
           "luar_tcwc": false,
           "sumber": "jtwc",
-          "lintang": -14.6,
-          "bujur": -149,
+          "lintang": -15.3,
+          "bujur": -148.9,
           "tekanan_hpa": null,
-          "angin_knot": 55,
+          "angin_knot": 35,
           "kategori": "",
-          "waktu_analisis": "2026-12-24T06:00:00.000Z",
+          "waktu_analisis": "2026-12-25T06:00:00.000Z",
           "kode": "08P",
           "tahap": "Siklon tropis",
           "jenis": "siklon"
-        },
-        {
-          "nama": "96P",
-          "kalimat": "Advisory JTWC ABPW menyebut invest 96P.",
-          "lokasi": "",
-          "dampak": "-",
-          "agensi": "JTWC",
-          "di_dalam_tcwc": false,
-          "luar_tcwc": false,
-          "sumber": "jtwc",
-          "lintang": -11.6,
-          "bujur": 137.3,
-          "tekanan_hpa": null,
-          "angin_knot": null,
-          "kategori": "",
-          "waktu_analisis": "",
-          "kode": "96P",
-          "tahap": "Invest",
-          "jenis": "bibit"
         }
       ]
     }
