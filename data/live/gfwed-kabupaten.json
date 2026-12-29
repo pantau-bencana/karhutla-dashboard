@@ -1,6 +1,6 @@
 {
-  "tanggal": "2026-12-27",
-  "sumber": "https://portal.nccs.nasa.gov/datashare/GlobalFWI/v2.0/fwiCalcs.GEOS-5/Default/GEOS-5/2026/FWI.GEOS-5.Daily.Default.20261227.nc variabel GEOS-5_FWI. Field, R.D., et al., Development of a Global Fire Weather Database, Natural Hazards and Earth System Sciences, 15, 1407-1423, doi:10.5194/nhess-15-1407-2015, 2015.",
+  "tanggal": "2026-12-28",
+  "sumber": "https://portal.nccs.nasa.gov/datashare/GlobalFWI/v2.0/fwiCalcs.GEOS-5/Default/GEOS-5/2026/FWI.GEOS-5.Daily.Default.20261228.nc variabel GEOS-5_FWI. Field, R.D., et al., Development of a Global Fire Weather Database, Natural Hazards and Earth System Sciences, 15, 1407-1423, doi:10.5194/nhess-15-1407-2015, 2015.",
   "variabel": "GEOS-5_FWI",
   "label": "Pembanding model NASA GFWED (GEOS-5, analisis), bukan BMKG",
   "metode": "Rata-rata dan maksimum sel yang pusatnya jatuh di dalam kabupaten/kota.",
@@ -81,8 +81,8 @@
       "kode": "11.11",
       "kabupaten": "Bireuen",
       "provinsi": "Aceh",
-      "fwi_rata": 0.01,
-      "fwi_maks": 0.01,
+      "fwi_rata": 0,
+      "fwi_maks": 0,
       "n_sel": 2
     },
     {
@@ -121,8 +121,8 @@
       "kode": "11.16",
       "kabupaten": "Aceh Tamiang",
       "provinsi": "Aceh",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_rata": 0.01,
+      "fwi_maks": 0.01,
       "n_sel": 2
     },
     {
@@ -137,8 +137,8 @@
       "kode": "11.18",
       "kabupaten": "Pidie Jaya",
       "provinsi": "Aceh",
-      "fwi_rata": 0.12,
-      "fwi_maks": 0.24,
+      "fwi_rata": 0,
+      "fwi_maks": 0.01,
       "n_sel": 2
     },
     {
@@ -409,8 +409,8 @@
       "kode": "13.09",
       "kabupaten": "Kepulauan Mentawai",
       "provinsi": "Sumatera Barat",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_rata": 0.01,
+      "fwi_maks": 0.03,
       "n_sel": 5
     },
     {
@@ -953,8 +953,8 @@
       "kode": "21.03",
       "kabupaten": "Natuna",
       "provinsi": "Kepulauan Riau",
-      "fwi_rata": 0.04,
-      "fwi_maks": 0.04,
+      "fwi_rata": 0.12,
+      "fwi_maks": 0.12,
       "n_sel": 1
     },
     {
@@ -1017,8 +1017,8 @@
       "kode": "32.06",
       "kabupaten": "Tasikmalaya",
       "provinsi": "Jawa Barat",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_rata": 0.01,
+      "fwi_maks": 0.02,
       "n_sel": 3
     },
     {
@@ -1065,8 +1065,8 @@
       "kode": "32.13",
       "kabupaten": "Subang",
       "provinsi": "Jawa Barat",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_rata": 0.01,
+      "fwi_maks": 0.03,
       "n_sel": 3
     },
     {
@@ -1081,8 +1081,8 @@
       "kode": "32.15",
       "kabupaten": "Karawang",
       "provinsi": "Jawa Barat",
-      "fwi_rata": 0.03,
-      "fwi_maks": 0.09,
+      "fwi_rata": 0.04,
+      "fwi_maks": 0.13,
       "n_sel": 3
     },
     {
@@ -1105,8 +1105,8 @@
       "kode": "32.18",
       "kabupaten": "Pangandaran",
       "provinsi": "Jawa Barat",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_rata": 0.01,
+      "fwi_maks": 0.01,
       "n_sel": 1
     },
     {
@@ -1257,8 +1257,8 @@
       "kode": "33.21",
       "kabupaten": "Demak",
       "provinsi": "Jawa Tengah",
-      "fwi_rata": 0.04,
-      "fwi_maks": 0.04,
+      "fwi_rata": 0.01,
+      "fwi_maks": 0.01,
       "n_sel": 1
     },
     {
@@ -1417,8 +1417,8 @@
       "kode": "35.09",
       "kabupaten": "Jember",
       "provinsi": "Jawa Timur",
-      "fwi_rata": 0.03,
-      "fwi_maks": 0.1,
+      "fwi_rata": 0.01,
+      "fwi_maks": 0.03,
       "n_sel": 3
     },
     {
@@ -1465,8 +1465,8 @@
       "kode": "35.15",
       "kabupaten": "Sidoarjo",
       "provinsi": "Jawa Timur",
-      "fwi_rata": 0.02,
-      "fwi_maks": 0.02,
+      "fwi_rata": 0.01,
+      "fwi_maks": 0.01,
       "n_sel": 1
     },
     {
@@ -1546,7 +1546,7 @@
       "kabupaten": "Bangkalan",
       "provinsi": "Jawa Timur",
       "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_maks": 0.01,
       "n_sel": 2
     },
     {
@@ -1666,7 +1666,7 @@
       "kabupaten": "Sumbawa",
       "provinsi": "Nusa Tenggara Barat",
       "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_maks": 0.01,
       "n_sel": 9
     },
     {
@@ -1705,32 +1705,24 @@
       "kode": "53.01",
       "kabupaten": "Kupang",
       "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.01,
-      "fwi_maks": 0.04,
-      "n_sel": 6
+      "fwi_rata": 0,
+      "fwi_maks": 0,
+      "n_sel": 1
     },
     {
-      "kode": "53.02",
-      "kabupaten": "Timor Tengah Selatan",
+      "kode": "53.05",
+      "kabupaten": "Alor",
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
       "fwi_maks": 0,
-      "n_sel": 3
-    },
-    {
-      "kode": "53.03",
-      "kabupaten": "Timor Tengah Utara",
-      "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
-      "n_sel": 3
+      "n_sel": 1
     },
     {
       "kode": "53.06",
       "kabupaten": "Flores Timur",
       "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_rata": 0.02,
+      "fwi_maks": 0.02,
       "n_sel": 1
     },
     {
@@ -1770,7 +1762,7 @@
       "kabupaten": "Sumba Timur",
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_maks": 0.01,
       "n_sel": 7
     },
     {
@@ -1793,8 +1785,8 @@
       "kode": "53.14",
       "kabupaten": "Rote Ndao",
       "provinsi": "Nusa Tenggara Timur",
-      "fwi_rata": 0.47,
-      "fwi_maks": 0.47,
+      "fwi_rata": 0.54,
+      "fwi_maks": 0.54,
       "n_sel": 1
     },
     {
@@ -1802,7 +1794,7 @@
       "kabupaten": "Manggarai Barat",
       "provinsi": "Nusa Tenggara Timur",
       "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_maks": 0.01,
       "n_sel": 4
     },
     {
@@ -1874,7 +1866,7 @@
       "kabupaten": "Ketapang",
       "provinsi": "Kalimantan Barat",
       "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_maks": 0.02,
       "n_sel": 31
     },
     {
@@ -1954,7 +1946,7 @@
       "kabupaten": "Kotawaringin Barat",
       "provinsi": "Kalimantan Tengah",
       "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_maks": 0.01,
       "n_sel": 10
     },
     {
@@ -2066,7 +2058,7 @@
       "kabupaten": "Tanah Laut",
       "provinsi": "Kalimantan Selatan",
       "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_maks": 0.01,
       "n_sel": 5
     },
     {
@@ -2161,8 +2153,8 @@
       "kode": "64.02",
       "kabupaten": "Kutai Kartanegara",
       "provinsi": "Kalimantan Timur",
-      "fwi_rata": 0.01,
-      "fwi_maks": 0.11,
+      "fwi_rata": 0,
+      "fwi_maks": 0,
       "n_sel": 29
     },
     {
@@ -2186,7 +2178,7 @@
       "kabupaten": "Kutai Timur",
       "provinsi": "Kalimantan Timur",
       "fwi_rata": 0,
-      "fwi_maks": 0.01,
+      "fwi_maks": 0,
       "n_sel": 34
     },
     {
@@ -2321,8 +2313,8 @@
       "kode": "72.01",
       "kabupaten": "Banggai",
       "provinsi": "Sulawesi Tengah",
-      "fwi_rata": 0.01,
-      "fwi_maks": 0.06,
+      "fwi_rata": 0,
+      "fwi_maks": 0.04,
       "n_sel": 8
     },
     {
@@ -2330,15 +2322,15 @@
       "kabupaten": "Poso",
       "provinsi": "Sulawesi Tengah",
       "fwi_rata": 0,
-      "fwi_maks": 0.01,
+      "fwi_maks": 0,
       "n_sel": 8
     },
     {
       "kode": "72.03",
       "kabupaten": "Donggala",
       "provinsi": "Sulawesi Tengah",
-      "fwi_rata": 0.01,
-      "fwi_maks": 0.03,
+      "fwi_rata": 0,
+      "fwi_maks": 0,
       "n_sel": 5
     },
     {
@@ -2617,8 +2609,8 @@
       "kode": "74.10",
       "kabupaten": "Buton Utara",
       "provinsi": "Sulawesi Tenggara",
-      "fwi_rata": 0.03,
-      "fwi_maks": 0.03,
+      "fwi_rata": 0.01,
+      "fwi_maks": 0.01,
       "n_sel": 1
     },
     {
@@ -2633,8 +2625,8 @@
       "kode": "74.12",
       "kabupaten": "Konawe Kepulauan",
       "provinsi": "Sulawesi Tenggara",
-      "fwi_rata": 0.04,
-      "fwi_maks": 0.04,
+      "fwi_rata": 0.02,
+      "fwi_maks": 0.02,
       "n_sel": 1
     },
     {
@@ -2761,8 +2753,8 @@
       "kode": "81.03",
       "kabupaten": "Kepulauan Tanimbar",
       "provinsi": "Maluku",
-      "fwi_rata": 0.02,
-      "fwi_maks": 0.07,
+      "fwi_rata": 0,
+      "fwi_maks": 0.01,
       "n_sel": 4
     },
     {
@@ -2777,8 +2769,8 @@
       "kode": "81.05",
       "kabupaten": "Seram Bagian Timur",
       "provinsi": "Maluku",
-      "fwi_rata": 0.01,
-      "fwi_maks": 0.03,
+      "fwi_rata": 0,
+      "fwi_maks": 0,
       "n_sel": 7
     },
     {
@@ -2793,8 +2785,8 @@
       "kode": "81.07",
       "kabupaten": "Kepulauan Aru",
       "provinsi": "Maluku",
-      "fwi_rata": 0.01,
-      "fwi_maks": 0.03,
+      "fwi_rata": 0.02,
+      "fwi_maks": 0.08,
       "n_sel": 11
     },
     {
@@ -2834,7 +2826,7 @@
       "kabupaten": "Halmahera Utara",
       "provinsi": "Maluku Utara",
       "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_maks": 0.01,
       "n_sel": 4
     },
     {
@@ -2842,7 +2834,7 @@
       "kabupaten": "Halmahera Selatan",
       "provinsi": "Maluku Utara",
       "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_maks": 0.01,
       "n_sel": 8
     },
     {
@@ -2850,7 +2842,7 @@
       "kabupaten": "Halmahera Timur",
       "provinsi": "Maluku Utara",
       "fwi_rata": 0.01,
-      "fwi_maks": 0.07,
+      "fwi_maks": 0.04,
       "n_sel": 8
     },
     {
@@ -2865,8 +2857,8 @@
       "kode": "82.08",
       "kabupaten": "Pulau Taliabu",
       "provinsi": "Maluku Utara",
-      "fwi_rata": 0.12,
-      "fwi_maks": 0.31,
+      "fwi_rata": 0.07,
+      "fwi_maks": 0.21,
       "n_sel": 3
     },
     {
@@ -2945,8 +2937,8 @@
       "kode": "92.02",
       "kabupaten": "Manokwari",
       "provinsi": "Papua Barat",
-      "fwi_rata": 0,
-      "fwi_maks": 0.01,
+      "fwi_rata": 0.02,
+      "fwi_maks": 0.04,
       "n_sel": 2
     },
     {
@@ -3002,7 +2994,7 @@
       "kabupaten": "Merauke",
       "provinsi": "Papua Selatan",
       "fwi_rata": 0,
-      "fwi_maks": 0.07,
+      "fwi_maks": 0.02,
       "n_sel": 49
     },
     {
@@ -3057,8 +3049,8 @@
       "kode": "94.04",
       "kabupaten": "Mimika",
       "provinsi": "Papua Tengah",
-      "fwi_rata": 0.01,
-      "fwi_maks": 0.11,
+      "fwi_rata": 0,
+      "fwi_maks": 0.01,
       "n_sel": 21
     },
     {
@@ -3186,7 +3178,7 @@
       "kabupaten": "Tambrauw",
       "provinsi": "Papua Barat Daya",
       "fwi_rata": 0,
-      "fwi_maks": 0,
+      "fwi_maks": 0.02,
       "n_sel": 14
     },
     {
