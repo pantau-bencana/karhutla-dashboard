@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-30T17:10:19.158Z",
+  "fetched_at": "2026-12-30T23:48:09.752Z",
   "observed_at": "2026-12-31T00:00:00+07:00",
   "tanggal": [
     "2026-12-31",
     "2027-01-01",
     "2027-01-02"
   ],
-  "kept_previous": true,
+  "kept_previous": false,
   "diminta": 514,
   "berhasil": 514,
   "gagal": 0,
@@ -30,7 +30,5 @@
   ],
   "titik_batas_catatan": "Kabupaten tanpa koordinat prakiraan BMKG memakai pusat poligon terbesar pada batas administrasi tersimpan, bukan titik kelurahan BMKG.",
   "error": null,
-  "gpm": "NASA GPM IMERG tidak dipakai. Unduhan Early/Late di PPS mengembalikan HTTP 401 tanpa akun, dan jalur yang terdokumentasi memakai registrasi Earthdata atau PPS. Tidak ada berkas observasi yang diunduh.",
-  "last_error": "514 kelompok gagal dan tidak ada baris baru.",
-  "last_attempt_at": "2026-12-30T20:55:41.568Z"
+  "gpm": "NASA GPM IMERG tidak dipakai. Unduhan Early/Late di PPS mengembalikan HTTP 401 tanpa akun, dan jalur yang terdokumentasi memakai registrasi Earthdata atau PPS. Tidak ada berkas observasi yang diunduh."
 }
