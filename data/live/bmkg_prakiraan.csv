@@ -1,127 +1,109 @@
 tanggal,waktu_lokal,provinsi,kotkab,kecamatan,desa,adm4,suhu_c,kelembapan_pct,curah_hujan_tp,kec_angin_kmj,arah_angin,cuaca,kode_cuaca,analysis_utc
-2026-12-31,2026-12-31 10:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,28,80,,8.9,NW,Berawan,3,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 13:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,30,73,,8,NW,Berawan,3,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 16:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,27,87,,9.7,N,Berawan,3,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 19:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,95,,2.3,W,Hujan Ringan,61,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 22:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,,2.2,NE,Udara Kabur,10,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 01:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,,3.3,S,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 04:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,,0.8,N,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 07:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,95,,4.3,NE,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 10:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,29,77,,3.3,N,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 13:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,92,,5,NE,Hujan Sedang,63,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 16:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,27,92,,4.6,N,Hujan Petir,95,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 19:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,96,,3,NW,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 22:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,,3.1,NW,Udara Kabur,10,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 01:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,24,96,,1.1,SE,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 04:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,24,98,,2.6,W,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 07:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,93,,3.8,SW,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 10:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,29,73,,7,N,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 13:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,30,71,,7,N,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 16:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,28,84,,2,E,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 19:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,97,,2,E,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 22:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,,0.2,S,Cerah Berawan,2,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 10:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,29,80,,13.1,NW,Berawan,3,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 13:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,28,86,,13.2,NW,Hujan Ringan,61,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 16:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,26,95,,9.2,NW,Udara Kabur,10,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 19:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,97,,6.1,NW,Berawan,3,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 22:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,97,,6.3,SW,Udara Kabur,10,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 01:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,98,,7.9,W,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 04:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,97,,0.2,SE,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 07:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,26,93,,2.5,W,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 10:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,29,81,,6.9,NW,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 13:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,30,79,,6.1,NW,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 16:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,26,93,,2.8,NE,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 19:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,97,,1.8,SE,Petir,17,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 22:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,24,97,,6.5,W,Udara Kabur,10,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 01:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,24,98,,6.9,W,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 04:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,24,97,,5.7,W,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 07:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,92,,8.7,W,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 10:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,29,78,,8.7,NW,Cerah,1,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 13:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,28,81,,8.7,NW,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 16:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,27,90,,5.6,NW,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 19:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,26,95,,5.6,NW,Cerah,1,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 22:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,97,,8,SW,Cerah,1,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 10:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,29,77,,9.1,W,Petir,17,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 13:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,29,81,,7.9,W,Hujan Ringan,61,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 16:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,26,96,,9.1,NW,Petir,17,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 19:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,26,96,,2.8,W,Berawan,3,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 22:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,25,97,,5.6,W,Udara Kabur,10,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 01:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,25,97,,5.1,SW,Hujan Petir,95,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 04:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,24,97,,7.6,SW,Hujan Petir,95,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 07:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,25,94,,0.6,NW,Petir,17,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 10:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,28,81,,4.5,W,Petir,17,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 13:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,29,77,,6,W,Petir,17,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 16:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,28,83,,2.6,E,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 19:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,26,97,,5.2,W,Petir,17,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 22:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,25,98,,3.3,SW,Petir,17,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 01:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,24,98,,5.3,W,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 04:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,24,98,,2.4,W,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 07:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,26,88,,8.2,W,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 10:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,29,78,,9.3,W,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 13:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,30,74,,9.3,W,Cerah,1,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 16:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,30,76,,8,N,Cerah,1,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 19:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,26,93,,8,N,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 22:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,25,97,,3,SW,Hujan Ringan,61,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 10:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,29,78,,5.1,SE,Berawan,3,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 13:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,29,82,,2.1,E,Hujan Ringan,61,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 16:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,27,91,,6.4,SW,Petir,17,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 19:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,95,,1.5,NW,Berawan,3,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 22:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,99,,2.6,NE,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 01:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,99,,1.8,E,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 04:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,99,,4.6,NE,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 07:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,95,,2.9,E,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 10:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,28,85,,1.3,S,Berawan,3,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 13:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,28,87,,7.6,S,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 16:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,96,,4,W,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 19:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,98,,4.6,E,Petir,17,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 22:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,98,,4.4,NE,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 01:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,98,,4.2,N,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 04:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,99,,3.2,NW,Petir,17,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 07:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,98,,2.8,N,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 10:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,29,79,,6.3,NE,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 13:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,30,75,,6.3,NE,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 16:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,27,89,,2.8,SE,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 19:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,96,,2.8,SE,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 22:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,99,,0.5,NE,Cerah Berawan,2,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 10:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,29,87,,8.4,NE,Cerah Berawan,2,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 13:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,32,72,,2,E,Hujan Ringan,61,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 16:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,28,93,,2.8,NE,Berawan,3,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 19:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,26,98,,3.1,NE,Hujan Sedang,63,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 22:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,25,99,,3.3,SW,Hujan Sedang,63,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 01:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,25,99,,5.9,W,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 04:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,98,,2.6,NW,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 07:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,25,98,,2.1,NW,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 10:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,28,97,,5,N,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 13:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,32,94,,3.8,N,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 16:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,25,97,,1.4,W,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 19:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,99,,6.5,NW,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 22:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,99,,3.3,N,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 01:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,99,,7.5,N,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 04:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,99,,1.9,N,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 07:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,27,87,,4.3,N,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 10:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,32,66,,4.9,W,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 13:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,34,60,,4.9,W,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 16:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,30,78,,2.7,NE,Cerah Berawan,2,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 19:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,27,91,,2.7,NE,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 22:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,25,95,,2.1,SE,Hujan Ringan,61,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 11:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,31,78,,7.8,N,Berawan,3,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 14:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,32,72,,5.1,NW,Cerah Berawan,2,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 17:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,28,88,,3.8,SW,Berawan,3,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 20:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,25,98,,1.7,E,Hujan Sedang,63,2026-12-31T00:00:00Z
-2026-12-31,2026-12-31 23:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,25,98,,4.4,N,Hujan Petir,95,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 02:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,24,98,,6.9,NW,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 05:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,24,98,,6.9,NW,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 08:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,28,96,,7.2,N,Hujan Petir,95,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 11:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,30,85,,10.5,N,Udara Kabur,10,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 14:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,30,90,,7.9,NW,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 17:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,28,96,,6.6,W,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 20:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,26,98,,7,NW,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-01,2027-01-01 23:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,25,98,,4.9,N,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 02:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,24,98,,6.5,N,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 05:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,24,98,,6.3,N,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 08:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,29,87,,9.6,N,Hujan Ringan,61,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 11:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,34,68,,6.2,S,Hujan Petir,95,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 14:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,29,96,,6.2,S,Petir,17,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 17:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,28,92,,3.5,SE,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 20:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,26,96,,3.5,SE,Berawan,3,2026-12-31T00:00:00Z
-2027-01-02,2027-01-02 23:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,25,98,,5.1,NE,Berawan,3,2026-12-31T00:00:00Z
+2027-01-01,2027-01-01 02:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,,2.2,SW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 05:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,99,,2.3,SE,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 08:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,93,,1.5,SE,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 11:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,28,88,,2.5,W,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 14:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,30,78,,5.4,N,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 17:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,94,,9.5,NW,Udara Kabur,10,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 20:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,98,,2.1,NW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 23:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,24,97,,5.5,SW,Udara Kabur,10,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 02:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,24,97,,4.1,SW,Udara Kabur,10,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 05:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,24,96,,2,W,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 08:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,93,,4.6,W,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 11:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,28,82,,4,N,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 14:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,29,74,,5.1,N,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 17:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,26,93,,6.6,N,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 20:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,25,97,,2.8,S,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 23:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,24,97,,3.8,SW,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 02:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,24,98,,6.4,SW,Udara Kabur,10,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 05:00:00,Riau,Kota Pekanbaru,Senapelan,Padang Bulan,14.71.05.1001,23,98,,4,S,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 02:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,98,,6.5,SW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 05:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,98,,3,SW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 08:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,26,94,,1.1,N,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 11:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,27,89,,5.4,NW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 14:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,29,79,,7,NW,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 17:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,26,92,,9.3,N,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 20:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,97,,4.3,E,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 23:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,98,,5.8,N,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 02:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,24,98,,5.6,W,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 05:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,24,98,,5.3,W,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 08:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,26,90,,8.1,W,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 11:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,28,80,,10.4,NW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 14:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,30,73,,9,NW,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 17:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,26,90,,8.8,NW,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 20:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,26,95,,5.3,NW,Cerah,1,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 23:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,25,98,,4.5,W,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 02:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,24,98,,5.4,NW,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 05:00:00,Jambi,Kota Jambi,Telanaipura,Simpang IV Sipin,15.71.01.1001,24,96,,2.4,NW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 02:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,24,98,,9.3,SW,Udara Kabur,10,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 05:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,24,98,,5.7,SW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 08:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,26,91,,4.6,SW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 11:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,30,74,,6.1,NW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 14:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,29,78,,6,W,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 17:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,26,94,,10,SW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 20:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,25,95,,2.4,NW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 23:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,25,96,,5.1,NW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 02:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,24,97,,3.1,SW,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 05:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,25,96,,7.5,W,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 08:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,26,88,,6.9,W,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 11:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,30,77,,10.2,W,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 14:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,30,74,,8.6,W,Cerah,1,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 17:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,28,84,,5.2,N,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 20:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,24,96,,5.3,NW,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 23:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,24,97,,4.2,W,Berawan,3,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 02:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,24,98,,2.4,W,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 05:00:00,Sumatera Selatan,Kota Palembang,Ilir Barat Dua,Tiga-puluh-lima Ilir,16.71.01.1001,24,97,,3.4,SW,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 02:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,98,,4.3,E,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 05:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,99,,1.7,S,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 08:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,93,,5.4,E,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 11:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,29,88,,7.6,SE,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 14:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,32,79,,5.3,SE,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 17:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,96,,7.9,S,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 20:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,98,,5.1,NE,Petir,17,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 23:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,99,,5.4,N,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 02:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,99,,1.2,SW,Udara Kabur,10,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 05:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,99,,5.5,NE,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 08:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,95,,4.5,NE,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 11:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,30,79,,7.7,NE,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 14:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,32,73,,3.2,NE,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 17:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,26,93,,7.5,NW,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 20:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,97,,6.3,E,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 23:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,95,,4.1,NE,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 02:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,25,95,,2.4,N,Berawan,3,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 05:00:00,Kalimantan Barat,Kota Pontianak,Pontianak Kota,Sungaibangkong,61.71.05.1001,24,97,,2.3,N,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 02:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,99,,3.9,W,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 05:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,98,,1.2,NE,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 08:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,25,97,,0.8,W,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 11:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,27,93,,0.5,E,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 14:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,28,97,,3.1,NW,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 17:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,25,98,,2.6,W,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 20:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,25,99,,2.4,W,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 23:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,99,,4,N,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 02:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,99,,4,N,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 05:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,99,,7.1,N,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 08:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,26,88,,3.8,N,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 11:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,30,66,,8,W,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 14:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,31,63,,8.6,W,Cerah,1,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 17:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,28,85,,4.5,S,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 20:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,26,95,,4.9,SE,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 23:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,25,98,,1.9,E,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 02:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,99,,4.5,N,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 05:00:00,Kalimantan Tengah,Kota Palangkaraya,Pahandut,Pahandut,62.71.01.1001,24,99,,4.2,N,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 03:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,24,99,,4.1,N,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 06:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,24,98,,5.2,N,Petir,17,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 09:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,26,91,,8,N,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 12:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,29,77,,6.1,NW,Berawan,3,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 15:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,26,94,,7.3,NW,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 18:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,26,93,,3,W,Hujan Petir,95,2026-12-31T12:00:00Z
+2027-01-01,2027-01-01 21:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,25,98,,3,W,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 00:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,25,98,,4.5,NE,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 03:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,25,99,,5.8,NE,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 06:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,24,98,,5.5,N,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 09:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,26,94,,8.9,N,Berawan,3,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 12:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,29,74,,6,N,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 15:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,27,93,,13.9,NW,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 18:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,26,95,,2.5,N,Hujan Ringan,61,2026-12-31T12:00:00Z
+2027-01-02,2027-01-02 21:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,26,97,,1.9,NE,Berawan,3,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 00:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,25,99,,4.9,NE,Berawan,3,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 03:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,25,99,,3.3,N,Cerah Berawan,2,2026-12-31T12:00:00Z
+2027-01-03,2027-01-03 06:00:00,Kalimantan Selatan,Kota Banjarmasin,Banjarmasin Selatan,Mantuil,63.71.01.1001,24,98,,4.9,N,Berawan,3,2026-12-31T12:00:00Z
