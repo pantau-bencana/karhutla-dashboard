@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T23:49:27.609Z",
+  "fetched_at": "2026-12-31T06:54:31.062Z",
   "sumber": "PVMBG",
   "url_tingkat": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
   "url_letusan": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
@@ -640,6 +640,33 @@
   "letusan": [
     {
       "jenis": "informasi-letusan",
+      "gunung": "Ibu",
+      "waktu": "2026-12-31T15:08:00+09:00",
+      "waktu_teks": "15:08 WIT 2026-12-31",
+      "teks": "Terjadi erupsi G. Ibu pada hari Kamis, 31 Desember 2026, pukul 15:08 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 77 detik.",
+      "tinggi_kolom_m": null,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/15532198-04e2-11f2-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Ibu",
+      "waktu": "2026-12-31T12:20:00+09:00",
+      "waktu_teks": "12:20 WIT 2026-12-31",
+      "teks": "Terjadi erupsi G. Ibu pada hari Kamis, 31 Desember 2026, pukul 12:20 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 65 detik.",
+      "tinggi_kolom_m": null,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/5c0d180d-04c8-11f2-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Ibu",
+      "waktu": "2026-12-31T09:36:00+09:00",
+      "waktu_teks": "09:36 WIT 2026-12-31",
+      "teks": "Terjadi erupsi G. Ibu pada hari Kamis, 31 Desember 2026, pukul 09:36 WIT dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 1925 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat laut. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 54 detik.",
+      "tinggi_kolom_m": 600,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/db35c9a0-04b3-11f2-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
       "gunung": "Semeru",
       "waktu": "2026-12-31T06:30:00+07:00",
       "waktu_teks": "06:30 WIB 2026-12-31",
@@ -745,33 +772,6 @@
       "teks": "Terjadi erupsi G. Ibu pada hari Rabu, 30 Desember 2026, pukul 16:07 WIT dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 1725 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat daya. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 50 detik.",
       "tinggi_kolom_m": 400,
       "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/e7542b00-041e-11f2-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Semeru",
-      "waktu": "2026-12-30T13:23:00+07:00",
-      "waktu_teks": "13:23 WIB 2026-12-30",
-      "teks": "Terjadi erupsi G. Semeru pada hari Rabu, 30 Desember 2026, pukul 13:23 WIB. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 25 mm dan durasi 90 detik.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/aa0d3886-0418-11f2-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Karangetang",
-      "waktu": "2026-12-30T11:52:00+08:00",
-      "waktu_teks": "11:52 WITA 2026-12-30",
-      "teks": "Terjadi erupsi G. Karangetang pada hari Rabu, 30 Desember 2026, pukul 11:52 WITA dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 2684 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. Saat laporan ini dibuat, erupsi masih berlangsung.",
-      "tinggi_kolom_m": 900,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/df5cba92-0404-11f2-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2026-12-30T11:22:00+09:00",
-      "waktu_teks": "11:22 WIT 2026-12-30",
-      "teks": "Terjadi erupsi G. Ibu pada hari Rabu, 30 Desember 2026, pukul 11:22 WIT dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 1725 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 40 detik.",
-      "tinggi_kolom_m": 400,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/f2973824-03f6-11f2-a61d-005056b54356/show"
     }
   ],
   "vona": [
