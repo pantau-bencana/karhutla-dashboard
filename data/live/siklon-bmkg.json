@@ -109,7 +109,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2027-01-02T08:09:57.463Z",
+      "fetched_at": "2027-01-02T15:37:18.518Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -118,29 +118,29 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2027-01-02T08:09:57.559Z",
+      "fetched_at": "2027-01-02T15:37:18.639Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
       "sistem": [
         {
-          "nama": "97S",
-          "kalimat": "Advisory JTWC ABPW menyebut invest 97S.",
+          "nama": "NINE",
+          "kalimat": "Advisory JTWC ABPW menyebut NINE.",
           "lokasi": "",
           "dampak": "-",
           "agensi": "JTWC",
           "di_dalam_tcwc": false,
           "luar_tcwc": false,
           "sumber": "jtwc",
-          "lintang": -12.4,
-          "bujur": 138,
+          "lintang": -12,
+          "bujur": 152.3,
           "tekanan_hpa": null,
-          "angin_knot": null,
+          "angin_knot": 35,
           "kategori": "",
-          "waktu_analisis": "",
-          "kode": "97S",
-          "tahap": "Invest",
-          "jenis": "bibit"
+          "waktu_analisis": "2027-01-02T12:00:00.000Z",
+          "kode": "09P",
+          "tahap": "Siklon tropis",
+          "jenis": "siklon"
         }
       ]
     }
