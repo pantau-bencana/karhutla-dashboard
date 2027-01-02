@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T20:08:08.156Z",
+  "fetched_at": "2027-01-02T01:20:53.939Z",
   "sumber": "PVMBG",
   "url_tingkat": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
   "url_letusan": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
@@ -640,6 +640,42 @@
   "letusan": [
     {
       "jenis": "informasi-letusan",
+      "gunung": "Ibu",
+      "waktu": "2027-01-02T09:51:00+09:00",
+      "waktu_teks": "09:51 WIT 2027-01-02",
+      "teks": "Terjadi erupsi G. Ibu pada hari Sabtu, 02 Januari 2027, pukul 09:51 WIT dengan tinggi kolom abu teramati ± 200 m di atas puncak (± 1525 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat daya. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 43 detik.",
+      "tinggi_kolom_m": 200,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/f5281b0d-0645-11f2-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Ibu",
+      "waktu": "2027-01-02T09:33:00+09:00",
+      "waktu_teks": "09:33 WIT 2027-01-02",
+      "teks": "Terjadi erupsi G. Ibu pada hari Sabtu, 02 Januari 2027, pukul 09:33 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1625 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat daya. Erupsi ini terekam di seismograf dengan amplitudo maksimum 27 mm dan durasi 48 detik.",
+      "tinggi_kolom_m": 300,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/3a4e0d7f-0643-11f2-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Semeru",
+      "waktu": "2027-01-02T06:54:00+07:00",
+      "waktu_teks": "06:54 WIB 2027-01-02",
+      "teks": "Terjadi erupsi G. Semeru pada hari Sabtu, 02 Januari 2027, pukul 06:54 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4676 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya. Erupsi ini terekam di seismograf dengan amplitudo maksimum 25 mm dan durasi 111 detik.",
+      "tinggi_kolom_m": 1000,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/d97c63e1-063d-11f2-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Semeru",
+      "waktu": "2027-01-02T04:32:00+07:00",
+      "waktu_teks": "04:32 WIB 2027-01-02",
+      "teks": "Terjadi erupsi G. Semeru pada hari Sabtu, 02 Januari 2027, pukul 04:32 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4476 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat. Erupsi ini terekam di seismograf dengan amplitudo maksimum 23 mm dan durasi 113 detik.",
+      "tinggi_kolom_m": 800,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/114cc80e-062a-11f2-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
       "gunung": "Semeru",
       "waktu": "2027-01-02T00:38:00+07:00",
       "waktu_teks": "00:38 WIB 2027-01-02",
@@ -736,45 +772,36 @@
       "teks": "Terjadi erupsi G. Semeru pada hari Jumat, 01 Januari 2027, pukul 15:40 WIB. Visual letusan tidak teramati. Saat laporan ini dibuat, erupsi masih berlangsung.",
       "tinggi_kolom_m": null,
       "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/cb173549-05bd-11f2-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2027-01-01T15:07:00+09:00",
-      "waktu_teks": "15:07 WIT 2027-01-01",
-      "teks": "Terjadi erupsi G. Ibu pada hari Jumat, 01 Januari 2027, pukul 15:07 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 59 detik.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/9dc07091-05aa-11f2-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2027-01-01T14:23:00+09:00",
-      "waktu_teks": "14:23 WIT 2027-01-01",
-      "teks": "Terjadi erupsi G. Ibu pada hari Jumat, 01 Januari 2027, pukul 14:23 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 62 detik.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/c15e7d00-05a2-11f2-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2027-01-01T13:16:00+09:00",
-      "waktu_teks": "13:16 WIT 2027-01-01",
-      "teks": "Terjadi erupsi G. Ibu pada hari Jumat, 01 Januari 2027, pukul 13:16 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 58 detik.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/63d22286-0599-11f2-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2027-01-01T11:36:00+09:00",
-      "waktu_teks": "11:36 WIT 2027-01-01",
-      "teks": "Terjadi erupsi G. Ibu pada hari Jumat, 01 Januari 2027, pukul 11:36 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 53 detik.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/a8c7d305-058b-11f2-a61d-005056b54356/show"
     }
   ],
   "vona": [
+    {
+      "jenis": "vona",
+      "gunung": "Semeru",
+      "waktu": "2027-01-01T23:53:00Z",
+      "waktu_teks": "20270101/2353Z",
+      "teks": "Eruption with volcanic ash cloud at 2353 UTC (0653 local). Best estimate of ash-cloud top is around 14323 FT (4476 M) above sea level or 2560 FT (800 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer.",
+      "tinggi_kolom_m": 4476,
+      "url": "https://magma.esdm.go.id/vona/ec7f5426-b28f-40ca-8ec9-20d94a80bd32"
+    },
+    {
+      "jenis": "vona",
+      "gunung": "Semeru",
+      "waktu": "2027-01-01T21:32:00Z",
+      "waktu_teks": "20270101/2132Z",
+      "teks": "Eruption with volcanic ash cloud at 2132 UTC (0432 local). Best estimate of ash-cloud top is around 14323 FT (4476 M) above sea level or 2560 FT (800 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer.",
+      "tinggi_kolom_m": 4476,
+      "url": "https://magma.esdm.go.id/vona/7fe7dde5-c268-4853-b603-0ac40d0f6088"
+    },
+    {
+      "jenis": "vona",
+      "gunung": "Ambang",
+      "waktu": "2027-01-01T19:26:00Z",
+      "waktu_teks": "20270101/1926Z",
+      "teks": "Ash-cloud is not observed. Ash-cloud is not observed.",
+      "tinggi_kolom_m": null,
+      "url": "https://magma.esdm.go.id/vona/eebe0479-cb38-4f65-a4f6-10344cbe94d2"
+    },
     {
       "jenis": "vona",
       "gunung": "Semeru",
@@ -882,33 +909,6 @@
       "teks": "Ash-cloud is not observed. Ash-cloud is not observed.",
       "tinggi_kolom_m": null,
       "url": "https://magma.esdm.go.id/vona/733c0dcb-2842-4a9a-989f-6df28a0a7edb"
-    },
-    {
-      "jenis": "vona",
-      "gunung": "Marapi",
-      "waktu": "2027-01-01T02:04:00Z",
-      "waktu_teks": "20270101/0204Z",
-      "teks": "Increasing in volcanic activity. Ash-cloud is not observed.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/vona/2f3460f2-f674-42c9-8bd2-cc09ab81cb6f"
-    },
-    {
-      "jenis": "vona",
-      "gunung": "Bromo",
-      "waktu": "2027-01-01T01:58:00Z",
-      "waktu_teks": "20270101/0158Z",
-      "teks": "Increasing in volcanic activity. Ash-cloud is not observed.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/vona/b559e1e5-d507-4e43-a2ba-6dd07ee5f042"
-    },
-    {
-      "jenis": "vona",
-      "gunung": "Galunggung",
-      "waktu": "2027-01-01T01:54:00Z",
-      "waktu_teks": "20270101/0154Z",
-      "teks": "Ash-cloud is not observed. Ash-cloud is not observed.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/vona/1370ce7f-0020-4ef3-b944-996e4b7ba30e"
     }
   ]
 }
