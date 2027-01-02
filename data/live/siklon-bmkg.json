@@ -109,7 +109,7 @@
     "jma": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2027-01-01T11:32:26.605Z",
+      "fetched_at": "2027-01-02T08:09:57.463Z",
       "kept_previous": false,
       "url": "https://www.jma.go.jp/bosai/typhoon/",
       "produk": "https://www.jma.go.jp/bosai/typhoon/data/targetTc.json",
@@ -118,11 +118,31 @@
     "jtwc": {
       "status": "ok",
       "galat": "",
-      "fetched_at": "2027-01-01T11:32:26.734Z",
+      "fetched_at": "2027-01-02T08:09:57.559Z",
       "kept_previous": false,
       "url": "https://www.metoc.navy.mil/jtwc/products/abpwweb.txt",
       "produk": "ABPW+ABIO",
-      "sistem": []
+      "sistem": [
+        {
+          "nama": "97S",
+          "kalimat": "Advisory JTWC ABPW menyebut invest 97S.",
+          "lokasi": "",
+          "dampak": "-",
+          "agensi": "JTWC",
+          "di_dalam_tcwc": false,
+          "luar_tcwc": false,
+          "sumber": "jtwc",
+          "lintang": -12.4,
+          "bujur": 138,
+          "tekanan_hpa": null,
+          "angin_knot": null,
+          "kategori": "",
+          "waktu_analisis": "",
+          "kode": "97S",
+          "tahap": "Invest",
+          "jenis": "bibit"
+        }
+      ]
     }
   }
 }
