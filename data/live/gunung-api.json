@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T15:32:42.061Z",
+  "fetched_at": "2027-01-02T20:55:43.458Z",
   "sumber": "PVMBG",
   "url_tingkat": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
   "url_letusan": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
@@ -15,15 +15,6 @@
   "galat_vona": "",
   "kept_vona": false,
   "gunung": [
-    {
-      "nama": "Awu",
-      "lokasi": "Sulawesi Utara",
-      "tingkat": "Siaga",
-      "level": 3,
-      "lintang": null,
-      "bujur": null,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas"
-    },
     {
       "nama": "Merapi",
       "lokasi": "Daerah Istimewa Yogyakarta dan Jawa Tengah",
@@ -54,6 +45,15 @@
     {
       "nama": "Anak Ranakah",
       "lokasi": "Nusa Tenggara Timur",
+      "tingkat": "Waspada",
+      "level": 2,
+      "lintang": null,
+      "bujur": null,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas"
+    },
+    {
+      "nama": "Awu",
+      "lokasi": "Sulawesi Utara",
       "tingkat": "Waspada",
       "level": 2,
       "lintang": null,
