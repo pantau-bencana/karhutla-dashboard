@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T07:53:40.761Z",
+  "fetched_at": "2027-01-02T15:32:42.061Z",
   "sumber": "PVMBG",
   "url_tingkat": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
   "url_letusan": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan",
@@ -641,6 +641,15 @@
     {
       "jenis": "informasi-letusan",
       "gunung": "Ibu",
+      "waktu": "2027-01-02T21:05:00+09:00",
+      "waktu_teks": "21:05 WIT 2027-01-02",
+      "teks": "Terjadi erupsi G. Ibu pada hari Sabtu, 02 Januari 2027, pukul 21:05 WIT dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 1725 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat daya. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 36 detik.",
+      "tinggi_kolom_m": 400,
+      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/0d0c0024-06a4-11f2-a61d-005056b54356/show"
+    },
+    {
+      "jenis": "informasi-letusan",
+      "gunung": "Ibu",
       "waktu": "2027-01-02T15:09:00+09:00",
       "waktu_teks": "15:09 WIT 2027-01-02",
       "teks": "Terjadi erupsi G. Ibu pada hari Sabtu, 02 Januari 2027, pukul 15:09 WIT. Visual letusan tidak teramati. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 42 detik.",
@@ -763,18 +772,18 @@
       "teks": "Terjadi erupsi G. Karangetang pada hari Jumat, 01 Januari 2027, pukul 22:16 WITA. Visual letusan tidak teramati. Saat laporan ini dibuat, erupsi masih berlangsung.",
       "tinggi_kolom_m": null,
       "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/078049da-05ee-11f2-a61d-005056b54356/show"
-    },
-    {
-      "jenis": "informasi-letusan",
-      "gunung": "Ibu",
-      "waktu": "2027-01-01T21:52:00+09:00",
-      "waktu_teks": "21:52 WIT 2027-01-01",
-      "teks": "Terjadi erupsi G. Ibu pada hari Jumat, 01 Januari 2027, pukul 21:52 WIT dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 1625 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya. Erupsi ini terekam di seismograf dengan amplitudo maksimum 28 mm dan durasi 56 detik.",
-      "tinggi_kolom_m": 300,
-      "url": "https://magma.esdm.go.id/v1/gunung-api/informasi-letusan/0a5dd37d-05e2-11f2-a61d-005056b54356/show"
     }
   ],
   "vona": [
+    {
+      "jenis": "vona",
+      "gunung": "Semeru",
+      "waktu": "2027-01-02T14:51:00Z",
+      "waktu_teks": "20270102/1451Z",
+      "teks": "Eruption with volcanic ash cloud at 1451 UTC (2151 local). Best estimate of ash-cloud top is around 13043 FT (4076 M) above sea level or 1280 FT (400 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer.",
+      "tinggi_kolom_m": 4076,
+      "url": "https://magma.esdm.go.id/vona/bfbf5b96-002b-473e-a398-ad19c02645eb"
+    },
     {
       "jenis": "vona",
       "gunung": "Semeru",
@@ -900,15 +909,6 @@
       "teks": "Increasing in volcanic activity. Ash-cloud is not observed.",
       "tinggi_kolom_m": null,
       "url": "https://magma.esdm.go.id/vona/55a7902f-6b37-4521-b005-65811f158a2e"
-    },
-    {
-      "jenis": "vona",
-      "gunung": "Seulawah Agam",
-      "waktu": "2027-01-01T02:11:00Z",
-      "waktu_teks": "20270101/0211Z",
-      "teks": "Ash-cloud is not observed. Ash-cloud is not observed.",
-      "tinggi_kolom_m": null,
-      "url": "https://magma.esdm.go.id/vona/a02090ac-a6d2-462f-b059-02ac58953432"
     }
   ]
 }
